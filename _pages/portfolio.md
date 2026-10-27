@@ -8,7 +8,7 @@ author_profile: true
 
 {% include base_path %}
 
-This page gathers my open-source software, public datasets, and reusable teaching resources. These projects are part of a broader goal: making machine learning more useful and accessible for health and biomedical research.
+This page gathers my open-source software, research datasets, and reusable teaching resources. These projects are part of a broader goal: making machine learning more useful and accessible for health and biomedical research.
 
 I am especially interested in resources that help clinicians, microbiologists, and biomedical researchers work with AI in a more practical, transparent, and reproducible way. Some entries are research prototypes, while others are designed as reusable community-facing tools and data assets.
 
@@ -35,7 +35,7 @@ categoryToggles.forEach(function(toggle) {
     var publicationsSection = this.nextElementSibling;
     var toggleIcon = this.querySelector('.toggle-icon');
     
-    if (publicationsSection.style.display === 'none') {
+    if (window.getComputedStyle(publicationsSection).display === 'none') {
       publicationsSection.style.display = 'block';
       toggleIcon.innerHTML = '-';
     } else {
