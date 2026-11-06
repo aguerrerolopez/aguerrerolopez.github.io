@@ -3,7 +3,7 @@ title: "Identification of subspecies within Enterobacter Cloacae Complex by MALD
 collection: talks
 type: "Seminar presentation"
 invited: false
-permalink: /talks/2022-03-07-Microbiologia
+permalink: /talks/2022-06-08-ECCML-IISGM
 venue: "9ª Jornada de Investigación e Innovación IISGM"
 date: 2022-06-08
 location: "Hospital General Universitario Gregorio Marañón, Madrid, Spain"

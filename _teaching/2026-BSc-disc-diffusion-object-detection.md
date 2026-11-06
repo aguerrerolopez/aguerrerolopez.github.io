@@ -4,7 +4,7 @@ collection: teaching
 type: "Bachelor Thesis"
 thesis_level: BSc
 permalink: /teaching/2026-BSc-disc-diffusion-object-detection
-venue: "Bachelorstudium Medizininformatik, ZHAW School of Engineering"
+venue: "Bachelorstudium Medizininformatik, Zurich University of Applied Sciences School of Engineering"
 date: 2026-07-01
 defense_date: 2026-07-01
 grade: "4.5/6"
@@ -13,7 +13,7 @@ students: "Brenden Jose and Dilaksa Shanmugathas"
 status: "Completed"
 ---
 
-Bachelor thesis supervision in the Bachelorstudium Medizininformatik at the ZHAW School of Engineering.
+Bachelor thesis supervision in the Bachelorstudium Medizininformatik at the Zurich University of Applied Sciences School of Engineering.
 
 Students: Brenden Jose and Dilaksa Shanmugathas.
 

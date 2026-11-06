@@ -10,7 +10,7 @@ redirect_from:
 Overview
 --------
 
-I am a **postdoctoral researcher** at the [Institute of Medical Microbiology (IMM), University of Zurich (UZH)](https://www.imm.uzh.ch/de/Highlights.html), working in [Prof. Dr. Adrian Egli](https://appliedmicrobiologyresearch.net/en/)'s group. From **July 2026**, I hold a **Marie Skłodowska-Curie Postdoctoral Fellowship (MSCA PF).**
+I am a **postdoctoral researcher** at the [Institute of Medical Microbiology (IMM), University of Zurich](https://www.imm.uzh.ch/de/Highlights.html), working in [Prof. Dr. Adrian Egli](https://appliedmicrobiologyresearch.net/en/)'s group. From **July 2026**, I hold a **Marie Skłodowska-Curie Postdoctoral Fellowship (MSCA PF).**
 
 My long-term goal is to build an independent research group in **applied machine learning for health and medical data science**. I work on clinical problems together with domain experts, with a focus on **multimodal clinical decision support**, **trustworthy biomedical AI**, and **open-source tools and datasets** that make advanced methods usable for clinicians, microbiologists, and biomedical researchers.
 
@@ -29,8 +29,8 @@ Recent news
 </div>
 
 - **October 2026:** Our review [State-of-the-art in automated image-based species identification systems](/publication/2026-09-07-Weber-et-al) is published in *Frontiers in Cellular and Infection Microbiology*, 16, 1818023.
-- **October 2026:** My first-author paper [A model for the automatic phonemic grouping of Parkinsonian speech (MARTA)](/publication/2024-03-19-Guerrero-Lopez-et-al/), from my UPM postdoc, is published online in *Engineering Applications of Artificial Intelligence*, 184, 116378, assigned to the November 2026 issue.
-- **October 2026:** I completed “Narration and storytelling for persuasive academic presentations” at UZH Graduate Campus, with sessions on 28 September and 5 October. [Training and professional development](/cv/#training--professional-development).
+- **October 2026:** My first-author paper [A model for the automatic phonemic grouping of Parkinsonian speech (MARTA)](/publication/2024-03-19-Guerrero-Lopez-et-al/), from my Universidad Politécnica de Madrid postdoc, is published online in *Engineering Applications of Artificial Intelligence*, 184, 116378, assigned to the November 2026 issue.
+- **October 2026:** I completed “Narration and storytelling for persuasive academic presentations” at University of Zurich Graduate Campus, with sessions on 28 September and 5 October. [Training and career development](/cv/#training--career-development).
 - **September 2026:** Our [MARISMa paper](/publication/2025-06-01-Schmidt-Santiago-et-al), “MALDI-TOF MS spectra database from a Spanish University General Hospital (2018-2024)”, has been accepted in *Scientific Data*. I am the **last author**.
 
 Funding and current activities
@@ -48,13 +48,13 @@ Funding and current activities
 Short Bio
 ---------
 
-* Postdoctoral researcher in Prof. Adrian Egli's group at the [Institute for Medical Microbiology](https://appliedmicrobiologyresearch.net), [University of Zurich (UZH)](https://www.imm.uzh.ch), Zurich, Switzerland, July 2025 - June 2026; Marie Skłodowska-Curie Postdoctoral Fellow, July 2026 - present.
-* Visiting professor at [Signal Theory and Communications](https://www.tsc.uc3m.es/index.php), [UC3M](https://www.uc3m.es/Inicio), Madrid, Spain. 2024 - June 2025
-* Postdoctoral researcher at the [Bioengineering and Optoelectronics Group](http://www.byo.upm.es/BYO), UPM, Madrid, Spain. 2023-2024
-* Ph.D. candidate at [Signal Processing Group](http://gts.tsc.uc3m.es), UC3M, and predoctoral researcher at [Gregorio Maranon Health Research Institute](https://www.iisgm.com), Madrid, Spain. 2020-2023
-* M.Sc. in [Information Health Engineering](https://www.uc3m.es/master/information-health-engineering) at UC3M, Madrid, Spain. 2019-2020
-* Research assistant at [UGIVIA](http://ugivia.uib.es), [UIB](https://www.uib.cat), Mallorca, Spain. 2018-2019
-* B.Sc. in [Telematics Engineering](https://www.uib.eu/Learn/estudis-de-grau/grau/telematica/GTT2-P/) at [UIB](https://www.uib.cat), Mallorca, Spain. 2015-2019
+* Postdoctoral researcher in Prof. Adrian Egli's group at the [Institute for Medical Microbiology](https://appliedmicrobiologyresearch.net), [University of Zurich](https://www.imm.uzh.ch), Zurich, Switzerland, July 2025 - June 2026; Marie Skłodowska-Curie Postdoctoral Fellow, July 2026 - present.
+* Visiting professor at [Signal Theory and Communications](https://www.tsc.uc3m.es/index.php), [Universidad Carlos III de Madrid](https://www.uc3m.es/Inicio), Madrid, Spain. 2024 - June 2025
+* Postdoctoral researcher at the [Bioengineering and Optoelectronics Group](https://www.upm.es/recursosidi/en/map/en_bioengineering-and-optoelectronics-research-group/), Universidad Politécnica de Madrid, Madrid, Spain. 2023-2024
+* Ph.D. candidate at [Signal Processing Group](http://gts.tsc.uc3m.es), Universidad Carlos III de Madrid, and predoctoral researcher at [Gregorio Maranon Health Research Institute](https://www.iisgm.com), Madrid, Spain. 2020-2023
+* M.Sc. in [Information Health Engineering](https://www.uc3m.es/master/information-health-engineering) at Universidad Carlos III de Madrid, Madrid, Spain. 2019-2020
+* Research assistant at [UGIVIA](http://ugivia.uib.es), [Universitat de les Illes Balears](https://www.uib.cat), Mallorca, Spain. 2018-2019
+* B.Sc. in [Telematics Engineering](https://www.uib.eu/Learn/estudis-de-grau/grau/telematica/GTT2-P/) at [Universitat de les Illes Balears](https://www.uib.cat), Mallorca, Spain. 2015-2019
 
 Collaborate
 -----------

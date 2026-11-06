@@ -2,7 +2,7 @@
 title: "A model for the automatic phonemic grouping of Parkinsonian speech"
 collection: publications
 permalink: /publication/2024-03-19-Guerrero-Lopez-et-al
-excerpt: 'MARTA, developed during my postdoctoral research at UPM. First-author paper published in Engineering Applications of Artificial Intelligence, volume 184, article 116378.'
+excerpt: 'MARTA, developed during my postdoctoral research at Universidad Politécnica de Madrid. First-author paper published in Engineering Applications of Artificial Intelligence, volume 184, article 116378.'
 date: 2026-11-15
 status: published
 acceptance_reported_on: 2026-09-24
@@ -20,7 +20,7 @@ citation: '<strong>Guerrero-López, A.</strong>, Arias-Londoño, J. D., Shattuck
 
 [Read the published article](https://doi.org/10.1016/j.engappai.2026.116378).
 
-This first-author paper, known as **MARTA**, comes from my postdoctoral research at **Universidad Politécnica de Madrid (UPM)** in the Bioengineering and Optoelectronics Group.
+This first-author paper, known as **MARTA**, comes from my postdoctoral research at **Universidad Politécnica de Madrid** in the Bioengineering and Optoelectronics Group.
 
 The model addresses automatic phonemic grouping of Parkinsonian speech.
 

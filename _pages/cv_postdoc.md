@@ -63,10 +63,10 @@ Reviewing
 
 Summer Schools and other trainings
 ======
-* [Cambridge Ellis Machine Learning Summer School](http://www.ellis.eng.cam.ac.uk/summerschool/), University of Cambridge, Cambridge, United Kingdom, 2022
-* Digital Health, the regulatory landscape, [Medidee](https://medidee.com), Laussane, Switzerland, 2022
-* Teaching trainee at [DEMOTEC](https://eps.uib.cat/demotec/), UIB, Palma, Spain, 2016 
-* Volunteer instructor at the Science Fair at the [UIB](https://seras.uib.cat/ciencia/2016/) , 2015 and 2016
+* [Cambridge Ellis Machine Learning Summer School](https://ellis.eu/events/ellis-cambridge-unit-machine-learning-summer-school), University of Cambridge, Cambridge, United Kingdom, 2022
+* Digital Health, the regulatory landscape, [Medidee](https://veranex.com/medidee), Laussane, Switzerland, 2022
+* Teaching trainee at [DEMOTEC](https://eps.uib.cat/seraseps/demotec/), Universitat de les Illes Balears, Palma, Spain, 2016
+* Volunteer instructor at the Science Fair at the [Universitat de les Illes Balears](https://seras.uib.cat/ciencia/2016/) , 2015 and 2016
 
 
 Talks

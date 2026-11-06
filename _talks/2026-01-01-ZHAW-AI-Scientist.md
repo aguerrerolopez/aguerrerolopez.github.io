@@ -4,13 +4,13 @@ collection: talks
 type: "Invited talk"
 invited: true
 permalink: /talks/2026-ZHAW-AI-scientist-microbiology
-venue: "Master program Applied Computational Life Science, ZHAW"
+venue: "Master program Applied Computational Life Science, Zurich University of Applied Sciences"
 date: 2026-01-01
 display_date: "2026"
-location: "ZHAW, Switzerland"
+location: "Zurich University of Applied Sciences, Switzerland"
 ---
 
-Invited talk for the Master program Applied Computational Life Science at ZHAW.
+Invited talk for the Master program Applied Computational Life Science at Zurich University of Applied Sciences.
 
 In this talk, I gave a practical view of what an AI scientist actually does inside a microbiology institute. While machine learning often sounds glamorous, much of the real work is hands-on: collecting data from different sources, cleaning it, harmonising formats, and making it usable for analysis. At the Institute of Medical Microbiology, this means working with very different kinds of data generated in routine diagnostics and research, including MALDI-TOF mass spectrometry, antibiotic susceptibility testing images, whole-genome sequencing, and large metadata tables.
 
