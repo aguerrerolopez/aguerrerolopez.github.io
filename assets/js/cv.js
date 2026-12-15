@@ -167,7 +167,13 @@
       var href = link.getAttribute('href');
 
       if (href && href.charAt(0) !== '#') {
-        link.setAttribute('href', link.href);
+        // Exports from a local preview must keep working away from the preview server.
+        var target = new URL(href, document.baseURI);
+        if (target.origin === location.origin) {
+          var canonical = document.querySelector('link[rel="canonical"]');
+          if (canonical) target = new URL(target.pathname + target.search + target.hash, canonical.href);
+        }
+        link.setAttribute('href', target.href);
       }
     });
 

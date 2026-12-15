@@ -52,7 +52,7 @@ Work experience
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
+    {% unless post.parent_paper %}{% include archive-single-cv.html %}{% endunless %}
   {% endfor %}</ul>
   
 Reviewing

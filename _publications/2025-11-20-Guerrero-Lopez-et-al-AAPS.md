@@ -1,5 +1,11 @@
 ---
+topics: [audio, methods]
 title: "Learning Representation Models for Interpretable Automatic Phonemic Grouping of the Parkinsonian Speech"
+figure: "da-marta"
+figure_alt: "The Gaussian mixture variational autoencoder in DA-MARTA groups speech sounds by manner of articulation in its latent space."
+figure_credit: "Guerrero-López et al., DA-MARTA author manuscript on Zenodo, Fig. 3"
+figure_source: "https://zenodo.org/records/17652006"
+preprint_url: "https://zenodo.org/records/17652006"
 collection: publications
 permalink: /publication/2025-11-20-Guerrero-Lopez-et-al-AAPS
 excerpt: 'DA-MARTA uses domain-adversarial learning to derive interpretable phonemic representations across speech corpora and dialects.'

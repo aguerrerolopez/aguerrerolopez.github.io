@@ -1,5 +1,11 @@
 ---
+topics: [imaging]
 title: "CT-SCOPE: annotated dataset of CT SCans for the automatic semantic segmentation of the Osseous structures of the Paranasal sinusEs"
+dataset: ct_db
+figure: "ct-scope"
+figure_alt: "CT slices from the internal and external CT-SCOPE subsets are paired with manually drawn masks of the bones around the sinuses."
+figure_credit: "Sun et al., Data in Brief, Fig. 1 (CC BY-NC 4.0)"
+figure_source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12398895/#fig0001"
 collection: publications
 permalink: /publication/2025-09-01-Sun-et-al-dataset
 excerpt: ''

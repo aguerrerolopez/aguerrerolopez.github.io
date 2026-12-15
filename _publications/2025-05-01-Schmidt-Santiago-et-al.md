@@ -1,5 +1,10 @@
 ---
+topics: [microbiology, bioinformatics, proteomics]
 title: "A systematic review of machine learning on clinical MALDI-TOF MS"
+figure: "maldi-review"
+figure_alt: "Overview of machine learning for clinical MALDI-TOF spectra, from data exploration and preprocessing to model evaluation."
+figure_credit: "Schmidt-Santiago et al., Fig. 4 (CC BY-NC 4.0)"
+figure_source: "https://doi.org/10.1093/bib/bbag208"
 collection: publications
 permalink: /publication/2025-05-01-Schmidt-Santiago-et-al
 excerpt: ''

@@ -1,0 +1,7 @@
+<div class="topics" role="group" aria-label="Filter publications by topic" data-default="{{ include.default }}" hidden>
+  {% if include.default == 'all' %}<button type="button" data-topic="all">All</button>{% endif %}
+  <button type="button" data-topic="selected">Selected</button>
+  {% for topic in site.data.topics %}
+    <button type="button" data-topic="{{ topic[0] }}">{{ topic[1] | escape }}</button>
+  {% endfor %}
+</div>

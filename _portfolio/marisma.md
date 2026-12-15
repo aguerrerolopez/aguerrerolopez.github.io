@@ -1,6 +1,8 @@
 ---
 title: "MARISMa: a routine MALDI-TOF MS dataset from Spain"
 excerpt: "Routine clinical MALDI-TOF mass spectra collected between 2018 and 2024, with species labels and antimicrobial-resistance annotations. Open dataset on Zenodo, version 2.0.0."
+short_name: "MARISMa"
+citation_page: /publication/2025-06-02-Schmidt-Santiago-et-al-dataset
 collection: portfolio
 category: "Datasets"
 paperurl: 'https://zenodo.org/records/17201597'

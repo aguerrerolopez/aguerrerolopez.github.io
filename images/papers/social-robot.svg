@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="435" viewBox="0 0 780 435" role="img" aria-labelledby="title desc">
+  <title id="title">Social robotics and upper-limb rehabilitation</title>
+  <desc id="desc">A schematic illustration of a social robot facing a raised arm. A curved arrow represents arm movement.</desc>
+  <rect width="780" height="435" fill="white"/>
+  <path fill="#f1f7f9" d="M55 159C67 75 140 39 248 32c162-10 184 85 309 41 126-44 191 21 186 125-4 85-83 135-217 128-108-6-182-30-240-11C119 375 38 269 55 159Z"/>
+  <g stroke="#25475d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(104 41)">
+      <path d="M122 60V27"/><circle cx="122" cy="19" r="13" fill="#249b91"/>
+      <rect y="92" width="225" height="62" rx="21" fill="#8bb7c8"/>
+      <path d="M67 186h112c40 0 58 35 58 81H9c0-46 18-81 58-81Z" fill="#d2e9ee"/>
+      <rect x="19" y="51" width="192" height="142" rx="49" fill="white"/>
+      <rect x="49" y="79" width="144" height="65" rx="28" fill="#25475d" stroke="none"/>
+      <path d="M93 104v15m62-15v15" stroke="#83e5ce" stroke-width="13"/>
+      <path d="M107 162q16 15 32 0" stroke-width="6" fill="none"/>
+      <circle cx="122" cy="230" r="11" stroke="#18897e" fill="#18897e"/>
+    </g>
+    <g fill="#c8e7df">
+      <path d="m710 277-145 38q-34 8-46-25l-44-120-29-15a17 17 0 0 1-7-22q4-9 15-6l24 6-19-57a13 13 0 0 1 23-10l16 38-7-46a12 12 0 0 1 23-6l12 45 2-36a12 12 0 0 1 24 1l2 55q-1 25-21 44l43 94 117-34"/>
+      <circle cx="550" cy="283" r="13" fill="white" stroke="#168b7c"/>
+    </g>
+    <path d="M604 90q64 28 78 94m-31-15 31 15 12-33" stroke="#168b7c" fill="none"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#29495e">
+    <text x="226" y="367">Social robot</text>
+    <text x="566" y="367">Upper-limb rehabilitation</text>
+  </g>
+</svg>

@@ -1,6 +1,8 @@
 ---
 title: "NeuroVoz: a Castillian Spanish corpus of parkinsonian speech"
 excerpt: "Speech recordings from 112 Castilian Spanish speakers: 54 with Parkinson's disease and 58 healthy controls. The dataset contains 2,977 audio files; access requires a request through Zenodo."
+short_name: "NeuroVoz"
+citation_page: /publication/2024-03-04-Mendes-Laureano-et-al
 collection: portfolio
 category: "Datasets"
 paperurl: 'https://zenodo.org/records/13647600'

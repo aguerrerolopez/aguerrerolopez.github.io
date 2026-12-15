@@ -9,7 +9,7 @@
       <strong>Position:</strong> Marie Skłodowska-Curie Postdoctoral Fellow (since July 2026)<br>
       <strong>Email:</strong> <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><br>
       <strong>ORCID:</strong> <a href="{{ site.author.orcid }}">{{ site.author.orcid | remove: 'https://orcid.org/' }}</a><br>
-      <strong>Full CV:</strong> <a href="{{ '/cv/' | absolute_url }}">{{ '/cv/' | absolute_url }}</a></p>
+      <strong>Full CV:</strong> <a href="{{ site.public_url | default: site.url }}/cv/">{{ site.public_url | default: site.url }}/cv/</a></p>
     <h3>A.1. Academic qualifications</h3>
     <p>2023 — PhD in Bayesian Machine Learning applied to Personalised Medicine, Universidad Carlos III de Madrid. Thesis: Clinical microbiology with multi-view deep probabilistic models.<br>
       2020 — MSc in Information Health Engineering, Universidad Carlos III de Madrid.<br>
@@ -40,13 +40,13 @@
       </article>
       {% endif %}
     {% endfor %}
-    <p>* Equal first authorship. Full publication list and supporting links: <a href="{{ '/publications/' | absolute_url }}">{{ '/publications/' | absolute_url }}</a>.</p>
+    <p>* Equal first authorship. Full publication list and supporting links: <a href="{{ site.public_url | default: site.url }}/publications/">{{ site.public_url | default: site.url }}/publications/</a>.</p>
 
     <h2 data-cv-page-break>PART C. SELECTED RELEVANT MERITS (CONTINUED)</h2>
     <h3>C.2. Competitive funding and awards</h3>
-    <p><strong>2026 — The LOOP Zurich (co-PI).</strong> <em>{{ site.data.grants.microloop.title }}</em>. The consortium award of {{ site.data.grants.microloop.consortium_total }} includes {{ site.data.grants.microloop.imm_share }} for my group at the University of Zurich’s Institute of Medical Microbiology.</p>
+    <p><strong>2026 — The LOOP Zurich (co-PI).</strong> <em>{{ site.data.grants.microloop.title }}</em>. The consortium award of {{ site.data.grants.microloop.consortium_total }} includes {{ site.data.grants.microloop.imm_share }} allocated to the University of Zurich’s Institute of Medical Microbiology.</p>
     <p>Marie Skłodowska-Curie Postdoctoral Fellowship, European Commission, 1 July 2026–30 June 2028. OUTBRAID — OUTBreak AI-driven Detection: Enhancing MALDI-TOF outbreak detection with multimodal AI. Host: University of Zurich; supervisor: Prof. Adrian Egli. Role: funded postdoctoral fellow.</p>
-    <p><strong>2025 — Best Clinical Research Paper Award</strong>, Spanish Society of Otorhinolaryngology and Head and Neck Surgery (SEORL-CCC). Co-author of “A voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative states”, <em>Scientific Data</em> 11, 746 (2024). <a href="https://doi.org/10.1038/s41597-024-03540-5">Paper</a>; <a href="{{ '/files/certificates/2025-seorl-ccc-best-clinical-research-paper.pdf' | absolute_url }}">award certificate (PDF)</a>; <a href="https://congreso2025.seorl.net/seorl-ccc-2025/?lang=en">award results</a>.</p>
+    <p><strong>2025 — Best Clinical Research Paper Award</strong>, Spanish Society of Otorhinolaryngology and Head and Neck Surgery (SEORL-CCC). Co-author of “A voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative states”, <em>Scientific Data</em> 11, 746 (2024). <a href="https://doi.org/10.1038/s41597-024-03540-5">Paper</a>; <a href="{{ '/files/certificates/2025-seorl-ccc-best-clinical-research-paper.pdf' | relative_url }}">award certificate (PDF)</a>; <a href="https://congreso2025.seorl.net/seorl-ccc-2025/?lang=en">award results</a>.</p>
     <h3>C.3. Doctoral and thesis supervision</h3>
     <p>Ongoing doctoral co-supervision ({{ phd_cosupervisions }} projects; not completed doctorates):</p>
     {% assign short_phds = site.teaching | where: "type", "PhD co-supervision" | sort: "date" | reverse %}
@@ -59,6 +59,7 @@
     <p>Co-coordinator with Alejandro Lancho Serrano of Universidad Carlos III de Madrid teaching innovation project No. 25 (2024–2025), integrating neural networks and generative AI in a real data engineering competition.</p>
     <p>Peer review: Engineering Applications of Artificial Intelligence, Clinical Microbiology and Infection, IEEE Journal of Biomedical and Health Informatics, mSystems, and AISTATS.</p>
     <h3>C.5. Selected congress presentations and training</h3>
+    <p>Completed Leadership skills for postdocs, University of Zurich Graduate Campus, 6, 26 and 27 November 2026 (Dr. Tobias Heilmann).</p>
     <p>Completed Narration and storytelling for persuasive academic presentations, University of Zurich Graduate Campus, 28 September and 5 October 2026 (Michael Berndonner). <a href="/files/certificates/2026-10-05-uzh-narration-storytelling.pdf">Certificate of participation</a>.</p>
     {% assign short_escmid = site.talks | where: "abstract_number", "2968/O0970" | first %}
     {% assign short_ast = site.talks | where: "abstract_number", "3082/E0842" | first %}

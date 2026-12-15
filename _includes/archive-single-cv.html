@@ -16,4 +16,5 @@
   {% if post.publication_year %} ({{ post.publication_year }}){% elsif post.date %} ({{ post.date | date: "%Y" }}){% endif %}
   {% if post.defense_date %}<br>Completed. Defended {{ post.defense_date | date: "%d %B %Y" }}.{% endif %}
   {% if post.grade %} Grade: {{ post.grade }}.{% endif %}
+  {% if post.dataset %}{% include dataset.html item=post compact=true %}{% endif %}
 </li>

@@ -1,0 +1,8 @@
+{% assign art = include.item %}
+{% assign extension = art.figure_ext | default: 'png' %}
+{% capture full_image %}/images/papers/{{ art.figure }}.{{ extension }}{% endcapture %}
+<a class="preview" data-figure href="{{ full_image }}" data-credit="{{ art.figure_credit | escape }}" data-source="{{ art.figure_source | escape }}" aria-label="Enlarge {% if art.figure_label %}{{ art.figure_label | downcase }} for{% else %}figure from{% endif %} {{ art.title | escape }}">
+  <img src="{% if include.detail or extension != 'png' %}{{ full_image }}{% else %}/images/papers/thumbs/{{ art.figure }}.webp{% endif %}" alt="{{ art.figure_alt | escape }}"{% unless art.featured == 1 or include.detail %} loading="lazy"{% endunless %} decoding="async">
+  {% if art.figure_label %}<span class="preview-label">{{ art.figure_label }}</span>{% endif %}
+  {% include icon.html name="expand" %}
+</a>

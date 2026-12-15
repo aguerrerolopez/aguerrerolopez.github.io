@@ -1,5 +1,7 @@
 ---
+topics: [audio]
 title: "A voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative states"
+parent_paper: /publication/2024-07-09-Hernandez-Garcia-et-al
 collection: publications
 permalink: /publication/2024-07-09-Hernandez-Garcia-et-al-dataset
 excerpt: ''

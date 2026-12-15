@@ -1,5 +1,10 @@
 ---
+topics: [audio, robotics]
 title: "Evaluation of a VR system for Pain Management using binaural acoustic stimulation"
+figure: "vr-binaural"
+figure_alt: "The virtual reality interface lets users choose colours, environments, binaural sounds and music."
+figure_credit: "Perales et al., Fig. 6 (CC BY 4.0)"
+figure_source: "https://zenodo.org/records/18639819"
 collection: publications
 permalink: /publication/2019-09-01-Perales-et-al-1
 excerpt: ' '

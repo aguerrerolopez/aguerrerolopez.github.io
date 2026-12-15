@@ -1,5 +1,11 @@
 ---
+topics: [signals, methods]
 title: "Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance 4.0"
+figure: "rail-forecasting"
+figure_alt: "Two spectrograms compare the predicted and measured vibration signals on the rail forecasting test set."
+figure_credit: "Larese et al., arXiv preprint, Fig. 10"
+figure_source: "https://arxiv.org/pdf/2501.11730#page=14"
+preprint_url: "https://arxiv.org/abs/2501.11730"
 collection: publications
 permalink: /publication/2025-12-04-Larese-et-al
 excerpt: ''

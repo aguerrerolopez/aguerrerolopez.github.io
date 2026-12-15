@@ -1,5 +1,10 @@
 ---
+topics: [signals, methods]
 title: "Exploring the Power of Photoplethysmogram Matrix for Atrial Fibrillation Detection with Integrated Explainability"
+figure: "ppg-matrix"
+figure_alt: "A pulse signal is divided into heartbeat segments and stacked into a photoplethysmogram matrix."
+figure_credit: "Fuster-Barceló et al., Fig. 2 (© 2024 Elsevier Ltd.)"
+figure_source: "https://lightweightcryptography.com/files/CMP7.pdf"
 collection: publications
 permalink: /publication/2024-03-21-Fuster-Barcelo-et-al
 excerpt: 'Explainable deep learning for atrial fibrillation detection from PPG-derived matrix representations.'

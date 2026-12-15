@@ -1,0 +1,5 @@
+# Local redirects stay within the preview. Canonical links and exports use the public URL.
+url: http://127.0.0.1:4173
+public_url: https://aguerrerolopez.github.io
+analytics:
+  provider: false

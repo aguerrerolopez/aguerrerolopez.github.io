@@ -1,6 +1,8 @@
 ---
 title: "MALDI-TOF spectra of Clostridioides difficile ribotypes"
 excerpt: "MALDI-TOF spectra for research on Clostridioides difficile ribotype identification. Dataset metadata are public; access to the files requires a request through Zenodo."
+short_name: "C. difficile ribotypes"
+citation_page: /publication/2023-12-13-Blazquez-Sanchez-et-al
 collection: portfolio
 category: "Datasets"
 paperurl: 'https://zenodo.org/records/17140920'

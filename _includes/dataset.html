@@ -1,0 +1,12 @@
+{% assign data_path = '_portfolio/' | append: include.item.dataset | append: '.md' %}
+{% assign resource = site.portfolio | where: "path", data_path | first %}
+{% if resource %}
+  {% if include.compact %}
+    <p class="dataset-ref">Dataset · <a href="{{ resource.paperurl | escape }}">{{ resource.short_name | escape }} on Zenodo</a></p>
+  {% else %}
+    <div class="dataset-link">
+      <a href="{{ resource.paperurl | escape }}"><span>Zenodo dataset · </span>{{ resource.short_name | escape }} {% include icon.html name="external" %}</a>
+      {% if resource.citation_page %}<a href="{{ resource.citation_page | relative_url }}" aria-label="Details and citation for {{ resource.short_name | escape }}">Details &amp; citation</a>{% else %}<a href="{{ resource.url | relative_url }}" aria-label="Details for {{ resource.short_name | escape }}">Details</a>{% endif %}
+    </div>
+  {% endif %}
+{% endif %}

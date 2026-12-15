@@ -1,73 +1,35 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: Publications
 permalink: /publications/
-author_profile: true
 ---
-
-{% comment %}
-This publication list and the CV are curated for the author's professional research.
-The PIAS 2024 doctoral financial-strain symposium paper is intentionally excluded
-at the author's request because its topic is unrelated to these research outputs.
-Do not re-add it when reconciling this list with Google Scholar.
-{% endcomment %}
-
-{% if author.googlescholar %}
-  You can also find my articles on [my Google Scholar profile]({{author.googlescholar}}).
-{% endif %}
-
-<p class="pub-legend"><strong>*</strong> co-first author</p>
-
-{% include base_path %}
-
-{% assign categories_order = "Peer-review Journals,Preprints,Conference Proceedings,Conference Abstracts,Datasets,Misc" | split: "," %}
-
-{% for category in categories_order %}
-  {% assign publications_in_category = site.publications
-     | where: "category", category
-     | sort: "date"
-     | reverse %}
-
-  {% if publications_in_category.size > 0 %}
-<h2 class="category-toggle">{{ category | capitalize }} <span class="toggle-icon">+</span></h2>
-<div id="publications-{{ category | slugify }}" class="publications-section">
-      {% for post in publications_in_category %}
-        {% include archive-single.html %}
-      {% endfor %}
+{% comment %}This is a curated list. The PIAS 2024 symposium paper is excluded by the author.{% endcomment %}
+{% assign works = site.publications | where_exp: "p", "p.parent_paper == nil" | sort: 'date' | reverse %}
+<div class="page-heading">
+  <h1>Publications</h1>
+  <a class="text-link" href="{{ site.author.googlescholar | escape }}">Google Scholar {% include icon.html name="external" %}</a>
 </div>
-  {% endif %}
+{% include topics.html default="all" %}
+<div class="filters">
+  <label class="search">{% include icon.html name="search" %}<input type="search" placeholder="Search title, author or year" aria-label="Search publications"></label>
+  <select aria-label="Publication type">
+    <option value="">All types</option>
+    <option value="Peer-review Journals">Journal articles</option>
+    <option value="Preprints">Preprints</option>
+    <option value="Conference Proceedings">Conference papers</option>
+    <option value="Datasets">With datasets</option>
+    <option value="Misc">Theses</option>
+  </select>
+  <span role="status" aria-live="polite">{{ works.size }} results</span>
+</div>
+
+{% assign grouped = works | group_by_exp: 'paper', "paper.publication_year | default: paper.date | append: '' | slice: 0, 4" | sort: "name" | reverse %}
+{% for group in grouped %}
+<section class="year">
+  <h2>{{ group.name }}</h2>
+  {% for paper in group.items %}
+    {% include paper.html item=paper %}
+  {% endfor %}
+</section>
 {% endfor %}
-
-
-<script>
-var categoryToggles = document.querySelectorAll('.category-toggle');
-categoryToggles.forEach(function(toggle) {
-  toggle.addEventListener('click', function() {
-    var publicationsSection = this.nextElementSibling;
-    var toggleIcon = this.querySelector('.toggle-icon');
-    
-    if (publicationsSection.style.display === 'none') {
-      publicationsSection.style.display = 'block';
-      toggleIcon.innerHTML = '-';
-    } else {
-      publicationsSection.style.display = 'none';
-      toggleIcon.innerHTML = '+';
-    }
-  });
-});
-</script>
-
-<style>
-.category-toggle {
-  cursor: pointer;
-}
-
-.publications-section {
-  display: none;
-  margin-bottom: 20px;
-}
-
-.toggle-icon {
-  margin-left: 5px;
-}
-</style>
+<div id="no-results" hidden><p>No publications match this search.</p><button type="button" class="text-link" data-reset>Clear filters</button></div>

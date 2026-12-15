@@ -1,5 +1,11 @@
 ---
+topics: [audio]
 title: "NeuroVoz: a Castillian Spanish corpus of parkinsonian speech"
+dataset: neurovoz_db
+figure: "neurovoz"
+figure_alt: "Five voice quality ratings in the NeuroVoz corpus for controls and people with Parkinson’s disease."
+figure_credit: "Mendes-Laureano et al., Fig. 9 (CC BY-NC-ND 4.0)"
+figure_source: "https://doi.org/10.1038/s41597-024-04186-z"
 collection: publications
 permalink: /publication/2024-12-03-Mendes-Laureano-et-al
 excerpt: ''

@@ -1,5 +1,7 @@
 ---
+topics: [audio]
 title: "NeuroVoz: a Castillian Spanish corpus of parkinsonian speech"
+parent_paper: /publication/2024-12-03-Mendes-Laureano-et-al
 collection: publications
 permalink: /publication/2024-03-04-Mendes-Laureano-et-al
 excerpt: 'An open Castilian Spanish speech corpus designed to support Parkinson-related speech analysis and digital biomarker research.'

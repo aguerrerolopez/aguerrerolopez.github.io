@@ -1,6 +1,9 @@
 ---
 title: "CT-SCOPE: Annotated dataset of CT SCans for the automatic semantic segmentation of the Osseous structures of the Paranasal sinusEs"
 excerpt: "The dataset includes CT axial scans from 40 subjects, 13 of which were manually annotated with a semantic segmentation of the osseous structures of the area surrounding the paranasal sinuses."
+short_name: "CT-SCOPE"
+paperurl: 'https://zenodo.org/records/15085103'
+resource_label: 'Dataset on Zenodo'
 collection: portfolio
 category: "Datasets"
 ---

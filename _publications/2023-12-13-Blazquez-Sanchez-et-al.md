@@ -1,5 +1,7 @@
 ---
+topics: [microbiology, bioinformatics, proteomics]
 title: "MALDI-TOF spectra of Clostridioides difficile Ribotypes"
+parent_paper: /publication/2025-07-24-Blazquez-Sanchez-et-al
 collection: publications
 permalink: /publication/2023-12-13-Blazquez-Sanchez-et-al
 excerpt: ''

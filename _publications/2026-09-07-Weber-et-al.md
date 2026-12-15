@@ -1,5 +1,13 @@
 ---
+topics: [microbiology, imaging]
 title: "State-of-the-art in automated image-based species identification systems"
+featured: 3
+figure: imaging
+figure_alt: "A workflow for analysing culture plates, from imaging and colony counts to identification and validation."
+figure_credit: "Weber et al., author manuscript, Fig. 2"
+byline: "L. Weber, M. M. Hussen, B. Veeraraghavan, E. Meijer, Y. Gütlin, <strong>A. Guerrero-López</strong>, et al."
+summary: "We review how clinical laboratories use images of culture plates to detect growth, count colonies and identify microorganisms."
+figure_source: "https://doi.org/10.3389/fcimb.2026.1818023"
 collection: publications
 permalink: /publication/2026-09-07-Weber-et-al
 excerpt: 'Review article (Mini Review) on AI-based analysis of culture-plate images for microbial identification and laboratory workflows. Published 20 October 2026 in Frontiers in Cellular and Infection Microbiology, volume 16, article 1818023.'

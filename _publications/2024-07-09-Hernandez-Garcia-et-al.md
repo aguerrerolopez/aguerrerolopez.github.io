@@ -1,5 +1,11 @@
 ---
+topics: [audio]
 title: "A voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative states"
+dataset: cuco_db
+figure: "cuco"
+figure_alt: "Spectrograms and formant trajectories of a sustained vowel from a control participant and a patient before sinus surgery."
+figure_credit: "Hernández-García et al., Fig. 6 (CC BY 4.0)"
+figure_source: "https://doi.org/10.1038/s41597-024-03540-5"
 collection: publications
 permalink: /publication/2024-07-09-Hernandez-Garcia-et-al
 excerpt: 'Winner of the 2025 SEORL-CCC Best Clinical Research Paper Award.'

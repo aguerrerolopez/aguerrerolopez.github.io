@@ -1,5 +1,10 @@
 ---
+topics: [microbiology, bioinformatics, proteomics]
 title: "MALDI-ST: A deep learning-based framework for rapid bacterial strain typing using MALDI-TOF mass spectra"
+figure: "maldi-st"
+figure_alt: "Paired projections compare raw spectra with the representations learned by MALDI-ST for four species."
+figure_credit: "Nguyen et al., medRxiv preprint, Fig. 2 (CC BY-NC-ND 4.0)"
+figure_source: "https://doi.org/10.64898/2026.08.08.26359928"
 collection: publications
 permalink: /publication/2026-08-10-Nguyen-et-al
 excerpt: 'A deep learning framework for rapid MALDI-TOF-based strain typing across four clinically important bacterial species, including external validation and interpretable spectral signatures.'

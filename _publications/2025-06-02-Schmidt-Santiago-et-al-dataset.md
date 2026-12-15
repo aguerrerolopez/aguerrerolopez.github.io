@@ -1,5 +1,7 @@
 ---
+topics: [microbiology, bioinformatics, proteomics]
 title: "MARISMa: a routine MALDI-TOF MS dataset from 2018 to 2024 from Spain"
+parent_paper: /publication/2025-06-01-Schmidt-Santiago-et-al
 collection: publications
 permalink: /publication/2025-06-02-Schmidt-Santiago-et-al-dataset
 excerpt: ''

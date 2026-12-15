@@ -1,5 +1,11 @@
 ---
+topics: [microbiology, bioinformatics, proteomics]
 title: "Automatic Discrimination of Species within the Enterobacter cloacae Complex Using Matrix-Assisted Laser Desorption Ionization–Time of Flight Mass Spectrometry and Supervised Algorithms"
+figure: "enterobacter"
+figure_alt: "MALDI-TOF spectra form distinct clusters for four Enterobacter species and Klebsiella aerogenes."
+figure_credit: "Candela et al., bioRxiv preprint, Fig. 2 (CC BY-NC-ND 4.0)"
+figure_source: "https://doi.org/10.1101/2021.11.02.467040"
+preprint_url: "https://doi.org/10.1101/2021.11.02.467040"
 collection: publications
 permalink: /publication/2023-04-01-Enterobacters
 excerpt: 'Supervised learning for species-level discrimination within the Enterobacter cloacae complex using routine MALDI-TOF measurements.'

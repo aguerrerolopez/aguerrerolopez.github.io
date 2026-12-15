@@ -1,5 +1,10 @@
 ---
+topics: [microbiology]
 title: "How ready are we to use artificial intelligence in our fight against antimicrobial resistance? An ESGAID and EAAS perspective"
+figure: "esgaid-ai"
+figure_alt: "The diagram links resistance data, machine learning, model validation and clinical applications in a One Health framework."
+figure_credit: "Giacobbe et al., ESGAID and EAAS author manuscript, Fig. 2"
+figure_source: "https://doi.org/10.1080/14787210.2026.2625382"
 collection: publications
 permalink: /publication/2026-02-04-Giacobbe-et-al
 excerpt: 'Published perspective from ESGAID and EAAS on AI for antimicrobial resistance. Last individual author.'

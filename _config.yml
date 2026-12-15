@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Alejandro Guerrero-López"
 title_separator          : "-"
 name                     : &name "Alejandro Guerrero-López"
-description              : &description "Applied machine learning for healthcare and medical data science. Building trustworthy AI, multimodal decision-support tools, and open-source resources for biomedicine."
+description              : &description "AI for health at the University of Zurich. Research in clinical microbiology, medical imaging and speech analysis."
 url                      : "https://aguerrerolopez.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "aguerrerolopez/aguerrerolopez.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Alejandro Guerrero-López"
   avatar           : "profile.png"
-  bio              : "Applied ML for healthcare and medical data science. Trustworthy AI, multimodal decision-support, and open-source tools."
+  bio              : "AI for health, with a focus on clinical microbiology."
   location         : "Zurich, Switzerland."
   employer         : "University of Zurich"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -123,6 +123,22 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/cv_postdoc.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/year-archive.html
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -255,7 +271,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/Zurich # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

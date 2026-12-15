@@ -1,0 +1,28 @@
+{% assign work = include.item %}
+{% assign kind = work.category %}
+{% assign year = work.date | date: "%Y" %}{% assign year = work.publication_year | default: year %}
+{% assign url = work.paperurl | default: work.preprint_url | default: work.preprinturl | replace: 'http://aguerrerolopez.github.io/', '/' | replace: 'https://aguerrerolopez.github.io/', '/' %}
+{% assign manuscript = work.preprint_url | default: work.preprinturl %}
+<article class="paper{% if work.figure %} illustrated{% endif %}" data-type="{{ kind | escape }}" data-year="{{ year }}" data-topics="{{ work.topics | join: ' ' }}"{% if work.featured %} data-featured{% elsif include.home %} hidden{% endif %}>
+  {% if work.figure %}{% include figure.html item=work %}{% endif %}
+  <div class="paper-copy">
+    <h3><a href="{{ work.url | relative_url }}">{{ work.title | escape }}</a></h3>
+    {% if work.byline %}<p class="authors">{{ work.byline }}</p>{% endif %}
+    <p class="venue">{{ work.venue | escape }}{% if work.status == 'accepted' %} · Accepted{% elsif kind == 'Preprints' %} · Preprint{% elsif kind == 'Datasets' %} · Dataset{% elsif kind == 'Misc' %} · Thesis{% endif %} · {{ year }}</p>
+    <div class="paper-actions">
+      {% if url %}<a href="{{ url | escape }}">{% include icon.html name="paper" %}{% if kind == 'Datasets' %}Dataset{% elsif kind == 'Preprints' or work.paperurl == nil %}Preprint{% elsif kind == 'Misc' %}Thesis{% else %}Paper{% endif %}</a>{% endif %}
+      {% if manuscript and work.paperurl %}<a href="{{ manuscript }}">{% include icon.html name="paper" %}Preprint</a>{% endif %}
+      {% if work.codeurl %}<a href="{{ work.codeurl }}">{% include icon.html name="code" %}Code</a>{% endif %}
+      {% if work.citation %}<button type="button" data-panel="cite" aria-expanded="false" aria-controls="cite-{{ work.url | slugify }}">{% include icon.html name="quote" %}Cite</button>{% endif %}
+      {% if work.summary %}<button type="button" data-panel="summary" aria-expanded="false" aria-controls="summary-{{ work.url | slugify }}">Summary {% include icon.html name="down" %}</button>{% endif %}
+    </div>
+    {% if work.dataset %}{% include dataset.html item=work %}{% endif %}
+    {% if work.citation %}
+    <div class="paper-panel" id="cite-{{ work.url | slugify }}" hidden>
+      <p>{{ work.citation }}</p>
+      <button type="button" class="text-link" data-copy>Copy citation</button>
+    </div>
+    {% endif %}
+    {% if work.summary %}<div class="paper-panel" id="summary-{{ work.url | slugify }}" hidden><p>{{ work.summary }}</p></div>{% endif %}
+  </div>
+</article>

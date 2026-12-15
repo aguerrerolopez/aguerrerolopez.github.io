@@ -1,116 +1,62 @@
 ---
-layout: archive
-title: "Teaching & Mentoring"
+layout: academic
+title: "Teaching & mentoring"
 permalink: /teaching/
-author_profile: true
+groups:
+  - { type: PhD co-supervision, heading: Doctoral co-supervision, anchor: phd-section }
+  - { type: Undergraduate course, heading: Undergraduate courses, anchor: undergraduate-section, show: 4 }
+  - { type: Master course, heading: Master’s courses, anchor: master-section }
+  - { type: Corporate training, heading: Professional training, anchor: corporate-section }
+  - { type: Bachelor Thesis, heading: Bachelor’s theses, anchor: bt-section, show: 3 }
+  - { type: Master Thesis, heading: Master’s theses, anchor: mt-section, show: 2 }
 ---
 
-{% include base_path %}
-
-{% assign undergrad_courses = site.teaching | where: "type", "Undergraduate course" | size %}
-{% assign master_courses = site.teaching | where: "type", "Master course" | size %}
-{% assign corporate_training = site.teaching | where: "type", "Corporate training" | size %}
-{% assign taught_courses = undergrad_courses | plus: master_courses | plus: corporate_training %}
-{% assign bachelor_theses = site.teaching | where: "type", "Bachelor Thesis" | size %}
-{% assign master_theses = site.teaching | where: "type", "Master Thesis" | size %}
-{% assign phd_cosupervisions = site.teaching | where: "type", "PhD co-supervision" | size %}
-{% assign teaching_newest_first = site.teaching | sort: "date" | reverse %}
-
-I see teaching as part of training the next generation of researchers and practitioners in AI for healthcare. My teaching has focused on machine learning, deep learning, and applied health data science across undergraduate, master's, and professional settings.
-
-To date, I have contributed to **{{ taught_courses }} taught courses**, supervised **{{ bachelor_theses }} BSc theses** and **{{ master_theses }} MSc theses**, and I currently **co-supervise {{ phd_cosupervisions }} PhD students**.
-
-<script>
-function toggleSection(sectionId) {
-  var sectionContent = document.getElementById(sectionId);
-  var toggleIcon = document.getElementById("toggle-icon-" + sectionId);
-  
-  if (sectionContent.style.display === "none") {
-    sectionContent.style.display = "block";
-    toggleIcon.innerHTML = "-";
-  } else {
-    sectionContent.style.display = "none";
-    toggleIcon.innerHTML = "+";
-  }
-}
-</script>
-
-<style>
-.section-toggle {
-  cursor: pointer;
-  margin-bottom: 5px;
-}
-
-.section-content {
-  display: none;
-  margin-bottom: 20px;
-}
-
-.toggle-icon {
-  margin-left: 5px;
-}
-</style>
-
-<!-- Undergraduate Courses -->
-<h2 class="section-toggle" onclick="toggleSection('undergraduate-section')">Undergraduate Courses <span id="toggle-icon-undergraduate-section" class="toggle-icon">+</span></h2>
-<div id="undergraduate-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "Undergraduate course" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
+<div class="page-heading">
+  <h1>Teaching &amp; mentoring</h1>
+  <p>I teach machine learning and bioinformatics, with a focus on clinical applications.
+    <a class="text-link" href="{{ '/software-data/#teaching' | relative_url }}">Workshop materials</a></p>
+  <nav class="catalog-links" aria-label="Teaching sections">
+    <a href="#phd-section">PhD projects</a> · <a href="#undergraduate-section">Courses</a> · <a href="#bt-section">Theses</a>
+  </nav>
 </div>
 
-<!-- Bachelor Theses -->
-<h2 class="section-toggle" onclick="toggleSection('bt-section')">Bachelor Theses <span id="toggle-icon-bt-section" class="toggle-icon">+</span></h2>
-<div id="bt-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "Bachelor Thesis" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
-</div>
+{% for group in page.groups %}
+  {% assign entries = site.teaching | where: "type", group.type | sort: "date" | reverse %}
+  {% if entries.size > 0 %}
+  <section class="catalog-section" id="{{ group.anchor }}">
+    <h2>{{ group.heading }}</h2>
+    {% for post in entries %}
+      {% if group.show and forloop.index0 == group.show %}
+      <details class="catalog-more">
+        <summary>Earlier {{ group.heading | downcase }} ({{ entries.size | minus: group.show }})</summary>
+      {% endif %}
+      {% assign student = post.student | default: post.students %}
+      {% assign prefix = student | append: " — " %}
+      {% assign title = post.title | remove_first: prefix | replace: "Difussion", "Diffusion" %}
+      <article class="catalog-row dated">
+        {% if post.status == "In progress" or post.status == "Ongoing" %}
+        <span class="catalog-date">Current</span>
+        {% else %}
+        <time datetime="{{ post.date | date: '%Y' }}">{{ post.date | date: "%Y" }}</time>
+        {% endif %}
+        <div>
+          <h3><a href="{{ post.url | relative_url }}">{{ title | escape }}</a></h3>
+          <p>{% if student %}{{ student | escape }} · {% endif %}{{ post.venue | escape }}</p>
+        </div>
+      </article>
+    {% endfor %}
+    {% if group.show and entries.size > group.show %}</details>{% endif %}
+  </section>
+  {% endif %}
+{% endfor %}
 
-<!-- Master Programs -->
-<h2 class="section-toggle" onclick="toggleSection('master-section')">Master Programs <span id="toggle-icon-master-section" class="toggle-icon">+</span></h2>
-<div id="master-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "Master course" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
-</div>
-
-<!-- Master Theses -->
-<h2 class="section-toggle" onclick="toggleSection('mt-section')">Master Theses <span id="toggle-icon-mt-section" class="toggle-icon">+</span></h2>
-<div id="mt-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "Master Thesis" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
-</div>
-
-<!-- PhD Co-supervision -->
-<h2 class="section-toggle" onclick="toggleSection('phd-section')">PhD Co-supervision <span id="toggle-icon-phd-section" class="toggle-icon">+</span></h2>
-<div id="phd-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "PhD co-supervision" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
-</div>
-
-
-<!-- Corporate Training -->
-<h2 class="section-toggle" onclick="toggleSection('corporate-section')">Corporate Training <span id="toggle-icon-corporate-section" class="toggle-icon">+</span></h2>
-<div id="corporate-section" class="section-content">
-  {% for post in teaching_newest_first %}
-    {% if post.type == "Corporate training" %}
-      {% include archive-single.html %}
-    {% endif %}
-  {% endfor %}
-</div>
-
-<h2>Teaching innovation projects</h2>
-{% include teaching-innovation.html %}
+<section class="catalog-section">
+  <h2>Teaching innovation</h2>
+  <article class="catalog-row dated">
+    <span class="catalog-date">2024–25</span>
+    <div>
+      <h3>Neural networks in a data engineering competition</h3>
+      <p>I co-led this project with Alejandro Lancho Serrano at Universidad Carlos III de Madrid. Students combined neural networks and generative AI in a competition as part of the Neural Networks course.</p>
+    </div>
+  </article>
+</section>

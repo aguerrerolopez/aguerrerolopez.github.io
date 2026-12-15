@@ -1,5 +1,13 @@
 ---
+topics: [audio, methods]
 title: "A model for the automatic phonemic grouping of Parkinsonian speech"
+featured: 2
+figure: marta
+figure_alt: "MARTA groups speech sounds by learning a representation of short spectrograms."
+figure_credit: "Guerrero-López et al., MARTA preprint, Fig. 1"
+byline: "<strong>A. Guerrero-López</strong>, J. D. Arias-Londoño, S. Shattuck-Hufnagel and J. I. Godino-Llorente"
+summary: "MARTA groups short segments of speech by their acoustic properties. We use these groups to study changes in pronunciation associated with Parkinson’s disease."
+figure_source: "https://doi.org/10.36227/techrxiv.171084943.31044695/v1"
 collection: publications
 permalink: /publication/2024-03-19-Guerrero-Lopez-et-al
 excerpt: 'MARTA, developed during my postdoctoral research at Universidad Politécnica de Madrid. First-author paper published in Engineering Applications of Artificial Intelligence, volume 184, article 116378.'

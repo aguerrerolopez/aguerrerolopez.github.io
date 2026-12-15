@@ -1,5 +1,10 @@
 ---
+topics: [microbiology]
 title: "ESCMID workshop: Artificial intelligence and machine learning in medical microbiology diagnostics"
+figure: "escmid-ai"
+figure_alt: "A flowchart guides model selection for microbiology research using sample size, data type and the need to interpret predictions."
+figure_credit: "Greutmann et al., ESCMID workshop author manuscript, Fig. 2"
+figure_source: "https://doi.org/10.1016/j.micinf.2025.105562"
 collection: publications
 permalink: /publication/2025-09-02-Greutmann-et-al
 excerpt: ''

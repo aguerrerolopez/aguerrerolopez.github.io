@@ -63,5 +63,6 @@
       <p>Download <a href=" {{ post.paperurl }} "><u>here</u></a></p>
     {% endif %}
 
+    {% if post.dataset %}{% include dataset.html item=post compact=true %}{% endif %}
   </article>
 </div>

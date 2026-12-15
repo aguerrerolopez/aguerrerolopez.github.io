@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="435" viewBox="0 0 780 435" role="img" aria-labelledby="title desc">
+  <title id="title">MALDI-TOF MS reporting checklist</title>
+  <desc id="desc">Visual summary of Meijer et al. The expert panel and 146 survey responses informed a checklist covering 30 items in 6 domains for 3 use cases.</desc>
+  <rect width="780" height="435" fill="white"/>
+  <defs>
+    <g id="tick" fill="none" stroke="#177867" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="32" height="32" rx="6" stroke="#82bcb3" stroke-width="3"/>
+      <path d="m7 15 8 8 16-19"/>
+    </g>
+  </defs>
+  <g transform="translate(35 56)">
+    <rect x="26" y="14" rx="18" width="197" height="267" fill="#cbe4e4" transform="rotate(7 124 150)"/>
+    <rect x="5" y="13" rx="18" width="207" height="273" fill="#eef7f6" stroke="#346070" stroke-width="6"/>
+    <rect x="54" y="0" width="110" height="40" rx="11" fill="#346070"/>
+    <use href="#tick" x="33" y="70"/><use href="#tick" x="33" y="139"/><use href="#tick" x="33" y="208"/>
+    <path stroke="#518896" stroke-width="9" stroke-linecap="round" d="M88 77h90m-90 22h60m-60 47h90m-90 22h54m-54 47h90m-90 22h67"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <text font-weight="bold" font-size="31" x="317" y="98" fill="#234453">MALDI-TOF MS reporting</text>
+    <path d="M317 126h430M317 260h430" stroke="#cddde1" stroke-width="3"/>
+    <g text-anchor="middle" font-size="62" font-weight="bold" fill="#157969">
+      <text x="371" y="197">30</text><text x="515" y="197">6</text><text x="671" y="197">3</text>
+    </g>
+    <g fill="#384e60" font-size="26" text-anchor="middle">
+      <text x="371" y="232">items</text><text x="515" y="232">domains</text><text x="671" y="232">use cases</text>
+    </g>
+    <g font-size="25" fill="#365668">
+      <text x="317" y="307">Expert panel from 7 countries</text>
+      <text x="317" y="345">146 survey responses</text>
+    </g>
+  </g>
+</svg>

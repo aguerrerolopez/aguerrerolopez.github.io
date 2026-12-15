@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 32 0 R 46 0 R 62 0 R 80 0 R 97 0 R 112 0 R 131 0 R 146 0 R 166 0 R 177 0 R 201 0 R] /Count 12 >>
+<< /Type /Pages /Kids [5 0 R 34 0 R 49 0 R 63 0 R 83 0 R 102 0 R 116 0 R 135 0 R 149 0 R 167 0 R 180 0 R] /Count 11 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -12,1567 +12,1558 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R] >>
 endobj
 6 0 obj
-<< /Length 6441 >>
+<< /Length 6279 >>
 stream
 
 BT
 /F2 16 Tf
 1 0 0 1 42 797.89 Tm
-(CV) Tj
+(Detailed CV) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 770.41 Tm
-(Data scientist working in healthcare and clinical solutions, with current emphasis on clinical) Tj
+(Alejandro Guerrero-L\363pez \267 aguerrero@imm.uzh.ch \267 ORCID) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 758.25 Tm
-(  microbiology, trustworthy biomedical AI, and open-source software. My long-term goal is to build an) Tj
+1 0 0 1 42 753.25 Tm
+(I am a Marie Sklodowska-Curie Postdoctoral Fellow at the University of Zurich. I develop machine) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 746.09 Tm
-(  independent research group focused on clinical AI systems that help health professionals and biomedical) Tj
+1 0 0 1 42 741.09 Tm
+(  learning methods for clinical microbiology, with a focus on bacterial identification, antibiotic) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 733.93 Tm
-(  researchers solve real problems with multimodal data.) Tj
+1 0 0 1 42 728.93 Tm
+(  resistance and outbreak detection. My earlier work spans speech, cardiology and medical imaging.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 716.77 Tm
-(My profile combines competitive funding, collaborative translational research, supervision, and open) Tj
+1 0 0 1 42 711.77 Tm
+(I have 28 papers \(19 published journal articles, 2 accepted journal articles, 5 preprints, and 2) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 704.61 Tm
-(  science. I hold a Marie Sklodowska-Curie Postdoctoral Fellowship \(MSCA PF\), and my work spans) Tj
+1 0 0 1 42 699.61 Tm
+(  conference proceedings contributions\), including 8 first/co-first-author and 3 senior/last-author) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 692.45 Tm
-(  microbiology, speech, cardiology, and medical imaging under a common agenda of applied AI for health.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 675.29 Tm
-(I have 28 papers \(18 published journal articles, 2 accepted journal articles, 6 preprints, and 2) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 663.13 Tm
-(  conference proceedings contributions\), including 8 first/co-first-author and 2 senior/last-author) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 650.97 Tm
+1 0 0 1 42 687.45 Tm
 (  papers. My Google Scholar profile reports an h-index of 10 and 306 citations \(updated November 30,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 638.81 Tm
+1 0 0 1 42 675.29 Tm
 (  2026\).) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 611.65 Tm
+1 0 0 1 42 648.13 Tm
 (Academic background) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 585.17 Tm
+1 0 0 1 42 621.65 Tm
 (- Ph.D. in Bayesian Machine Learning applied to Personalised Medicine, Universidad Carlos III de) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 573.01 Tm
+1 0 0 1 42 609.49 Tm
 (  Madrid, May 2023) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 558.85 Tm
+1 0 0 1 42 595.33 Tm
 (- M.Sc. in Information Health Engineering, Universidad Carlos III de Madrid, June 2020) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 544.69 Tm
+1 0 0 1 42 581.17 Tm
 (- B.Sc. in Telematic Engineering, Universitat de les Illes Balears, June 2019) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 519.53 Tm
+1 0 0 1 42 556.01 Tm
 (Professional history) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 485.05 Tm
+1 0 0 1 42 521.53 Tm
 (Academic experience) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 465.69 Tm
+1 0 0 1 42 502.17 Tm
 (- 2025-: Postdoctoral researcher) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 451.53 Tm
+1 0 0 1 62 488.01 Tm
 (- Company: University of Zurich, Institute for Medical Microbiology, Applied Microbiology Research) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 439.37 Tm
+1 0 0 1 62 475.85 Tm
 (  \(AMR\) lab) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 425.21 Tm
+1 0 0 1 62 461.69 Tm
 (- Field: Data science applied to microbiology) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 411.05 Tm
+1 0 0 1 62 447.53 Tm
 (- 07/2026-06/2028: Marie Sklodowska-Curie Postdoctoral Fellow \(MSCA PF\)) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 396.89 Tm
+1 0 0 1 62 433.37 Tm
 (- 07/2025-06/2026: Postdoctoral researcher) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 382.73 Tm
+1 0 0 1 62 419.21 Tm
 (- Supervisor: Prof. Adrian Egli) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 368.57 Tm
+1 0 0 1 42 405.05 Tm
 (- 2024-2025: Visiting professor in data science) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 354.41 Tm
+1 0 0 1 62 390.89 Tm
 (- Company: Universidad Carlos III de Madrid, Signal Theory and Communications Department) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 340.25 Tm
+1 0 0 1 62 376.73 Tm
 (- Field: Bayesian machine learning) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 326.09 Tm
+1 0 0 1 62 362.57 Tm
 (- Reference: Prof. Pablo M. Olmos) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 311.93 Tm
+1 0 0 1 42 348.41 Tm
 (- 2023-2024: Postdoctoral researcher) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 297.77 Tm
+1 0 0 1 62 334.25 Tm
 (- Company: Universidad Polit\351cnica de Madrid, Bioengineering and Optoelectronics Group) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 283.61 Tm
+1 0 0 1 62 320.09 Tm
 (- Field: Bayesian machine learning applied to speech) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 269.45 Tm
+1 0 0 1 62 305.93 Tm
 (- Supervisor: Prof. Juan Ignacio Godino Llorente) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 255.29 Tm
+1 0 0 1 42 291.77 Tm
 (- 2020-2023: Ph.D. candidate) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 241.13 Tm
+1 0 0 1 62 277.61 Tm
 (- Company: Universidad Carlos III de Madrid, Signal Theory and Communications Department and) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 228.97 Tm
+1 0 0 1 62 265.45 Tm
 (  Gregorio Mara\361\363n Health Research Institute, Microbiology and Infectious Diseases Department) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 214.81 Tm
+1 0 0 1 62 251.29 Tm
 (- Field: Bayesian machine learning and its application to microbiology) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 200.65 Tm
+1 0 0 1 62 237.13 Tm
 (- Supervisors: Prof. Pablo M. Olmos and Dr. Vanessa G\363mez-Verdejo at the university and Dr. Bel\351n) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 188.49 Tm
+1 0 0 1 62 224.97 Tm
 (  Rodr\355guez-S\341nchez at the hospital.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 174.33 Tm
+1 0 0 1 42 210.81 Tm
 (- 2019-2020: Research Assistant) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 160.17 Tm
+1 0 0 1 62 196.65 Tm
 (- Company: Universidad Carlos III de Madrid, Signal Theory and Communications Department) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 146.01 Tm
+1 0 0 1 62 182.49 Tm
 (- Field: Bayesian machine learning) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 131.85 Tm
+1 0 0 1 62 168.33 Tm
 (- Supervisor: Prof. Pablo M. Olmos) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 117.69 Tm
+1 0 0 1 42 154.17 Tm
 (- 2017-2018: Research Assistant) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 103.53 Tm
+1 0 0 1 62 140.01 Tm
 (- Company: Universitat de les Illes Balears, UGIVIA group) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 89.37 Tm
+1 0 0 1 62 125.85 Tm
 (- Field: Computer Vision) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 75.21 Tm
+1 0 0 1 62 111.69 Tm
 (- Supervisors: Prof. Francisco J. Perales and Dr. Silvia Ramis) Tj
 ET
-0 0 1 RG
-0.5 w
-106.22 649.97 m
-214.9 649.97 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-392.74 584.17 m
-516.24 584.17 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 572.01 m
-81.52 572.01 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-254.42 557.85 m
-412.5 557.85 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-209.96 543.69 m
-368.04 543.69 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-225.02 450.53 m
-392.98 450.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-402.86 450.53 m
-546.12 450.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-71.88 438.37 m
-116.34 438.37 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-131.16 381.73 m
-215.14 381.73 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-116.34 353.41 m
-274.42 353.41 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-126.22 325.09 m
-225.02 325.09 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-116.34 296.77 m
-279.36 296.77 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-289.24 296.77 m
-486.84 296.77 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-131.16 268.45 m
-299.12 268.45 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-116.34 240.13 m
-274.42 240.13 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-71.88 227.97 m
-279.36 227.97 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-136.1 199.65 m
-234.9 199.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-259.6 199.65 m
-383.1 199.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-496.72 199.65 m
-541.18 199.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-71.88 187.49 m
-155.86 187.49 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-116.34 159.17 m
-274.42 159.17 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-131.16 130.85 m
-229.96 130.85 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-284.3 102.53 m
-313.94 102.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-136.1 74.21 m
-264.54 74.21 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-289.24 74.21 m
-368.28 74.21 l
-S
-0 0 0 RG
-endstream
-endobj
-7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [106.22 648.97 214.9 660.47] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.com/citations?user=z1Cqb6AAAAAJ&hl=es) >> >>
-endobj
-8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [392.74 583.17 516.24 594.67] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 571.01 81.52 582.51] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [254.42 556.85 412.5 568.35] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [209.96 542.69 368.04 554.19] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/es/) >> >>
-endobj
-12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [225.02 449.53 392.98 461.03] /Border [0 0 0] /A << /S /URI /URI (https://www.imm.uzh.ch/) >> >>
-endobj
-13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [402.86 449.53 546.12 461.03] /Border [0 0 0] /A << /S /URI /URI (https://appliedmicrobiologyresearch.net/) >> >>
-endobj
-14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [71.88 437.37 116.34 448.87] /Border [0 0 0] /A << /S /URI /URI (https://appliedmicrobiologyresearch.net/) >> >>
-endobj
-15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [131.16 380.73 215.14 392.23] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/adrian-egli-90b970b9/) >> >>
-endobj
-16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.34 352.41 274.42 363.91] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [126.22 324.09 225.02 335.59] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
-endobj
-18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.34 295.77 279.36 307.27] /Border [0 0 0] /A << /S /URI /URI (https://www.upm.es/) >> >>
-endobj
-19 0 obj
-<< /Type /Annot /Subtype /Link /Rect [289.24 295.77 486.84 307.27] /Border [0 0 0] /A << /S /URI /URI (https://www.upm.es/recursosidi/en/map/en_bioengineering-and-optoelectronics-research-group/) >> >>
-endobj
-20 0 obj
-<< /Type /Annot /Subtype /Link /Rect [131.16 267.45 299.12 278.95] /Border [0 0 0] /A << /S /URI /URI (https://ssr.upm.es/en/personal-3/) >> >>
-endobj
-21 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.34 239.13 274.42 250.63] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-22 0 obj
-<< /Type /Annot /Subtype /Link /Rect [71.88 226.97 279.36 238.47] /Border [0 0 0] /A << /S /URI /URI (https://www.iisgm.com/) >> >>
-endobj
-23 0 obj
-<< /Type /Annot /Subtype /Link /Rect [136.1 198.65 234.9 210.15] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
-endobj
-24 0 obj
-<< /Type /Annot /Subtype /Link /Rect [259.6 198.65 383.1 210.15] /Border [0 0 0] /A << /S /URI /URI (https://vanessa.webs.tsc.uc3m.es/) >> >>
-endobj
-25 0 obj
-<< /Type /Annot /Subtype /Link /Rect [496.72 198.65 541.18 210.15] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.es/citations?user=W9sZbBoAAAAJ&hl=es) >> >>
-endobj
-26 0 obj
-<< /Type /Annot /Subtype /Link /Rect [71.88 186.49 155.86 197.99] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.es/citations?user=W9sZbBoAAAAJ&hl=es) >> >>
-endobj
-27 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.34 158.17 274.42 169.67] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
-endobj
-28 0 obj
-<< /Type /Annot /Subtype /Link /Rect [131.16 129.85 229.96 141.35] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
-endobj
-29 0 obj
-<< /Type /Annot /Subtype /Link /Rect [284.3 101.53 313.94 113.03] /Border [0 0 0] /A << /S /URI /URI (http://ugivia.uib.es/membres/) >> >>
-endobj
-30 0 obj
-<< /Type /Annot /Subtype /Link /Rect [136.1 73.21 264.54 84.71] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/personal/ABDMyNjY/) >> >>
-endobj
-31 0 obj
-<< /Type /Annot /Subtype /Link /Rect [289.24 73.21 368.28 84.71] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/personal/ABjExMTI3OA/) >> >>
-endobj
-32 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R /Annots [34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R] >>
-endobj
-33 0 obj
-<< /Length 5410 >>
-stream
 
 BT
 /F2 12 Tf
-1 0 0 1 42 788.89 Tm
+1 0 0 1 42 89.53 Tm
 (Industry experience) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 769.53 Tm
+1 0 0 1 42 70.17 Tm
 (- 2018-2019: Telecommunication Engineer) Tj
 ET
+0 0 1 RG
+0.5 w
+175.38 769.41 m
+274.18 769.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+289 769.41 m
+313.7 769.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+106.22 686.45 m
+214.9 686.45 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+392.74 620.65 m
+516.24 620.65 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 608.49 m
+81.52 608.49 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+254.42 594.33 m
+412.5 594.33 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+209.96 580.17 m
+368.04 580.17 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+225.02 487.01 m
+392.98 487.01 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+402.86 487.01 m
+546.12 487.01 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+71.88 474.85 m
+116.34 474.85 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+131.16 418.21 m
+215.14 418.21 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+116.34 389.89 m
+274.42 389.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+126.22 361.57 m
+225.02 361.57 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+116.34 333.25 m
+279.36 333.25 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+289.24 333.25 m
+486.84 333.25 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+131.16 304.93 m
+299.12 304.93 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+116.34 276.61 m
+274.42 276.61 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+71.88 264.45 m
+279.36 264.45 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+136.1 236.13 m
+234.9 236.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+259.6 236.13 m
+383.1 236.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+496.72 236.13 m
+541.18 236.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+71.88 223.97 m
+155.86 223.97 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+116.34 195.65 m
+274.42 195.65 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+131.16 167.33 m
+229.96 167.33 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+284.3 139.01 m
+313.94 139.01 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+136.1 110.69 m
+264.54 110.69 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+289.24 110.69 m
+368.28 110.69 l
+S
+0 0 0 RG
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [175.38 768.41 274.18 779.91] /Border [0 0 0] /A << /S /URI /URI (mailto:aguerrero@imm.uzh.ch) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [289 768.41 313.7 779.91] /Border [0 0 0] /A << /S /URI /URI (https://orcid.org/0000-0001-8869-3363) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [106.22 685.45 214.9 696.95] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.com/citations?user=z1Cqb6AAAAAJ&hl=es) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [392.74 619.65 516.24 631.15] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 607.49 81.52 618.99] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [254.42 593.33 412.5 604.83] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [209.96 579.17 368.04 590.67] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/es/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [225.02 486.01 392.98 497.51] /Border [0 0 0] /A << /S /URI /URI (https://www.imm.uzh.ch/) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [402.86 486.01 546.12 497.51] /Border [0 0 0] /A << /S /URI /URI (https://appliedmicrobiologyresearch.net/) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [71.88 473.85 116.34 485.35] /Border [0 0 0] /A << /S /URI /URI (https://appliedmicrobiologyresearch.net/) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [131.16 417.21 215.14 428.71] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/adrian-egli-90b970b9/) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.34 388.89 274.42 400.39] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [126.22 360.57 225.02 372.07] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.34 332.25 279.36 343.75] /Border [0 0 0] /A << /S /URI /URI (https://www.upm.es/) >> >>
+endobj
+21 0 obj
+<< /Type /Annot /Subtype /Link /Rect [289.24 332.25 486.84 343.75] /Border [0 0 0] /A << /S /URI /URI (https://www.upm.es/recursosidi/en/map/en_bioengineering-and-optoelectronics-research-group/) >> >>
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Link /Rect [131.16 303.93 299.12 315.43] /Border [0 0 0] /A << /S /URI /URI (https://ssr.upm.es/en/personal-3/) >> >>
+endobj
+23 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.34 275.61 274.42 287.11] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+24 0 obj
+<< /Type /Annot /Subtype /Link /Rect [71.88 263.45 279.36 274.95] /Border [0 0 0] /A << /S /URI /URI (https://www.iisgm.com/) >> >>
+endobj
+25 0 obj
+<< /Type /Annot /Subtype /Link /Rect [136.1 235.13 234.9 246.63] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Link /Rect [259.6 235.13 383.1 246.63] /Border [0 0 0] /A << /S /URI /URI (https://vanessa.webs.tsc.uc3m.es/) >> >>
+endobj
+27 0 obj
+<< /Type /Annot /Subtype /Link /Rect [496.72 235.13 541.18 246.63] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.es/citations?user=W9sZbBoAAAAJ&hl=es) >> >>
+endobj
+28 0 obj
+<< /Type /Annot /Subtype /Link /Rect [71.88 222.97 155.86 234.47] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.es/citations?user=W9sZbBoAAAAJ&hl=es) >> >>
+endobj
+29 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.34 194.65 274.42 206.15] /Border [0 0 0] /A << /S /URI /URI (https://www.uc3m.es/Home) >> >>
+endobj
+30 0 obj
+<< /Type /Annot /Subtype /Link /Rect [131.16 166.33 229.96 177.83] /Border [0 0 0] /A << /S /URI /URI (https://olmos-pm.github.io/) >> >>
+endobj
+31 0 obj
+<< /Type /Annot /Subtype /Link /Rect [284.3 138.01 313.94 149.51] /Border [0 0 0] /A << /S /URI /URI (http://ugivia.uib.es/membres/) >> >>
+endobj
+32 0 obj
+<< /Type /Annot /Subtype /Link /Rect [136.1 109.69 264.54 121.19] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/personal/ABDMyNjY/) >> >>
+endobj
+33 0 obj
+<< /Type /Annot /Subtype /Link /Rect [289.24 109.69 368.28 121.19] /Border [0 0 0] /A << /S /URI /URI (https://www.uib.es/personal/ABjExMTI3OA/) >> >>
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R /Annots [36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R] >>
+endobj
+35 0 obj
+<< /Length 5431 >>
+stream
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 755.37 Tm
+1 0 0 1 62 797.89 Tm
 (- Company: ALCORT S.L.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 741.21 Tm
+1 0 0 1 62 783.73 Tm
 (- Field: Fiber to the Home) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 727.05 Tm
+1 0 0 1 62 769.57 Tm
 (- Supervisors: Alejandro Cort\351s and Teresa Reus) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 701.89 Tm
+1 0 0 1 42 744.41 Tm
 (Research visits & collaborations) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 675.41 Tm
+1 0 0 1 42 717.93 Tm
 (- November 2026: Research visit to the Max Planck Institute of Biochemistry \(Prof. Karsten Borgwardt\).) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 661.25 Tm
+1 0 0 1 42 703.77 Tm
 (- August 2026: Invited research visit to the Department of Clinical Microbiology, Christian Medical) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 649.09 Tm
+1 0 0 1 42 691.61 Tm
 (  College Vellore, India.) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 623.93 Tm
+1 0 0 1 42 666.45 Tm
 (Grants obtained) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 597.45 Tm
+1 0 0 1 42 639.97 Tm
 (- MicroLOOP: Towards Foundation Models for Clinical Microbiology - Bringing routine clinical) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 585.29 Tm
+1 0 0 1 42 627.81 Tm
 (  microbiology into the LOOP BMIP) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 571.13 Tm
+1 0 0 1 62 613.65 Tm
 (- Co-principal investigator \(co-PI\), Institute of Medical Microbiology \(IMM\), University of Zurich) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 556.97 Tm
+1 0 0 1 62 599.49 Tm
 (- The LOOP Zurich, Platform Projects \(2026\), 36 months) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 542.81 Tm
-(- CHF 499,884 total consortium award, including CHF 209,170 for my group at IMM) Tj
+1 0 0 1 62 585.33 Tm
+(- CHF 499,884 total consortium award, including CHF 209,170 allocated to IMM) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 528.65 Tm
+1 0 0 1 42 571.17 Tm
 (- Marie Sklodowska-Curie Postdoctoral Fellowship \(European Commission\) 01/07/2026 - 30/06/2028) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 514.49 Tm
+1 0 0 1 62 557.01 Tm
 (- Project: OUTBRAID - OUTBreak AI-driven Detection: Enhancing MALDI-TOF outbreak detection with) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 502.33 Tm
+1 0 0 1 62 544.85 Tm
 (  multimodal AI) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 488.17 Tm
+1 0 0 1 62 530.69 Tm
 (- Supervisor: Prof. Adrian Egli \(University of Zurich\)) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 62 474.01 Tm
+1 0 0 1 62 516.53 Tm
 (- Highly competitive: 17,066 applicants, 1,610 funded \(9.6% success rate\)) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 448.85 Tm
+1 0 0 1 42 491.37 Tm
 (Awards and recognition) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 422.37 Tm
+1 0 0 1 42 464.89 Tm
 (- 2025 - Best clinical research paper award, Spanish Society of Otorhinolaryngology and Head and Neck) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 410.21 Tm
+1 0 0 1 42 452.73 Tm
 (  Surgery \(SEORL-CCC\). Co-author of "A voice and speech corpus of patients who underwent upper airway) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 398.05 Tm
+1 0 0 1 42 440.57 Tm
 (  surgery in pre- and post-operative states", Scientific Data 11, 746 \(2024\). Award certificate \(PDF\).) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 385.89 Tm
+1 0 0 1 42 428.41 Tm
 (  Official award results.) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 360.73 Tm
+1 0 0 1 42 403.25 Tm
 (Publications) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 326.25 Tm
+1 0 0 1 42 368.77 Tm
 (Peer-review journals) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 298.89 Tm
+1 0 0 1 42 341.41 Tm
 (International consensus on reporting MALDI-TOF MS studies in clinical) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 283.53 Tm
+1 0 0 1 42 326.05 Tm
 (  microbiology: a use-case-specific checklist) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 263.17 Tm
-(Accepted for publication in Clinical Microbiology and Infection, 2026) Tj
+1 0 0 1 42 305.69 Tm
+(Published in Clinical Microbiology and Infection, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 246.01 Tm
+1 0 0 1 42 288.53 Tm
 (A consensus checklist for reporting MALDI-TOF MS studies, organized by clinical microbiology use case.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 228.85 Tm
-(Recommended citation: Meijer, E., G\374tlin, Y., Guerrero-L\363pez, A., Hrabak, J., Macesic, N.,) Tj
+1 0 0 1 42 271.37 Tm
+(Recommended citation: Meijer, E., G\374tlin, Y., Guerrero-L\363pez, A., Hrabak, J., Macesic, N., Ramirez, M.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 216.69 Tm
-(  Rodriguez-Sanchez, B., Ramirez, M., Aamot, H., Veloo, A., & Egli, A. \(2026\). International consensus on) Tj
+1 0 0 1 42 259.21 Tm
+(  Rodr\355guez-S\341nchez, B., Aamot, H., Veloo, A., & Egli, A. \(2026\). International consensus on reporting) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 204.53 Tm
-(  reporting MALDI-TOF MS studies in clinical microbiology: a use-case-specific checklist. Clinical) Tj
+1 0 0 1 42 247.05 Tm
+(  MALDI-TOF MS studies in clinical microbiology: a use-case-specific checklist. Clinical Microbiology and) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 192.37 Tm
-(  Microbiology and Infection. Accepted for publication.) Tj
+1 0 0 1 42 234.89 Tm
+(  Infection. Advance online publication. https://doi.org/10.1016/j.cmi.2026.11.037) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 168.21 Tm
+1 0 0 1 42 210.73 Tm
+(Development and diagnostic evaluation of a LAMP assay for rapid detection of) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 195.37 Tm
+(  Escherichia coli associated UTIs with increased risk of urosepsis) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 175.01 Tm
+(Accepted for publication in Scientific Reports, 2026) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 157.85 Tm
+(A rapid LAMP-based assay for detecting Escherichia coli and the urosepsis-associated papGII virulence) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 145.69 Tm
+(  factor directly from urine specimens.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 128.53 Tm
+(Recommended citation: Rogenmoser, J., Guerrero-L\363pez, A., Nolte, O., Quiblier, C., Hinic, V.,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 116.37 Tm
+(  Kolesnik-Goldmann, N., Biggel, M., & Egli, A. \(2026\). Development and diagnostic evaluation of a LAMP) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 104.21 Tm
+(  assay for rapid detection of Escherichia coli associated UTIs with increased risk of urosepsis.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 92.05 Tm
+(  Scientific Reports. Accepted for publication.) Tj
+ET
+0 0 1 RG
+0.5 w
+116.34 796.89 m
+170.68 796.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+136.1 768.57 m
+215.14 768.57 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+239.84 768.57 m
+294.18 768.57 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+264.3 702.77 m
+437.2 702.77 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+219.84 451.73 m
+540.94 451.73 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 439.57 m
+259.36 439.57 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+427.32 439.57 m
+540.94 439.57 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 427.41 m
+160.56 427.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 340.41 m
+472.56 340.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 325.05 m
+322.8 325.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+244.54 233.89 m
+447.08 233.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 209.73 m
+516.24 209.73 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 194.37 m
+460.08 194.37 l
+S
+0 0 0 RG
+endstream
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.34 795.89 170.68 807.39] /Border [0 0 0] /A << /S /URI /URI (https://alcort.net/sobre-nosotros/) >> >>
+endobj
+37 0 obj
+<< /Type /Annot /Subtype /Link /Rect [136.1 767.57 215.14 779.07] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/alejandro-cort%C3%A9s-956a063/) >> >>
+endobj
+38 0 obj
+<< /Type /Annot /Subtype /Link /Rect [239.84 767.57 294.18 779.07] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/teresareusgelabert/) >> >>
+endobj
+39 0 obj
+<< /Type /Annot /Subtype /Link /Rect [264.3 701.77 437.2 713.27] /Border [0 0 0] /A << /S /URI /URI (https://www.cmch-vellore.edu/microbiology/) >> >>
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Link /Rect [219.84 450.73 540.94 462.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
+endobj
+41 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 438.57 259.36 450.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
+endobj
+42 0 obj
+<< /Type /Annot /Subtype /Link /Rect [427.32 438.57 540.94 450.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/files/certificates/2025-seorl-ccc-best-clinical-research-paper.pdf) >> >>
+endobj
+43 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 426.41 160.56 437.91] /Border [0 0 0] /A << /S /URI /URI (https://congreso2025.seorl.net/seorl-ccc-2025/?lang=en) >> >>
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 339.41 472.56 353.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-11-26-Meijer-et-al) >> >>
+endobj
+45 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 324.05 322.8 338.05] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-11-26-Meijer-et-al) >> >>
+endobj
+46 0 obj
+<< /Type /Annot /Subtype /Link /Rect [244.54 232.89 447.08 244.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.cmi.2026.11.037) >> >>
+endobj
+47 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 208.73 516.24 222.73] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-06-15-Rogenmoser-et-al) >> >>
+endobj
+48 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 193.37 460.08 207.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-06-15-Rogenmoser-et-al) >> >>
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 50 0 R /Annots [51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R] >>
+endobj
+50 0 obj
+<< /Length 5800 >>
+stream
+
+BT
+/F2 12 Tf
+1 0 0 1 42 788.89 Tm
 (A model for the automatic phonemic grouping of Parkinsonian speech) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 147.85 Tm
+1 0 0 1 42 768.53 Tm
 (Published in Engineering Applications of Artificial Intelligence, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 130.69 Tm
+1 0 0 1 42 751.37 Tm
 (MARTA, developed during my postdoctoral research at Universidad Polit\351cnica de Madrid. First-author) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 118.53 Tm
+1 0 0 1 42 739.21 Tm
 (  paper published in Engineering Applications of Artificial Intelligence, volume 184, article 116378.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 101.37 Tm
+1 0 0 1 42 722.05 Tm
 (Recommended citation: Guerrero-L\363pez, A., Arias-Londo\361o, J. D., Shattuck-Hufnagel, S., &) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 89.21 Tm
+1 0 0 1 42 709.89 Tm
 (  Godino-Llorente, J. I. \(2026\). A model for the automatic phonemic grouping of Parkinsonian speech.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 77.05 Tm
+1 0 0 1 42 697.73 Tm
 (  Engineering Applications of Artificial Intelligence, 184, 116378.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 64.89 Tm
+1 0 0 1 42 685.57 Tm
 (  https://doi.org/10.1016/j.engappai.2026.116378) Tj
 ET
-0 0 1 RG
-0.5 w
-116.34 754.37 m
-170.68 754.37 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-136.1 726.05 m
-215.14 726.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-239.84 726.05 m
-294.18 726.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-264.3 660.25 m
-437.2 660.25 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-219.84 409.21 m
-540.94 409.21 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 397.05 m
-259.36 397.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-427.32 397.05 m
-540.94 397.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 384.89 m
-160.56 384.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 297.89 m
-472.56 297.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 282.53 m
-322.8 282.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 167.21 m
-453.84 167.21 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 63.89 m
-279.12 63.89 l
-S
-0 0 0 RG
-endstream
-endobj
-34 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.34 753.37 170.68 764.87] /Border [0 0 0] /A << /S /URI /URI (https://alcort.net/sobre-nosotros/) >> >>
-endobj
-35 0 obj
-<< /Type /Annot /Subtype /Link /Rect [136.1 725.05 215.14 736.55] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/alejandro-cort%C3%A9s-956a063/) >> >>
-endobj
-36 0 obj
-<< /Type /Annot /Subtype /Link /Rect [239.84 725.05 294.18 736.55] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/teresareusgelabert/) >> >>
-endobj
-37 0 obj
-<< /Type /Annot /Subtype /Link /Rect [264.3 659.25 437.2 670.75] /Border [0 0 0] /A << /S /URI /URI (https://www.cmch-vellore.edu/microbiology/) >> >>
-endobj
-38 0 obj
-<< /Type /Annot /Subtype /Link /Rect [219.84 408.21 540.94 419.71] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
-endobj
-39 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 396.05 259.36 407.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
-endobj
-40 0 obj
-<< /Type /Annot /Subtype /Link /Rect [427.32 396.05 540.94 407.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/files/certificates/2025-seorl-ccc-best-clinical-research-paper.pdf) >> >>
-endobj
-41 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 383.89 160.56 395.39] /Border [0 0 0] /A << /S /URI /URI (https://congreso2025.seorl.net/seorl-ccc-2025/?lang=en) >> >>
-endobj
-42 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 296.89 472.56 310.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-11-26-Meijer-et-al) >> >>
-endobj
-43 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 281.53 322.8 295.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-11-26-Meijer-et-al) >> >>
-endobj
-44 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 166.21 453.84 180.21] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-19-Guerrero-Lopez-et-al) >> >>
-endobj
-45 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 62.89 279.12 74.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2026.116378) >> >>
-endobj
-46 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 47 0 R /Annots [48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R 54 0 R 55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R] >>
-endobj
-47 0 obj
-<< /Length 6383 >>
-stream
 
 BT
 /F2 12 Tf
-1 0 0 1 42 788.89 Tm
+1 0 0 1 42 661.41 Tm
 (State-of-the-art in automated image-based species identification systems) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 768.53 Tm
+1 0 0 1 42 641.05 Tm
 (Published in Frontiers in Cellular and Infection Microbiology, 2026 \267 Review article) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 751.37 Tm
+1 0 0 1 42 623.89 Tm
 (Review article \(Mini Review\) on AI-based analysis of culture-plate images for microbial identification) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 739.21 Tm
+1 0 0 1 42 611.73 Tm
 (  and laboratory workflows. Published 20 October 2026 in Frontiers in Cellular and Infection) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 727.05 Tm
+1 0 0 1 42 599.57 Tm
 (  Microbiology, volume 16, article 1818023.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 709.89 Tm
+1 0 0 1 42 582.41 Tm
 (Recommended citation: Weber, L., Hussen, M. M., Veeraraghavan, B., Meijer, E., G\374tlin, Y.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 697.73 Tm
+1 0 0 1 42 570.25 Tm
 (  Guerrero-L\363pez, A., Br\374ningk, S., Nolte, O., Jutzeler, C., & Egli, A. \(2026\). State-of-the-art in) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 685.57 Tm
+1 0 0 1 42 558.09 Tm
 (  automated image-based species identification systems. Frontiers in Cellular and Infection Microbiology,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 673.41 Tm
+1 0 0 1 42 545.93 Tm
 (  16, 1818023. https://doi.org/10.3389/fcimb.2026.1818023) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 649.25 Tm
+1 0 0 1 42 521.77 Tm
 (MALDI-TOF MS spectra database from a Spanish University General Hospital) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 633.89 Tm
+1 0 0 1 42 506.41 Tm
 (  \(2018-2024\)) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 613.53 Tm
+1 0 0 1 42 486.05 Tm
 (Accepted for publication in Scientific Data, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 596.37 Tm
+1 0 0 1 42 468.89 Tm
 (MARISMa: an open MALDI-TOF MS resource. Last-author paper accepted for publication in Scientific Data;) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 584.21 Tm
+1 0 0 1 42 456.73 Tm
 (  final publication details forthcoming.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 567.05 Tm
+1 0 0 1 42 439.57 Tm
 (Recommended citation: Schmidt-Santiago, L., L\363pez-Mareca, I., Bl\341zquez-S\341nchez, M., Moreno, J. M.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 554.89 Tm
+1 0 0 1 42 427.41 Tm
 (  Sevilla-Salcedo, C., G\363mez-Verdejo, V., Rodr\355guez-S\341nchez, B., Rodr\355guez-Temporal, D., &) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 542.73 Tm
+1 0 0 1 42 415.25 Tm
 (  Guerrero-L\363pez, A. \(2026\). MALDI-TOF MS spectra database from a Spanish University General Hospital) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 530.57 Tm
+1 0 0 1 42 403.09 Tm
 (  \(2018-2024\). Scientific Data. Accepted for publication.) Tj
 ET
 
 BT
+/F1 9.5 Tf
+1 0 0 1 42 385.93 Tm
+(Dataset \267 MARISMa on Zenodo) Tj
+ET
+
+BT
 /F2 12 Tf
-1 0 0 1 42 506.41 Tm
+1 0 0 1 42 361.77 Tm
 (A systematic review of machine learning on clinical MALDI-TOF MS) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 486.05 Tm
+1 0 0 1 42 341.41 Tm
 (Published in Briefings in Bioinformatics, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 468.89 Tm
+1 0 0 1 42 324.25 Tm
 (Recommended citation: Schmidt-Santiago, L., Guerrero-L\363pez, A., Sevilla-Salcedo, C.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 456.73 Tm
+1 0 0 1 42 312.09 Tm
 (  Rodr\355guez-Temporal, D., Rodr\355guez-S\341nchez, B., & G\363mez-Verdejo, V. \(2026\). A systematic review of) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 444.57 Tm
+1 0 0 1 42 299.93 Tm
 (  machine learning on clinical MALDI-TOF MS. Briefings in Bioinformatics, 27\(3\), bbag208.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 432.41 Tm
+1 0 0 1 42 287.77 Tm
 (  https://doi.org/10.1093/bib/bbag208) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 408.25 Tm
+1 0 0 1 42 263.61 Tm
 (How ready are we to use artificial intelligence in our fight against) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 392.89 Tm
+1 0 0 1 42 248.25 Tm
 (  antimicrobial resistance? An ESGAID and EAAS perspective) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 372.53 Tm
+1 0 0 1 42 227.89 Tm
 (Published in Expert Review of Anti-infective Therapy, 2026 \267 Perspective) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 355.37 Tm
+1 0 0 1 42 210.73 Tm
 (Published perspective from ESGAID and EAAS on AI for antimicrobial resistance. Last individual author.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 338.21 Tm
+1 0 0 1 42 193.57 Tm
 (Recommended citation: Giacobbe, D. R., Ahmad, R., Akilli, F. M., Ascandari, A., Eyre, D. W.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 326.05 Tm
+1 0 0 1 42 181.41 Tm
 (  Gallardo-Pizarro, A., ... & Guerrero-L\363pez, A., on behalf of ESGAID and EAAS. \(2026\). How ready are we) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 313.89 Tm
+1 0 0 1 42 169.25 Tm
 (  to use artificial intelligence in our fight against antimicrobial resistance? An ESGAID and EAAS) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 301.73 Tm
+1 0 0 1 42 157.09 Tm
 (  perspective. Expert Review of Anti-infective Therapy, 24\(1\), 39-61.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 289.57 Tm
+1 0 0 1 42 144.93 Tm
 (  https://doi.org/10.1080/14787210.2026.2625382) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 265.41 Tm
-(Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance 4.0) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 245.05 Tm
-(Published in IEEE Open Journal of Intelligent Transportation Systems, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 227.89 Tm
-(Recommended citation: Larese, D. C., Cerrada, A. B., Tomei, G. D., Guerrero-L\363pez, A., Olmos, P. M., &) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 215.73 Tm
-(  G\363mez Garc\355a, M. J. \(2025\). Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 203.57 Tm
-(  4.0. IEEE Open Journal of Intelligent Transportation Systems, 6, 1612-1624.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 191.41 Tm
-(  https://doi.org/10.1109/OJITS.2025.3638611) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 167.25 Tm
-(ESCMID workshop: Artificial intelligence and machine learning in medical) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 151.89 Tm
-(  microbiology diagnostics) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 131.53 Tm
-(Published in Microbes and Infection, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 114.37 Tm
-(Recommended citation: Greutmann, M., Borgwardt, K., Br\374ningk, S., Franzeck, F., Giske, C. G., Green, A.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 102.21 Tm
-(  G., Guerrero-L\363pez, A., ... & Egli, A. \(2025\). ESCMID workshop: Artificial Intelligence and Machine) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 90.05 Tm
-(  Learning in Medical Microbiology Diagnostics. Microbes and Infection, 27\(8\), 105562.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 77.89 Tm
-(  https://doi.org/10.1016/j.micinf.2025.105562) Tj
 ET
 0 0 1 RG
 0.5 w
 42 787.89 m
-491.28 787.89 l
+453.84 787.89 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-116.1 672.41 m
-323.58 672.41 l
+51.88 684.57 m
+279.12 684.57 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 648.25 m
-491.28 648.25 l
+42 660.41 m
+491.28 660.41 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 632.89 m
-123.12 632.89 l
+116.1 544.93 m
+323.58 544.93 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 505.41 m
-441.36 505.41 l
+42 520.77 m
+491.28 520.77 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 431.41 m
-224.78 431.41 l
+54.48 505.41 m
+123.12 505.41 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 407.25 m
-466.32 407.25 l
+91.4 384.93 m
+175.38 384.93 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 391.89 m
-403.92 391.89 l
+42 360.77 m
+441.36 360.77 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 288.57 m
-274.18 288.57 l
+51.88 286.77 m
+224.78 286.77 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 264.41 m
-534.96 264.41 l
+42 262.61 m
+466.32 262.61 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 190.41 m
-259.36 190.41 l
+54.48 247.25 m
+403.92 247.25 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 166.25 m
-491.28 166.25 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 150.89 m
-204.24 150.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 76.89 m
-269.24 76.89 l
+51.88 143.93 m
+274.18 143.93 l
 S
 0 0 0 RG
 endstream
 endobj
-48 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 491.28 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-09-07-Weber-et-al) >> >>
-endobj
-49 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.1 671.41 323.58 682.91] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.3389/fcimb.2026.1818023) >> >>
-endobj
-50 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 647.25 491.28 661.25] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-06-01-Schmidt-Santiago-et-al) >> >>
-endobj
 51 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 631.89 123.12 645.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-06-01-Schmidt-Santiago-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 453.84 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-19-Guerrero-Lopez-et-al) >> >>
 endobj
 52 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 504.41 441.36 518.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Schmidt-Santiago-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 683.57 279.12 695.07] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2026.116378) >> >>
 endobj
 53 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 430.41 224.78 441.91] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1093/bib/bbag208) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 659.41 491.28 673.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-09-07-Weber-et-al) >> >>
 endobj
 54 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 406.25 466.32 420.25] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-02-04-Giacobbe-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [116.1 543.93 323.58 555.43] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.3389/fcimb.2026.1818023) >> >>
 endobj
 55 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 390.89 403.92 404.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-02-04-Giacobbe-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 519.77 491.28 533.77] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-06-01-Schmidt-Santiago-et-al) >> >>
 endobj
 56 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 287.57 274.18 299.07] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1080/14787210.2026.2625382) >> >>
+<< /Type /Annot /Subtype /Link /Rect [54.48 504.41 123.12 518.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-06-01-Schmidt-Santiago-et-al) >> >>
 endobj
 57 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 263.41 534.96 277.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-12-04-Larese-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [91.4 383.93 175.38 395.43] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/17201597) >> >>
 endobj
 58 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 189.41 259.36 200.91] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1109/OJITS.2025.3638611) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 359.77 441.36 373.77] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Schmidt-Santiago-et-al) >> >>
 endobj
 59 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 165.25 491.28 179.25] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-02-Greutmann-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 285.77 224.78 297.27] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1093/bib/bbag208) >> >>
 endobj
 60 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 149.89 204.24 163.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-02-Greutmann-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 261.61 466.32 275.61] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-02-04-Giacobbe-et-al) >> >>
 endobj
 61 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 75.89 269.24 87.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.micinf.2025.105562) >> >>
+<< /Type /Annot /Subtype /Link /Rect [54.48 246.25 403.92 260.25] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-02-04-Giacobbe-et-al) >> >>
 endobj
 62 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 63 0 R /Annots [64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 142.93 274.18 154.43] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1080/14787210.2026.2625382) >> >>
 endobj
 63 0 obj
-<< /Length 5764 >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 64 0 R /Annots [65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R] >>
+endobj
+64 0 obj
+<< /Length 6226 >>
 stream
 
 BT
 /F2 12 Tf
 1 0 0 1 42 788.89 Tm
-(Bayesian automatic screening of pneumonia and lung lesions localization from CT) Tj
+(Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance 4.0) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 768.53 Tm
+(Published in IEEE Open Journal of Intelligent Transportation Systems, 2025) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 751.37 Tm
+(Recommended citation: Larese, D. C., Cerrada, A. B., Tomei, G. D., Guerrero-L\363pez, A., Olmos, P. M., &) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 739.21 Tm
+(  G\363mez Garc\355a, M. J. \(2025\). Transformer Vibration Forecasting for Advancing Rail Safety and Maintenance) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 727.05 Tm
+(  4.0. IEEE Open Journal of Intelligent Transportation Systems, 6, 1612-1624.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 714.89 Tm
+(  https://doi.org/10.1109/OJITS.2025.3638611) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 773.53 Tm
-(  scans. A combined method toward a more user-centred and explainable approach) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 753.17 Tm
-(Published in IEEE Access, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 736.01 Tm
-(Recommended citation: Moure Prado, \301., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., & Godino-Llorente, J.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 723.85 Tm
-(  I. \(2025\). Bayesian automatic screening of pneumonia and lung lesions localization from CT scans. A) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 711.69 Tm
-(  combined method toward a more user-centred and explainable approach. IEEE Access, 13, 178160-178175.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 699.53 Tm
-(  https://doi.org/10.1109/ACCESS.2025.3607282) Tj
+1 0 0 1 42 690.73 Tm
+(ESCMID workshop: Artificial intelligence and machine learning in medical) Tj
 ET
 
 BT
 /F2 12 Tf
 1 0 0 1 42 675.37 Tm
-(CT-SCOPE: annotated dataset of CT SCans for the automatic semantic segmentation) Tj
+(  microbiology diagnostics) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 655.01 Tm
+(Published in Microbes and Infection, 2025) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 637.85 Tm
+(Recommended citation: Greutmann, M., Borgwardt, K., Br\374ningk, S., Franzeck, F., Giske, C. G., Green, A.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 625.69 Tm
+(  G., Guerrero-L\363pez, A., ... & Egli, A. \(2025\). ESCMID workshop: Artificial Intelligence and Machine) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 613.53 Tm
+(  Learning in Medical Microbiology Diagnostics. Microbes and Infection, 27\(8\), 105562.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 601.37 Tm
+(  https://doi.org/10.1016/j.micinf.2025.105562) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 660.01 Tm
-(  of the Osseous structures of the Paranasal sinusEs) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 639.65 Tm
-(Published in Data in Brief, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 622.49 Tm
-(Recommended citation: Sun, Y., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., & Godino-Llorente, J. I.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 610.33 Tm
-(  \(2025\). CT-SCOPE: annotated dataset of CT SCans for the automatic semantic segmentation of the Osseous) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 598.17 Tm
-(  structures of the Paranasal sinusEs. Data in Brief, 62, 111962.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 586.01 Tm
-(  https://doi.org/10.1016/j.dib.2025.111962) Tj
+1 0 0 1 42 577.21 Tm
+(Bayesian automatic screening of pneumonia and lung lesions localization from CT) Tj
 ET
 
 BT
 /F2 12 Tf
 1 0 0 1 42 561.85 Tm
-(Automated web-based typing of Clostridioides difficile ribotypes via MALDI-TOF MS) Tj
+(  scans. A combined method toward a more user-centred and explainable approach) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 541.49 Tm
-(Published in BMC Bioinformatics, 2025) Tj
+(Published in IEEE Access, 2025) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 524.33 Tm
-(A web-based translational tool for automated Clostridioides difficile ribotype typing from MALDI-TOF MS) Tj
+(Recommended citation: Moure Prado, \301., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., & Godino-Llorente, J.) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 512.17 Tm
-(  data.) Tj
+(  I. \(2025\). Bayesian automatic screening of pneumonia and lung lesions localization from CT scans. A) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 495.01 Tm
-(Recommended citation: Bl\341zquez-S\341nchez, M.*, Guerrero-L\363pez, A.*, Candela, A., Belenguer-Llorens, A.,) Tj
+1 0 0 1 42 500.01 Tm
+(  combined method toward a more user-centred and explainable approach. IEEE Access, 13, 178160-178175.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 482.85 Tm
-(  Moreno, J. M., Sevilla-Salcedo, C., ... & Rodr\355guez-S\341nchez, B. \(2025\). Automated web-based typing of) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 470.69 Tm
-(  Clostridioides difficile ribotypes via MALDI-TOF MS. BMC Bioinformatics, 26\(1\), 181.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 458.53 Tm
-(  https://doi.org/10.1186/s12859-025-06200-6) Tj
+1 0 0 1 42 487.85 Tm
+(  https://doi.org/10.1109/ACCESS.2025.3607282) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 434.37 Tm
-(Automatic semantic segmentation of the osseous structures of the paranasal) Tj
+1 0 0 1 42 463.69 Tm
+(CT-SCOPE: annotated dataset of CT SCans for the automatic semantic segmentation) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 419.01 Tm
-(  sinuses) Tj
+1 0 0 1 42 448.33 Tm
+(  of the Osseous structures of the Paranasal sinusEs) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 398.65 Tm
-(Published in Computerized Medical Imaging and Graphics, 2025) Tj
+1 0 0 1 42 427.97 Tm
+(Published in Data in Brief, 2025) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 381.49 Tm
-(Medical image segmentation of paranasal sinus osseous structures for clinically relevant CT analysis.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 364.33 Tm
+1 0 0 1 42 410.81 Tm
 (Recommended citation: Sun, Y., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., & Godino-Llorente, J. I.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 352.17 Tm
-(  \(2025\). Automatic semantic segmentation of the osseous structures of the paranasal sinuses.) Tj
+1 0 0 1 42 398.65 Tm
+(  \(2025\). CT-SCOPE: annotated dataset of CT SCans for the automatic semantic segmentation of the Osseous) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 340.01 Tm
-(  Computerized Medical Imaging and Graphics, 123, 102541.) Tj
+1 0 0 1 42 386.49 Tm
+(  structures of the Paranasal sinusEs. Data in Brief, 62, 111962.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 327.85 Tm
-(  https://doi.org/10.1016/j.compmedimag.2025.102541) Tj
+1 0 0 1 42 374.33 Tm
+(  https://doi.org/10.1016/j.dib.2025.111962) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 357.17 Tm
+(Dataset \267 CT-SCOPE on Zenodo) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 303.69 Tm
-(NeuroVoz: a Castillian Spanish corpus of parkinsonian speech) Tj
+1 0 0 1 42 333.01 Tm
+(Automated web-based typing of Clostridioides difficile ribotypes via MALDI-TOF MS) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 312.65 Tm
+(Published in BMC Bioinformatics, 2025) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 295.49 Tm
+(A web-based translational tool for automated Clostridioides difficile ribotype typing from MALDI-TOF MS) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 283.33 Tm
-(Published in Scientific Data, 2024) Tj
+(  data.) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 266.17 Tm
-(Recommended citation: Mendes-Laureano, J., G\363mez-Garc\355a, J. A., Guerrero-L\363pez, A., et al. \(2024\).) Tj
+(Recommended citation: Bl\341zquez-S\341nchez, M.*, Guerrero-L\363pez, A.*, Candela, A., Belenguer-Llorens, A.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 254.01 Tm
-(  NeuroVoz: a Castillian Spanish corpus of parkinsonian speech. Scientific Data, 11, 1367.) Tj
+(  Moreno, J. M., Sevilla-Salcedo, C., ... & Rodr\355guez-S\341nchez, B. \(2025\). Automated web-based typing of) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 241.85 Tm
-(  https://doi.org/10.1038/s41597-024-04186-z) Tj
+(  Clostridioides difficile ribotypes via MALDI-TOF MS. BMC Bioinformatics, 26\(1\), 181.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 229.69 Tm
+(  https://doi.org/10.1186/s12859-025-06200-6) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 212.53 Tm
+(Dataset \267 C. difficile ribotypes on Zenodo) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 217.69 Tm
-(A voice and speech corpus of patients who underwent upper airway surgery in pre-) Tj
+1 0 0 1 42 188.37 Tm
+(Automatic semantic segmentation of the osseous structures of the paranasal) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 202.33 Tm
-(  and post-operative states) Tj
+1 0 0 1 42 173.01 Tm
+(  sinuses) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 181.97 Tm
-(Published in Scientific Data, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 164.81 Tm
-(Winner of the 2025 SEORL-CCC Best Clinical Research Paper Award.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 147.65 Tm
-(Recommended citation: Hern\341ndez-Garc\355a, E., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., et al. \(2024\). A) Tj
+1 0 0 1 42 152.65 Tm
+(Published in Computerized Medical Imaging and Graphics, 2025) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 135.49 Tm
-(  voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative) Tj
+(Medical image segmentation of paranasal sinus osseous structures for clinically relevant CT analysis.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 123.33 Tm
-(  states. Scientific Data, 11, 746. https://doi.org/10.1038/s41597-024-03540-5) Tj
+1 0 0 1 42 118.33 Tm
+(Recommended citation: Sun, Y., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., & Godino-Llorente, J. I.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 106.17 Tm
+(  \(2025\). Automatic semantic segmentation of the osseous structures of the paranasal sinuses.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 94.01 Tm
+(  Computerized Medical Imaging and Graphics, 123, 102541.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 81.85 Tm
+(  https://doi.org/10.1016/j.compmedimag.2025.102541) Tj
 ET
 0 0 1 RG
 0.5 w
@@ -1582,1358 +1573,167 @@ S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 772.53 m
-528.72 772.53 l
+51.88 713.89 m
+259.36 713.89 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 698.53 m
-264.3 698.53 l
+42 689.73 m
+491.28 689.73 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 674.37 m
-534.96 674.37 l
+54.48 674.37 m
+204.24 674.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 659.01 m
-366.48 659.01 l
+51.88 600.37 m
+269.24 600.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 585.01 m
-254.42 585.01 l
+42 576.21 m
+534.96 576.21 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 560.85 m
-547.44 560.85 l
+54.48 560.85 m
+528.72 560.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 457.53 m
-259.36 457.53 l
+51.88 486.85 m
+264.3 486.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 433.37 m
-503.76 433.37 l
+42 462.69 m
+534.96 462.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 418.01 m
-98.16 418.01 l
+54.48 447.33 m
+366.48 447.33 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 326.85 m
-293.94 326.85 l
+51.88 373.33 m
+254.42 373.33 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 302.69 m
-416.4 302.69 l
+91.4 356.17 m
+180.32 356.17 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 240.85 m
-259.36 240.85 l
+42 332.01 m
+547.44 332.01 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 216.69 m
-541.2 216.69 l
+51.88 228.69 m
+259.36 228.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-54.48 201.33 m
-210.48 201.33 l
+91.4 211.53 m
+249.48 211.53 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-219.84 122.33 m
-427.32 122.33 l
+42 187.37 m
+503.76 187.37 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 172.01 m
+98.16 172.01 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 80.85 m
+293.94 80.85 l
 S
 0 0 0 RG
 endstream
-endobj
-64 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 534.96 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Moure-Prado-et-al) >> >>
 endobj
 65 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 771.53 528.72 785.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Moure-Prado-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 534.96 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-12-04-Larese-et-al) >> >>
 endobj
 66 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 697.53 264.3 709.03] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1109/ACCESS.2025.3607282) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 712.89 259.36 724.39] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1109/OJITS.2025.3638611) >> >>
 endobj
 67 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 673.37 534.96 687.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Sun-et-al-dataset) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 688.73 491.28 702.73] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-02-Greutmann-et-al) >> >>
 endobj
 68 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 658.01 366.48 672.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Sun-et-al-dataset) >> >>
+<< /Type /Annot /Subtype /Link /Rect [54.48 673.37 204.24 687.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-02-Greutmann-et-al) >> >>
 endobj
 69 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 584.01 254.42 595.51] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.dib.2025.111962) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 599.37 269.24 610.87] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.micinf.2025.105562) >> >>
 endobj
 70 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 559.85 547.44 573.85] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-07-24-Blazquez-Sanchez-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 575.21 534.96 589.21] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Moure-Prado-et-al) >> >>
 endobj
 71 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 456.53 259.36 468.03] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1186/s12859-025-06200-6) >> >>
+<< /Type /Annot /Subtype /Link /Rect [54.48 559.85 528.72 573.85] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Moure-Prado-et-al) >> >>
 endobj
 72 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 432.37 503.76 446.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Sun-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 485.85 264.3 497.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1109/ACCESS.2025.3607282) >> >>
 endobj
 73 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 417.01 98.16 431.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Sun-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 461.69 534.96 475.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Sun-et-al-dataset) >> >>
 endobj
 74 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 325.85 293.94 337.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.compmedimag.2025.102541) >> >>
+<< /Type /Annot /Subtype /Link /Rect [54.48 446.33 366.48 460.33] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-09-01-Sun-et-al-dataset) >> >>
 endobj
 75 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 301.69 416.4 315.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-12-03-Mendes-Laureano-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 372.33 254.42 383.83] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.dib.2025.111962) >> >>
 endobj
 76 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 239.85 259.36 251.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1038/s41597-024-04186-z) >> >>
+<< /Type /Annot /Subtype /Link /Rect [91.4 355.17 180.32 366.67] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/15085103) >> >>
 endobj
 77 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 215.69 541.2 229.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 331.01 547.44 345.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-07-24-Blazquez-Sanchez-et-al) >> >>
 endobj
 78 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 200.33 210.48 214.33] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 227.69 259.36 239.19] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1186/s12859-025-06200-6) >> >>
 endobj
 79 0 obj
-<< /Type /Annot /Subtype /Link /Rect [219.84 121.33 427.32 132.83] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1038/s41597-024-03540-5) >> >>
+<< /Type /Annot /Subtype /Link /Rect [91.4 210.53 249.48 222.03] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/17140920) >> >>
 endobj
 80 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 81 0 R /Annots [82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [42 186.37 503.76 200.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Sun-et-al) >> >>
 endobj
 81 0 obj
-<< /Length 6056 >>
-stream
-
-BT
-/F2 12 Tf
-1 0 0 1 42 788.89 Tm
-(Exploring the Power of Photoplethysmogram Matrix for Atrial Fibrillation) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 773.53 Tm
-(  Detection with Integrated Explainability) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 753.17 Tm
-(Published in Engineering Applications of Artificial Intelligence, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 736.01 Tm
-(Explainable deep learning for atrial fibrillation detection from PPG-derived matrix representations.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 718.85 Tm
-(Recommended citation: Fuster-Barcel\363, C., Guerrero-L\363pez, A., Camara, C., & Peris-Lopez, P. \(2024\).) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 706.69 Tm
-(  Exploring the Power of PPG Matrix for Atrial Fibrillation Detection with Integrated Explainability.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 694.53 Tm
-(  Engineering Applications of Artificial Intelligence, 133, 108325.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 682.37 Tm
-(  https://doi.org/10.1016/j.engappai.2024.108325) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 658.21 Tm
-(Detecting train driveshaft damages using accelerometer signals and Differential) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 642.85 Tm
-(  Convolutional Neural Networks) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 622.49 Tm
-(Published in Engineering Applications of Artificial Intelligence, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 605.33 Tm
-(Recommended citation: L\363pez, A., Guerrero-L\363pez, A., Olmos, P. M., & G\363mez, M. J. \(2023\). Detecting) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 593.17 Tm
-(  train driveshaft damages using accelerometer signals and Differential Convolutional Neural Networks.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 581.01 Tm
-(  Engineering Applications of Artificial Intelligence, 126, 106840.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 568.85 Tm
-(  https://doi.org/10.1016/j.engappai.2023.106840) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 544.69 Tm
-(Automatic Discrimination of Species within the Enterobacter cloacae Complex Using) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 529.33 Tm
-(  Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass Spectrometry and) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 513.97 Tm
-(  Supervised Algorithms) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 493.61 Tm
-(Published in Journal of Clinical Microbiology, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 476.45 Tm
-(Supervised learning for species-level discrimination within the Enterobacter cloacae complex using) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 464.29 Tm
-(  routine MALDI-TOF measurements.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 447.13 Tm
-(Recommended citation: Candela, A.*, Guerrero-L\363pez, A.*, Mateos, M., G\363mez-Asenjo, A., Arroyo, M. J.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 434.97 Tm
-(  Hern\341ndez-Garc\355a, M., del Campo, R., Cercenado, E., Cu\351nod, A., M\351ndez, G., Mancera, L., Caballero, J.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 422.81 Tm
-(  D., Mart\355nez-Garc\355a, L., Gij\363n, D., Morosini, M. I., Ruiz-Garbajosa, P., Egli, A., Cant\363n, R., Mu\361oz,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 410.65 Tm
-(  P., Rodr\355guez-Temporal, D., & Rodr\355guez-S\341nchez, B. \(2023\). Automatic Discrimination of Species within) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 398.49 Tm
-(  the Enterobacter cloacae Complex Using Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 386.33 Tm
-(  Spectrometry and Supervised Algorithms. Journal of Clinical Microbiology, e01049-22.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 374.17 Tm
-(  https://journals.asm.org/doi/abs/10.1128/jcm.01049-22) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 350.01 Tm
-(Automatic antibiotic resistance prediction in Klebsiella pneumoniae based on) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 334.65 Tm
-(  MALDI-TOF mass spectra) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 314.29 Tm
-(Published in Engineering Applications of Artificial Intelligence, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 297.13 Tm
-(Machine learning for rapid antibiotic-resistance prediction in Klebsiella pneumoniae directly from) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 284.97 Tm
-(  routine MALDI-TOF mass spectra.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 267.81 Tm
-(Recommended citation: Guerrero-L\363pez, A., Sevilla-Salcedo, C., Candela, A., Hern\341ndez-Garc\355a, M.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 255.65 Tm
-(  Cercenado, E., Olmos, P. M., Cant\363n, R., Mu\361oz, P., G\363mez-Verdejo, V., del Campo, R., &) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 243.49 Tm
-(  Rodr\355guez-S\341nchez, B. \(2023\). Automatic antibiotic resistance prediction in Klebsiella pneumoniae based) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 231.33 Tm
-(  on MALDI-TOF mass spectra. Engineering Applications of Artificial Intelligence, 118, 105644.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 219.17 Tm
-(  https://www.sciencedirect.com/science/article/pii/S0952197622006340) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 195.01 Tm
-(Bayesian Sparse Factor Analysis with Kernelized Observations) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 174.65 Tm
-(Published in Neurocomputing, 2022) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 157.49 Tm
-(Recommended citation: Sevilla-Salcedo, C., Guerrero-L\363pez, A., Olmos, P. M., & G\363mez-Verdejo, V.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 145.33 Tm
-(  \(2022\). Bayesian Sparse Factor Analysis with Kernelized Observations. Neurocomputing.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 133.17 Tm
-(  https://doi.org/10.1016/j.neucom.2022.03.024) Tj
-ET
-0 0 1 RG
-0.5 w
-42 787.89 m
-491.28 787.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 772.53 m
-304.08 772.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 681.37 m
-279.12 681.37 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 657.21 m
-534.96 657.21 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 641.85 m
-235.44 641.85 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 567.85 m
-279.12 567.85 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 543.69 m
-547.44 543.69 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 528.33 m
-553.68 528.33 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 512.97 m
-185.52 512.97 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 373.17 m
-313.7 373.17 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 349.01 m
-516.24 349.01 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 333.65 m
-191.76 333.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 218.17 m
-382.86 218.17 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 194.01 m
-416.4 194.01 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 132.17 m
-269.24 132.17 l
-S
-0 0 0 RG
-endstream
+<< /Type /Annot /Subtype /Link /Rect [54.48 171.01 98.16 185.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-05-01-Sun-et-al) >> >>
 endobj
 82 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 491.28 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-21-Fuster-Barcelo-et-al) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 79.85 293.94 91.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.compmedimag.2025.102541) >> >>
 endobj
 83 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 771.53 304.08 785.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-21-Fuster-Barcelo-et-al) >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 84 0 R /Annots [85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 99 0 R 100 0 R 101 0 R] >>
 endobj
 84 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 680.37 279.12 691.87] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2024.108325) >> >>
-endobj
-85 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 656.21 534.96 670.21] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-07-18-Antia) >> >>
-endobj
-86 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 640.85 235.44 654.85] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-07-18-Antia) >> >>
-endobj
-87 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 566.85 279.12 578.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2023.106840) >> >>
-endobj
-88 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 542.69 547.44 556.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
-endobj
-89 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 527.33 553.68 541.33] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
-endobj
-90 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 511.97 185.52 525.97] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
-endobj
-91 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 372.17 313.7 383.67] /Border [0 0 0] /A << /S /URI /URI (https://journals.asm.org/doi/abs/10.1128/jcm.01049-22) >> >>
-endobj
-92 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 348.01 516.24 362.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-02-01-Guerrero-Lopez-et-al) >> >>
-endobj
-93 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 332.65 191.76 346.65] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-02-01-Guerrero-Lopez-et-al) >> >>
-endobj
-94 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 217.17 382.86 228.67] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/science/article/pii/S0952197622006340) >> >>
-endobj
-95 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 193.01 416.4 207.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-03-21-Sevilla-Salcedo-et-al) >> >>
-endobj
-96 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 131.17 269.24 142.67] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.neucom.2022.03.024) >> >>
-endobj
-97 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 98 0 R /Annots [99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R] >>
-endobj
-98 0 obj
-<< /Length 5715 >>
-stream
-
-BT
-/F2 12 Tf
-1 0 0 1 42 788.89 Tm
-(Evaluation of a VR system for Pain Management using binaural acoustic stimulation) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 768.53 Tm
-(Published in Multimedia Tools and Applications, 78, 2019) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 751.37 Tm
-(Recommended citation: Perales, F. J., Riera, L., Ramis, S., Guerrero-L\363pez, A. \(2019\). Evaluation of a) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 739.21 Tm
-(  VR system for Pain Management using binaural acoustic stimulation. Multimed Tools Appl, 78,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 727.05 Tm
-(  32869-32890. https://link.springer.com/article/10.1007/s11042-019-07953-y) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 702.89 Tm
-(Preprints) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 675.53 Tm
-(A synthetic MALDI-TOF MS atlas for microbial classification across hospitals) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 655.17 Tm
-(Preprint on bioRxiv, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 638.01 Tm
-(Preprint introducing an open atlas of 4.3 million synthetic MALDI-TOF spectra across 43 bacterial) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 625.85 Tm
-(  species, evaluated on independent hospital datasets. First and corresponding author; MSCA Postdoctoral) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 613.69 Tm
-(  Fellowship.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 596.53 Tm
-(Recommended citation: Guerrero-L\363pez, A., Meijer, E., G\374tlin, Y., Koch, K., Rabbani, N., Hitz, E.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 584.37 Tm
-(  Serrano-Conde, E., Howden, B. P., S\370gaard, K. K., Syed, M. A., Oberle, M., Moran-Gilad, J.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 572.21 Tm
-(  Hern\341ndez-Garc\355a, M., Sherry, N. L., & Egli, A. \(2026\). A synthetic MALDI-TOF MS atlas for microbial) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 560.05 Tm
-(  classification across hospitals. bioRxiv [Preprint]. https://doi.org/10.64898/2026.10.19.759651) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 547.89 Tm
-(  https://www.biorxiv.org/content/10.64898/2026.10.19.759651v1) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 523.73 Tm
-(MALDI-ST: A deep learning-based framework for rapid bacterial strain typing using) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 508.37 Tm
-(  MALDI-TOF mass spectra) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 488.01 Tm
-(Published in medRxiv, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 470.85 Tm
-(A deep learning framework for rapid MALDI-TOF-based strain typing across four clinically important) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 458.69 Tm
-(  bacterial species, including external validation and interpretable spectral signatures.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 441.53 Tm
-(Recommended citation: Nguyen, H.-A., Peleg, A. Y., Song, J., Vezina, B., Egli, A., Guerrero-L\363pez, A.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 429.37 Tm
-(  Blakeway, L. V., Wisniewski, J. A., Badoordeen, G. Z., Theegala, R., Doan, N. Q., Dowe, D. L., &) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 417.21 Tm
-(  Macesic, N. \(2026\). MALDI-ST: A deep learning-based framework for rapid bacterial strain typing using) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 405.05 Tm
-(  MALDI-TOF mass spectra. medRxiv. https://doi.org/10.64898/2026.08.08.26359928) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 380.89 Tm
-(Development and validation of a LAMP assay for rapid detection of Escherichia) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 365.53 Tm
-(  coli associated UTIs with increased risk of urosepsis) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 345.17 Tm
-(Published in Research Square, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 328.01 Tm
-(A rapid LAMP-based assay for detecting Escherichia coli and the urosepsis-associated papGII virulence) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 315.85 Tm
-(  factor directly from urine specimens.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 298.69 Tm
-(Recommended citation: Rogenmoser, J., Guerrero-L\363pez, A., Nolte, O., Quiblier, C., Hinic, V.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 286.53 Tm
-(  Kolesnik-Goldmann, N., Biggel, M., & Egli, A. \(2026\). Development and validation of a LAMP assay for) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 274.37 Tm
-(  rapid detection of Escherichia coli associated UTIs with increased risk of urosepsis. Research Square.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 262.21 Tm
-(  https://doi.org/10.21203/rs.3.rs-9836245/v1) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 238.05 Tm
-(Automatic surveillance of Escherichia coli bacteriological strains within) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 222.69 Tm
-(  clinical settings) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 202.33 Tm
-(Published in bioRxiv, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 185.17 Tm
-(A machine learning approach for automated strain surveillance of Escherichia coli in clinical settings.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 168.01 Tm
-(Recommended citation: Rodr\355guez Palomo, R., Guerrero-L\363pez, A., Sevilla-Salcedo, C.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 155.85 Tm
-(  Rodr\355guez-Temporal, D., Rodr\355guez-S\341nchez, B., & G\363mez-Verdejo, V. \(2024\). Automatic surveillance of) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 143.69 Tm
-(  Escherichia coli bacteriological strains within clinical settings. bioRxiv.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 131.53 Tm
-(  https://doi.org/10.1101/2024.11.05.622049) Tj
-ET
-0 0 1 RG
-0.5 w
-42 787.89 m
-547.44 787.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-116.1 726.05 m
-412.5 726.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 674.53 m
-516.24 674.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 546.89 m
-348.28 546.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 522.73 m
-547.44 522.73 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 507.37 m
-191.76 507.37 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-214.9 404.05 m
-432.26 404.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 379.89 m
-522.48 379.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 364.53 m
-385.2 364.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 261.21 m
-264.3 261.21 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 237.05 m
-497.52 237.05 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 221.69 m
-160.56 221.69 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 130.53 m
-254.42 130.53 l
-S
-0 0 0 RG
-endstream
-endobj
-99 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 547.44 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-09-01-Perales-et-al-1) >> >>
-endobj
-100 0 obj
-<< /Type /Annot /Subtype /Link /Rect [116.1 725.05 412.5 736.55] /Border [0 0 0] /A << /S /URI /URI (https://link.springer.com/article/10.1007/s11042-019-07953-y) >> >>
-endobj
-101 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 673.53 516.24 687.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-10-19-Guerrero-Lopez-et-al-synthetic-maldi) >> >>
-endobj
-102 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 545.89 348.28 557.39] /Border [0 0 0] /A << /S /URI /URI (https://www.biorxiv.org/content/10.64898/2026.10.19.759651v1) >> >>
-endobj
-103 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 521.73 547.44 535.73] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-08-10-Nguyen-et-al) >> >>
-endobj
-104 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 506.37 191.76 520.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-08-10-Nguyen-et-al) >> >>
-endobj
-105 0 obj
-<< /Type /Annot /Subtype /Link /Rect [214.9 403.05 432.26 414.55] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.64898/2026.08.08.26359928) >> >>
-endobj
-106 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 378.89 522.48 392.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-06-15-Rogenmoser-et-al) >> >>
-endobj
-107 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 363.53 385.2 377.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-06-15-Rogenmoser-et-al) >> >>
-endobj
-108 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 260.21 264.3 271.71] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.21203/rs.3.rs-9836245/v1) >> >>
-endobj
-109 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 236.05 497.52 250.05] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-11-05-Rodriguez-Palomo-et-al) >> >>
-endobj
-110 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 220.69 160.56 234.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-11-05-Rodriguez-Palomo-et-al) >> >>
-endobj
-111 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 129.53 254.42 141.03] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1101/2024.11.05.622049) >> >>
-endobj
-112 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 113 0 R /Annots [114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R] >>
-endobj
-113 0 obj
-<< /Length 6199 >>
-stream
-
-BT
-/F2 12 Tf
-1 0 0 1 42 788.89 Tm
-(Robust machine learning for Clostridioides difficile typing from mass) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 773.53 Tm
-(  spectrometry via data augmentation) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 753.17 Tm
-(Published in bioRxiv, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 736.01 Tm
-(Recommended citation: Guerrero-L\363pez, A., Bl\341zquez-S\341nchez, M., Bravo-Ant\363n, L., Schmidt-Santiago, L.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 723.85 Tm
-(  Sevilla-Salcedo, C., Rodr\355guez-Temporal, D., Rodr\355guez-S\341nchez, B., & G\363mez-Verdejo, V. \(2024\). Robust) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 711.69 Tm
-(  machine learning for Clostridioides difficile typing from mass spectrometry via data augmentation.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 699.53 Tm
-(  bioRxiv. https://doi.org/10.1101/2024.10.29.620907) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 675.37 Tm
-(Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 660.01 Tm
-(  space) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 639.65 Tm
-(Published in arXiv, 2022) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 622.49 Tm
-(Recommended citation: Guerrero-L\363pez, A., Sevilla-Salcedo, C., G\363mez-Verdejo, V., & Olmos, P. M.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 610.33 Tm
-(  \(2022\). Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent space. arXiv.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 598.17 Tm
-(  https://doi.org/10.48550/arXiv.2207.09185 https://arxiv.org/abs/2207.09185) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 574.01 Tm
-(Conference proceedings) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 546.65 Tm
-(Learning Representation Models for Interpretable Automatic Phonemic Grouping of) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 531.29 Tm
-(  the Parkinsonian Speech) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 510.93 Tm
-(Published in Automatic Assessment of Parkinsonian Speech \(AAPS 2024\), Communications in Computer and) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 498.77 Tm
-(  Information Science, vol. 2646, 2026 \267 Conference paper) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 481.61 Tm
-(DA-MARTA uses domain-adversarial learning to derive interpretable phonemic representations across) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 469.45 Tm
-(  speech corpora and dialects.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 452.29 Tm
-(Recommended citation: Guerrero-L\363pez, A., Arias-Londo\361o, J. D., Shattuck-Hufnagel, S., &) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 440.13 Tm
-(  Godino-Llorente, J. I. \(2026\). Learning Representation Models for Interpretable Automatic Phonemic) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 427.97 Tm
-(  Grouping of the Parkinsonian Speech. In J. I. Godino Llorente \(Ed.\), Automatic Assessment of) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 415.81 Tm
-(  Parkinsonian Speech. AAPS 2024. Communications in Computer and Information Science, vol. 2646 \(pp.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 403.65 Tm
-(  66-82\). Springer, Cham. https://doi.org/10.1007/978-3-032-07083-8_5) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 391.49 Tm
-(  https://doi.org/10.1007/978-3-032-07083-8_5) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 367.33 Tm
-(Interacci\363n basada en robots sociales para la evaluaci\363n de expresiones faciales) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 346.97 Tm
-(Published in Interaccion 2019 at San Sebasti\341n, Spain., 2019) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 329.81 Tm
-(Recommended citation: Ramis, S., Perales, F., Guerrero-L\363pez, A., & Buades Rubio, J. M. \(2019\).) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 317.65 Tm
-(  Interacci\363n basada en robots sociales para la evaluaci\363n de expresiones faciales.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 305.49 Tm
-(  https://www.researchgate.net/publication/334204484_Interaccion_basada_en_robots_sociales_para_la_evalua) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 293.33 Tm
-(  cion_de_expresiones_faciales) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 269.17 Tm
-(Datasets) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 241.81 Tm
-(MARISMa: a routine MALDI-TOF MS dataset from 2018 to 2024 from Spain) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 221.45 Tm
-(Published in Zenodo, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 204.29 Tm
-(Recommended citation: Schmidt-Santiago, L., L\363pez-Mareca, I., Bl\341zquez-S\341nchez, M., Moreno, J. M.,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 192.13 Tm
-(  Sevilla-Salcedo, C., G\363mez-Verdejo, V., Rodr\355guez-S\341nchez, B., Rodr\355guez-Temporal, D., &) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 179.97 Tm
-(  Guerrero-L\363pez, A. \(2025\). MARISMa: a routine MALDI-TOF MS dataset from 2018 to 2024 from Spain \(2.0.0\)) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 167.81 Tm
-(  [Data set]. Zenodo. https://doi.org/10.5281/zenodo.17201597 https://zenodo.org/records/17201597) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 143.65 Tm
-(A voice and speech corpus of patients who underwent upper airway surgery in pre-) Tj
-ET
-
-BT
-/F2 12 Tf
-1 0 0 1 42 128.29 Tm
-(  and post-operative states) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 107.93 Tm
-(Published in Zenodo, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 90.77 Tm
-(Recommended citation: Hern\341ndez-Garc\355a, E., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., et al. \(2024\).) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 78.61 Tm
-(  CUCO Database: A voice and speech corpus of patients who underwent upper airway surgery in pre- and) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 66.45 Tm
-(  post-operative states [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10256802) Tj
-ET
-0 0 1 RG
-0.5 w
-42 787.89 m
-472.56 787.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 772.53 m
-266.64 772.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-96.34 698.53 m
-298.88 698.53 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 674.37 m
-516.24 674.37 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 659.01 m
-85.68 659.01 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-259.36 597.17 m
-417.44 597.17 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 545.65 m
-534.96 545.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 530.29 m
-198 530.29 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 390.49 m
-264.3 390.49 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 366.33 m
-541.2 366.33 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 304.49 m
-560.7 304.49 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 292.33 m
-190.2 292.33 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 240.81 m
-466.32 240.81 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-348.28 166.81 m
-521.18 166.81 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 142.65 m
-541.2 142.65 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-54.48 127.29 m
-210.48 127.29 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-259.36 65.45 m
-452.02 65.45 l
-S
-0 0 0 RG
-endstream
-endobj
-114 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 472.56 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-10-29-Guerrero-Lopez-et-al) >> >>
-endobj
-115 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 771.53 266.64 785.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-10-29-Guerrero-Lopez-et-al) >> >>
-endobj
-116 0 obj
-<< /Type /Annot /Subtype /Link /Rect [96.34 697.53 298.88 709.03] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1101/2024.10.29.620907) >> >>
-endobj
-117 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 673.37 516.24 687.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-07-20-FAVAE) >> >>
-endobj
-118 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 658.01 85.68 672.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-07-20-FAVAE) >> >>
-endobj
-119 0 obj
-<< /Type /Annot /Subtype /Link /Rect [259.36 596.17 417.44 607.67] /Border [0 0 0] /A << /S /URI /URI (https://arxiv.org/abs/2207.09185) >> >>
-endobj
-120 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 544.65 534.96 558.65] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-11-20-Guerrero-Lopez-et-al-AAPS) >> >>
-endobj
-121 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 529.29 198 543.29] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-11-20-Guerrero-Lopez-et-al-AAPS) >> >>
-endobj
-122 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 389.49 264.3 400.99] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1007/978-3-032-07083-8_5) >> >>
-endobj
-123 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 365.33 541.2 379.33] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-06-01-Ramis-et-al-2) >> >>
-endobj
-124 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 303.49 560.7 314.99] /Border [0 0 0] /A << /S /URI /URI (https://www.researchgate.net/publication/334204484_Interaccion_basada_en_robots_sociales_para_la_evaluacion_de_expresiones_faciales) >> >>
-endobj
-125 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 291.33 190.2 302.83] /Border [0 0 0] /A << /S /URI /URI (https://www.researchgate.net/publication/334204484_Interaccion_basada_en_robots_sociales_para_la_evaluacion_de_expresiones_faciales) >> >>
-endobj
-126 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 239.81 466.32 253.81] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-06-02-Schmidt-Santiago-et-al-dataset) >> >>
-endobj
-127 0 obj
-<< /Type /Annot /Subtype /Link /Rect [348.28 165.81 521.18 177.31] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/17201597) >> >>
-endobj
-128 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 141.65 541.2 155.65] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al-dataset) >> >>
-endobj
-129 0 obj
-<< /Type /Annot /Subtype /Link /Rect [54.48 126.29 210.48 140.29] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al-dataset) >> >>
-endobj
-130 0 obj
-<< /Type /Annot /Subtype /Link /Rect [259.36 64.45 452.02 75.95] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.5281/zenodo.10256802) >> >>
-endobj
-131 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 132 0 R /Annots [133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R] >>
-endobj
-132 0 obj
-<< /Length 5741 >>
+<< /Length 5905 >>
 stream
 
 BT
@@ -2945,265 +1745,247 @@ ET
 BT
 /F1 9.5 Tf
 1 0 0 1 42 768.53 Tm
-(Published in Zenodo, 2024) Tj
+(Published in Scientific Data, 2024) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 751.37 Tm
-(An open Castilian Spanish speech corpus designed to support Parkinson-related speech analysis and) Tj
+(Recommended citation: Mendes-Laureano, J., G\363mez-Garc\355a, J. A., Guerrero-L\363pez, A., et al. \(2024\).) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 739.21 Tm
-(  digital biomarker research.) Tj
+(  NeuroVoz: a Castillian Spanish corpus of parkinsonian speech. Scientific Data, 11, 1367.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 722.05 Tm
-(Recommended citation: Mendes-Laureano, J., G\363mez-Garc\355a, J. A., Guerrero-L\363pez, A., Luque-Buzo, E.,) Tj
+1 0 0 1 42 727.05 Tm
+(  https://doi.org/10.1038/s41597-024-04186-z) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 709.89 Tm
-(  Arias-Londo\361o, J. D., Grandas-P\351rez, F. J., & Godino-Llorente, J. I. \(2024\). NeuroVoz: a Castillian) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 697.73 Tm
-(  Spanish corpus of parkinsonian speech \(1.0.0\) [Data set]. Zenodo.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 685.57 Tm
-(  https://doi.org/10.5281/zenodo.10777657) Tj
+(Dataset \267 NeuroVoz on Zenodo) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 661.41 Tm
-(MALDI-TOF spectra of Clostridioides difficile Ribotypes) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 641.05 Tm
-(Published in Zenodo, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 623.89 Tm
-(Recommended citation: Bl\341zquez-S\341nchez, M., Guerrero-L\363pez, A., Candela, A., S\341nchez-Cueto, M., Mar\355n,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 611.73 Tm
-(  M., Jim\351nez-Navarro, L., et al. \(2023\). MALDI-TOF spectra of Clostridioides difficile Ribotypes.) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 599.57 Tm
-(  Zenodo. https://doi.org/10.5281/zenodo.10370872) Tj
+1 0 0 1 42 685.73 Tm
+(A voice and speech corpus of patients who underwent upper airway surgery in pre-) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 575.41 Tm
-(Misc) Tj
+1 0 0 1 42 670.37 Tm
+(  and post-operative states) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 650.01 Tm
+(Published in Scientific Data, 2024) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 632.85 Tm
+(Winner of the 2025 SEORL-CCC Best Clinical Research Paper Award.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 615.69 Tm
+(Recommended citation: Hern\341ndez-Garc\355a, E., Guerrero-L\363pez, A., Arias-Londo\361o, J. D., et al. \(2024\). A) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 603.53 Tm
+(  voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 591.37 Tm
+(  states. Scientific Data, 11, 746. https://doi.org/10.1038/s41597-024-03540-5) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 574.21 Tm
+(Dataset \267 CUCO on Zenodo) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 548.05 Tm
-(Clinical Microbiology with Multi-view deep probabilistic models) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 527.69 Tm
-(Published in Universidad Carlos III de Madrid, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 510.53 Tm
-(Recommended citation: Guerrero-L\363pez, A. J. \(2023\). Clinical microbiology with multi-view deep) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 498.37 Tm
-(  probabilistic models. http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoW) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 486.21 Tm
-(  eb.pdf) Tj
+1 0 0 1 42 550.05 Tm
+(Exploring the Power of Photoplethysmogram Matrix for Atrial Fibrillation) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 462.05 Tm
-(Robot Social para la rehabilitaci\363n motora en ni\361os con movilidad reducida) Tj
+1 0 0 1 42 534.69 Tm
+(  Detection with Integrated Explainability) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 441.69 Tm
-(Published in Universitat de les Illes Balears, 2019 \267 Bachelor's thesis) Tj
+1 0 0 1 42 514.33 Tm
+(Published in Engineering Applications of Artificial Intelligence, 2024) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 424.53 Tm
-(Bachelor's thesis on a social robot supporting upper-limb motor rehabilitation for children with) Tj
+1 0 0 1 42 497.17 Tm
+(Explainable deep learning for atrial fibrillation detection from PPG-derived matrix representations.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 412.37 Tm
-(  cerebral palsy.) Tj
+1 0 0 1 42 480.01 Tm
+(Recommended citation: Fuster-Barcel\363, C., Guerrero-L\363pez, A., Camara, C., & Peris-Lopez, P. \(2024\).) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 395.21 Tm
-(Recommended citation: Guerrero L\363pez, A. J. \(2019\). Robot Social para la rehabilitaci\363n motora en ni\361os) Tj
+1 0 0 1 42 467.85 Tm
+(  Exploring the Power of PPG Matrix for Atrial Fibrillation Detection with Integrated Explainability.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 383.05 Tm
-(  con movilidad reducida [Bachelor's thesis, Universitat de les Illes Balears].) Tj
+1 0 0 1 42 455.69 Tm
+(  Engineering Applications of Artificial Intelligence, 133, 108325.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 370.89 Tm
-(  https://hdl.handle.net/11201/151388 https://hdl.handle.net/11201/151388) Tj
-ET
-
-BT
-/F2 16 Tf
-1 0 0 1 42 343.73 Tm
-(Teaching) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 316.25 Tm
-(I have contributed to 11 taught courses, supervised 3 BSc theses and 8 MSc theses, and I currently) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 304.09 Tm
-(  co-supervise 4 PhD students.) Tj
+1 0 0 1 42 443.53 Tm
+(  https://doi.org/10.1016/j.engappai.2024.108325) Tj
 ET
 
 BT
 /F2 12 Tf
-1 0 0 1 42 279.93 Tm
-(Ongoing PhD co-supervision \(in progress\)) Tj
+1 0 0 1 42 419.37 Tm
+(Detecting train driveshaft damages using accelerometer signals and Differential) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 404.01 Tm
+(  Convolutional Neural Networks) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 260.57 Tm
-(- Luis Fuertes Pina - AMR prediction based on mass spectrometry and machine learning. Universidad) Tj
+1 0 0 1 42 383.65 Tm
+(Published in Engineering Applications of Artificial Intelligence, 2023) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 248.41 Tm
-(  Complutense de Madrid. Main supervisor: Prof. Rafael Cant\363n.) Tj
+1 0 0 1 42 366.49 Tm
+(Recommended citation: L\363pez, A., Guerrero-L\363pez, A., Olmos, P. M., & G\363mez, M. J. \(2023\). Detecting) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 234.25 Tm
-(- Janis Rogenmoser - AMR prediction based on whole-genome sequencing and deep learning. University of) Tj
+1 0 0 1 42 354.33 Tm
+(  train driveshaft damages using accelerometer signals and Differential Convolutional Neural Networks.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 222.09 Tm
-(  Zurich. Main supervisor: Prof. Adrian Egli.) Tj
+1 0 0 1 42 342.17 Tm
+(  Engineering Applications of Artificial Intelligence, 126, 106840.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 207.93 Tm
-(- Eline Meijer - Machine learning applied to mass spectrometry. University of Zurich. Main supervisor:) Tj
+1 0 0 1 42 330.01 Tm
+(  https://doi.org/10.1016/j.engappai.2023.106840) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 305.85 Tm
+(Automatic Discrimination of Species within the Enterobacter cloacae Complex Using) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 290.49 Tm
+(  Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass Spectrometry and) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 275.13 Tm
+(  Supervised Algorithms) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 195.77 Tm
-(  Prof. Adrian Egli.) Tj
+1 0 0 1 42 254.77 Tm
+(Published in Journal of Clinical Microbiology, 2023) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 181.61 Tm
-(- Yukino G\374tlin - Virulence characterization based on mass spectrometry and machine learning.) Tj
+1 0 0 1 42 237.61 Tm
+(Supervised learning for species-level discrimination within the Enterobacter cloacae complex using) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 169.45 Tm
-(  University of Zurich. Main supervisor: Prof. Adrian Egli.) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 149.29 Tm
-(Undergraduate Courses) Tj
+1 0 0 1 42 225.45 Tm
+(  routine MALDI-TOF measurements.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 132.85 Tm
-(- BIO296 - Microbial bioinformatics: sequencing technologies to pathogen analysis - University of) Tj
+1 0 0 1 42 208.29 Tm
+(Recommended citation: Candela, A.*, Guerrero-L\363pez, A.*, Mateos, M., G\363mez-Asenjo, A., Arroyo, M. J.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 120.69 Tm
-(  Zurich, BSc Biology block course \(6 ECTS\) \(2026\)) Tj
+1 0 0 1 42 196.13 Tm
+(  Hern\341ndez-Garc\355a, M., del Campo, R., Cercenado, E., Cu\351nod, A., M\351ndez, G., Mancera, L., Caballero, J.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 106.53 Tm
-(- Neural Networks - Universidad Carlos III de Madrid, Bachelor in Data Science and Engineering \(2025\)) Tj
+1 0 0 1 42 183.97 Tm
+(  D., Mart\355nez-Garc\355a, L., Gij\363n, D., Morosini, M. I., Ruiz-Garbajosa, P., Egli, A., Cant\363n, R., Mu\361oz,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 92.37 Tm
-(- Machine Learning applications - Universidad Carlos III de Madrid, Bachelor in Data Science and) Tj
+1 0 0 1 42 171.81 Tm
+(  P., Rodr\355guez-Temporal, D., & Rodr\355guez-S\341nchez, B. \(2023\). Automatic Discrimination of Species within) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 80.21 Tm
-(  Engineering \(2025\)) Tj
+1 0 0 1 42 159.65 Tm
+(  the Enterobacter cloacae Complex Using Matrix-Assisted Laser Desorption Ionization-Time of Flight Mass) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 66.05 Tm
-(- Linear networks analysis and synthesis - Universidad Carlos III de Madrid, Bachelor in Mobile and) Tj
+1 0 0 1 42 147.49 Tm
+(  Spectrometry and Supervised Algorithms. Journal of Clinical Microbiology, e01049-22.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 135.33 Tm
+(  https://journals.asm.org/doi/abs/10.1128/jcm.01049-22) Tj
 ET
 0 0 1 RG
 0.5 w
@@ -3213,1167 +1995,2394 @@ S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 684.57 m
-244.54 684.57 l
+51.88 726.05 m
+259.36 726.05 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 660.41 m
-385.2 660.41 l
+91.4 708.89 m
+180.32 708.89 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-91.4 598.57 m
-284.06 598.57 l
+42 684.73 m
+541.2 684.73 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 547.05 m
-435.12 547.05 l
+54.48 669.37 m
+210.48 669.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-160.56 497.37 m
-560.7 497.37 l
+219.84 590.37 m
+427.32 590.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 485.21 m
-81.52 485.21 l
+91.4 573.21 m
+160.56 573.21 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 461.05 m
-503.76 461.05 l
+42 549.05 m
+491.28 549.05 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-229.72 369.89 m
-402.62 369.89 l
+54.48 533.69 m
+304.08 533.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 131.85 m
-442.14 131.85 l
+51.88 442.53 m
+279.12 442.53 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 105.53 m
-125.98 105.53 l
+42 418.37 m
+534.96 418.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 91.37 m
-195.14 91.37 l
+54.48 403.01 m
+235.44 403.01 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 65.05 m
-239.6 65.05 l
+51.88 329.01 m
+279.12 329.01 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 304.85 m
+547.44 304.85 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 289.49 m
+553.68 289.49 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 274.13 m
+185.52 274.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 134.33 m
+313.7 134.33 l
 S
 0 0 0 RG
 endstream
 endobj
-133 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 786.89 416.4 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-04-Mendes-Laureano-et-al) >> >>
+85 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 416.4 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-12-03-Mendes-Laureano-et-al) >> >>
 endobj
-134 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 683.57 244.54 695.07] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.5281/zenodo.10777657) >> >>
+86 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 725.05 259.36 736.55] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1038/s41597-024-04186-z) >> >>
 endobj
-135 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 659.41 385.2 673.41] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-12-13-Blazquez-Sanchez-et-al) >> >>
+87 0 obj
+<< /Type /Annot /Subtype /Link /Rect [91.4 707.89 180.32 719.39] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/13647600) >> >>
 endobj
-136 0 obj
-<< /Type /Annot /Subtype /Link /Rect [91.4 597.57 284.06 609.07] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.5281/zenodo.10370872) >> >>
+88 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 683.73 541.2 697.73] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
 endobj
-137 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 546.05 435.12 560.05] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-05-31-PhD-thesis) >> >>
+89 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 668.37 210.48 682.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-07-09-Hernandez-Garcia-et-al) >> >>
 endobj
-138 0 obj
-<< /Type /Annot /Subtype /Link /Rect [160.56 496.37 560.7 507.87] /Border [0 0 0] /A << /S /URI /URI (http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoWeb.pdf) >> >>
+90 0 obj
+<< /Type /Annot /Subtype /Link /Rect [219.84 589.37 427.32 600.87] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1038/s41597-024-03540-5) >> >>
 endobj
-139 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 484.21 81.52 495.71] /Border [0 0 0] /A << /S /URI /URI (http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoWeb.pdf) >> >>
+91 0 obj
+<< /Type /Annot /Subtype /Link /Rect [91.4 572.21 160.56 583.71] /Border [0 0 0] /A << /S /URI /URI (https://zenodo.org/records/11654546) >> >>
 endobj
-140 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 460.05 503.76 474.05] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-Guerrero-Lopez-bachelor-thesis) >> >>
+92 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 548.05 491.28 562.05] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-21-Fuster-Barcelo-et-al) >> >>
 endobj
-141 0 obj
-<< /Type /Annot /Subtype /Link /Rect [229.72 368.89 402.62 380.39] /Border [0 0 0] /A << /S /URI /URI (https://hdl.handle.net/11201/151388) >> >>
+93 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 532.69 304.08 546.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-03-21-Fuster-Barcelo-et-al) >> >>
 endobj
-142 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 130.85 442.14 142.35] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-U-BIO296) >> >>
+94 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 441.53 279.12 453.03] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2024.108325) >> >>
 endobj
-143 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 104.53 125.98 116.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-NeuralNets) >> >>
+95 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 417.37 534.96 431.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-07-18-Antia) >> >>
 endobj
-144 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 90.37 195.14 101.87] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-MLApps) >> >>
+96 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 402.01 235.44 416.01] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-07-18-Antia) >> >>
 endobj
-145 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 64.05 239.6 75.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-ADC) >> >>
+97 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 328.01 279.12 339.51] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.engappai.2023.106840) >> >>
 endobj
-146 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 147 0 R /Annots [148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 164 0 R 165 0 R] >>
+98 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 303.85 547.44 317.85] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
 endobj
-147 0 obj
-<< /Length 7138 >>
+99 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 288.49 553.68 302.49] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
+endobj
+100 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 273.13 185.52 287.13] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-04-01-Enterobacters) >> >>
+endobj
+101 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 133.33 313.7 144.83] /Border [0 0 0] /A << /S /URI /URI (https://journals.asm.org/doi/abs/10.1128/jcm.01049-22) >> >>
+endobj
+102 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 103 0 R /Annots [104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R] >>
+endobj
+103 0 obj
+<< /Length 5479 >>
 stream
 
 BT
-/F1 9.5 Tf
-1 0 0 1 42 797.89 Tm
-(  Space Communications Engineering \(2025\)) Tj
+/F2 12 Tf
+1 0 0 1 42 788.89 Tm
+(Automatic antibiotic resistance prediction in Klebsiella pneumoniae based on) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 773.53 Tm
+(  MALDI-TOF mass spectra) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 783.73 Tm
-(- Neural Networks - Carlos III International School, Bachelor in Data Science and Engineering \(2022\)) Tj
+1 0 0 1 42 753.17 Tm
+(Published in Engineering Applications of Artificial Intelligence, 2023) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 769.57 Tm
-(- Machine Learning Applications - Carlos III International School, Bachelor in Data Science and) Tj
+1 0 0 1 42 736.01 Tm
+(Machine learning for rapid antibiotic-resistance prediction in Klebsiella pneumoniae directly from) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 757.41 Tm
-(  Engineering \(2022\)) Tj
+1 0 0 1 42 723.85 Tm
+(  routine MALDI-TOF mass spectra.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 743.25 Tm
-(- Modern Theory of Detection and Estimation - Universidad Carlos III de Madrid, Signal Theory and) Tj
+1 0 0 1 42 706.69 Tm
+(Recommended citation: Guerrero-L\363pez, A., Sevilla-Salcedo, C., Candela, A., Hern\341ndez-Garc\355a, M.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 731.09 Tm
-(  Communications Department \(2021\)) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 710.93 Tm
-(Bachelor Theses) Tj
+1 0 0 1 42 694.53 Tm
+(  Cercenado, E., Olmos, P. M., Cant\363n, R., Mu\361oz, P., G\363mez-Verdejo, V., del Campo, R., &) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 694.49 Tm
-(- Automated measurement of disc diffusion images using object detection - Bachelorstudium) Tj
+1 0 0 1 42 682.37 Tm
+(  Rodr\355guez-S\341nchez, B. \(2023\). Automatic antibiotic resistance prediction in Klebsiella pneumoniae based) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 682.33 Tm
-(  Medizininformatik, Zurich University of Applied Sciences School of Engineering \(2026\) Completed.) Tj
+1 0 0 1 42 670.21 Tm
+(  on MALDI-TOF mass spectra. Engineering Applications of Artificial Intelligence, 118, 105644.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 670.17 Tm
-(  Defended 01 July 2026. Grade: 4.5/6.) Tj
+1 0 0 1 42 658.05 Tm
+(  https://www.sciencedirect.com/science/article/pii/S0952197622006340) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 633.89 Tm
+(Bayesian Sparse Factor Analysis with Kernelized Observations) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 656.01 Tm
-(- Connecting MALDI-TOF MS and whole-genome sequencing data in routine diagnostics - Bachelorstudium) Tj
+1 0 0 1 42 613.53 Tm
+(Published in Neurocomputing, 2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 643.85 Tm
-(  Medizininformatik, Zurich University of Applied Sciences School of Engineering \(2026\) Completed.) Tj
+1 0 0 1 42 596.37 Tm
+(Recommended citation: Sevilla-Salcedo, C., Guerrero-L\363pez, A., Olmos, P. M., & G\363mez-Verdejo, V.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 631.69 Tm
-(  Defended 01 July 2026. Grade: 5.5/6.) Tj
+1 0 0 1 42 584.21 Tm
+(  \(2022\). Bayesian Sparse Factor Analysis with Kernelized Observations. Neurocomputing.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 617.53 Tm
-(- Characterizing train driveshaft damages using accelerometers - Bachelor in Data Science and) Tj
+1 0 0 1 42 572.05 Tm
+(  https://doi.org/10.1016/j.neucom.2022.03.024) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 547.89 Tm
+(Evaluation of a VR system for Pain Management using binaural acoustic stimulation) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 605.37 Tm
-(  Engineering, Universidad Carlos III de Madrid \(2023\)) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 585.21 Tm
-(Master Programs) Tj
+1 0 0 1 42 527.53 Tm
+(Published in Multimedia Tools and Applications, 78, 2019) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 568.77 Tm
-(- Bio-inspired Learning - Universidad Polit\351cnica de Madrid, Master in Theoretical Signal Processing) Tj
+1 0 0 1 42 510.37 Tm
+(Recommended citation: Perales, F. J., Riera, L., Ramis, S., Guerrero-L\363pez, A. \(2019\). Evaluation of a) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 556.61 Tm
-(  \(2024\)) Tj
+1 0 0 1 42 498.21 Tm
+(  VR system for Pain Management using binaural acoustic stimulation. Multimed Tools Appl, 78,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 542.45 Tm
-(- AI in Health - Universidad Carlos III de Madrid, Master in Applied Artificial Intelligence \(2023\)) Tj
+1 0 0 1 42 486.05 Tm
+(  32869-32890. https://link.springer.com/article/10.1007/s11042-019-07953-y) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 461.89 Tm
+(Preprints) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 434.53 Tm
+(A synthetic MALDI-TOF MS atlas for microbial classification across hospitals) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 528.29 Tm
-(- Deep Learning - Universidad Carlos III de Madrid, Master in Applied Artificial Intelligence \(2022\)) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 508.13 Tm
-(Master Theses) Tj
+1 0 0 1 42 414.17 Tm
+(Preprint on bioRxiv, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 491.69 Tm
-(- Automatic unsupervised domain adaptation of MALDI-TOF MS - Master in Applied Artificial Intelligence,) Tj
+1 0 0 1 42 397.01 Tm
+(Preprint introducing an open atlas of 4.3 million synthetic MALDI-TOF spectra across 43 bacterial) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 479.53 Tm
-(  Universidad Carlos III de Madrid \(2025\)) Tj
+1 0 0 1 42 384.85 Tm
+(  species, evaluated on independent hospital datasets. First and corresponding author; MSCA Postdoctoral) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 465.37 Tm
-(- Fungi automatic classifier using machine learning methods - Master in Applied Artificial) Tj
+1 0 0 1 42 372.69 Tm
+(  Fellowship.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 453.21 Tm
-(  Intelligence, Universidad Carlos III de Madrid \(2025\)) Tj
+1 0 0 1 42 355.53 Tm
+(Recommended citation: Guerrero-L\363pez, A., Meijer, E., G\374tlin, Y., Koch, K., Rabbani, N., Hitz, E.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 439.05 Tm
-(- Conditional Difussion models for audio generation: from EEG to Speech - Master in Applied Artificial) Tj
+1 0 0 1 42 343.37 Tm
+(  Serrano-Conde, E., Howden, B. P., S\370gaard, K. K., Syed, M. A., Oberle, M., Moran-Gilad, J.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 426.89 Tm
-(  Intelligence, Universidad Carlos III de Madrid \(2024\)) Tj
+1 0 0 1 42 331.21 Tm
+(  Hern\341ndez-Garc\355a, M., Sherry, N. L., & Egli, A. \(2026\). A synthetic MALDI-TOF MS atlas for microbial) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 412.73 Tm
-(- Adversarial Training in Microbiology: testing robustness - Master in Applied Artificial Intelligence,) Tj
+1 0 0 1 42 319.05 Tm
+(  classification across hospitals. bioRxiv [Preprint]. https://doi.org/10.64898/2026.10.19.759651) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 400.57 Tm
-(  Universidad Carlos III de Madrid \(2024\)) Tj
+1 0 0 1 42 306.89 Tm
+(  https://www.biorxiv.org/content/10.64898/2026.10.19.759651v1) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 282.73 Tm
+(MALDI-ST: A deep learning-based framework for rapid bacterial strain typing using) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 267.37 Tm
+(  MALDI-TOF mass spectra) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 386.41 Tm
-(- Antibiotic recommender system based on MALDI-TOF and Neural Networks - Master in Applied Artificial) Tj
+1 0 0 1 42 247.01 Tm
+(Published in medRxiv, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 374.25 Tm
-(  Intelligence, Universidad Carlos III de Madrid \(2024\)) Tj
+1 0 0 1 42 229.85 Tm
+(A deep learning framework for rapid MALDI-TOF-based strain typing across four clinically important) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 360.09 Tm
-(- Clustering of bacteriological strains using unsupervised learning and mass spectrometry - Master in) Tj
+1 0 0 1 42 217.69 Tm
+(  bacterial species, including external validation and interpretable spectral signatures.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 347.93 Tm
-(  Applied Artificial Intelligence, Universidad Carlos III de Madrid \(2023\)) Tj
+1 0 0 1 42 200.53 Tm
+(Recommended citation: Nguyen, H.-A., Peleg, A. Y., Song, J., Vezina, B., Egli, A., Guerrero-L\363pez, A.,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 333.77 Tm
-(- Predicting antibiotic-resistant bacteria using mass spectrometry and deep learning - Master in) Tj
+1 0 0 1 42 188.37 Tm
+(  Blakeway, L. V., Wisniewski, J. A., Badoordeen, G. Z., Theegala, R., Doan, N. Q., Dowe, D. L., &) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 176.21 Tm
+(  Macesic, N. \(2026\). MALDI-ST: A deep learning-based framework for rapid bacterial strain typing using) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 164.05 Tm
+(  MALDI-TOF mass spectra. medRxiv. https://doi.org/10.64898/2026.08.08.26359928) Tj
+ET
+0 0 1 RG
+0.5 w
+42 787.89 m
+516.24 787.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 772.53 m
+191.76 772.53 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 657.05 m
+382.86 657.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 632.89 m
+416.4 632.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 571.05 m
+269.24 571.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 546.89 m
+547.44 546.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+116.1 485.05 m
+412.5 485.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 433.53 m
+516.24 433.53 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 305.89 m
+348.28 305.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 281.73 m
+547.44 281.73 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+54.48 266.37 m
+191.76 266.37 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+214.9 163.05 m
+432.26 163.05 l
+S
+0 0 0 RG
+endstream
+endobj
+104 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 516.24 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-02-01-Guerrero-Lopez-et-al) >> >>
+endobj
+105 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 771.53 191.76 785.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-02-01-Guerrero-Lopez-et-al) >> >>
+endobj
+106 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 656.05 382.86 667.55] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/science/article/pii/S0952197622006340) >> >>
+endobj
+107 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 631.89 416.4 645.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-03-21-Sevilla-Salcedo-et-al) >> >>
+endobj
+108 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 570.05 269.24 581.55] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1016/j.neucom.2022.03.024) >> >>
+endobj
+109 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 545.89 547.44 559.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-09-01-Perales-et-al-1) >> >>
+endobj
+110 0 obj
+<< /Type /Annot /Subtype /Link /Rect [116.1 484.05 412.5 495.55] /Border [0 0 0] /A << /S /URI /URI (https://link.springer.com/article/10.1007/s11042-019-07953-y) >> >>
+endobj
+111 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 432.53 516.24 446.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-10-19-Guerrero-Lopez-et-al-synthetic-maldi) >> >>
+endobj
+112 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 304.89 348.28 316.39] /Border [0 0 0] /A << /S /URI /URI (https://www.biorxiv.org/content/10.64898/2026.10.19.759651v1) >> >>
+endobj
+113 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 280.73 547.44 294.73] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-08-10-Nguyen-et-al) >> >>
+endobj
+114 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 265.37 191.76 279.37] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2026-08-10-Nguyen-et-al) >> >>
+endobj
+115 0 obj
+<< /Type /Annot /Subtype /Link /Rect [214.9 162.05 432.26 173.55] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.64898/2026.08.08.26359928) >> >>
+endobj
+116 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 117 0 R /Annots [118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 124 0 R 125 0 R 126 0 R 127 0 R 128 0 R 129 0 R 130 0 R 131 0 R 132 0 R 133 0 R 134 0 R] >>
+endobj
+117 0 obj
+<< /Length 6063 >>
+stream
+
+BT
+/F2 12 Tf
+1 0 0 1 42 788.89 Tm
+(Automatic surveillance of Escherichia coli bacteriological strains within) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 773.53 Tm
+(  clinical settings) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 753.17 Tm
+(Published in bioRxiv, 2024) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 736.01 Tm
+(A machine learning approach for automated strain surveillance of Escherichia coli in clinical settings.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 718.85 Tm
+(Recommended citation: Rodr\355guez Palomo, R., Guerrero-L\363pez, A., Sevilla-Salcedo, C.,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 706.69 Tm
+(  Rodr\355guez-Temporal, D., Rodr\355guez-S\341nchez, B., & G\363mez-Verdejo, V. \(2024\). Automatic surveillance of) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 694.53 Tm
+(  Escherichia coli bacteriological strains within clinical settings. bioRxiv.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 682.37 Tm
+(  https://doi.org/10.1101/2024.11.05.622049) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 658.21 Tm
+(Robust machine learning for Clostridioides difficile typing from mass) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 642.85 Tm
+(  spectrometry via data augmentation) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 622.49 Tm
+(Published in bioRxiv, 2024) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 605.33 Tm
+(Recommended citation: Guerrero-L\363pez, A., Bl\341zquez-S\341nchez, M., Bravo-Ant\363n, L., Schmidt-Santiago, L.,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 593.17 Tm
+(  Sevilla-Salcedo, C., Rodr\355guez-Temporal, D., Rodr\355guez-S\341nchez, B., & G\363mez-Verdejo, V. \(2024\). Robust) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 581.01 Tm
+(  machine learning for Clostridioides difficile typing from mass spectrometry via data augmentation.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 568.85 Tm
+(  bioRxiv. https://doi.org/10.1101/2024.10.29.620907) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 544.69 Tm
+(Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 529.33 Tm
+(  space) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 508.97 Tm
+(Published in arXiv, 2022) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 491.81 Tm
+(Recommended citation: Guerrero-L\363pez, A., Sevilla-Salcedo, C., G\363mez-Verdejo, V., & Olmos, P. M.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 479.65 Tm
+(  \(2022\). Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent space. arXiv.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 467.49 Tm
+(  https://doi.org/10.48550/arXiv.2207.09185 https://arxiv.org/abs/2207.09185) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 443.33 Tm
+(Conference proceedings) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 415.97 Tm
+(Learning Representation Models for Interpretable Automatic Phonemic Grouping of) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 400.61 Tm
+(  the Parkinsonian Speech) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 380.25 Tm
+(Published in Automatic Assessment of Parkinsonian Speech \(AAPS 2024\), Communications in Computer and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 368.09 Tm
+(  Information Science, vol. 2646, 2026 \267 Conference paper) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 350.93 Tm
+(DA-MARTA uses domain-adversarial learning to derive interpretable phonemic representations across) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 338.77 Tm
+(  speech corpora and dialects.) Tj
 ET
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 321.61 Tm
-(  Applied Artificial Intelligence, Universidad Carlos III de Madrid \(2023\)) Tj
+(Recommended citation: Guerrero-L\363pez, A., Arias-Londo\361o, J. D., Shattuck-Hufnagel, S., &) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 307.45 Tm
-(- A machine learning approach to League of Legends pre-game winning team prediction - Master in Big) Tj
+1 0 0 1 42 309.45 Tm
+(  Godino-Llorente, J. I. \(2026\). Learning Representation Models for Interpretable Automatic Phonemic) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 295.29 Tm
-(  Data Analytics, Universidad Carlos III de Madrid \(2023\)) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 275.13 Tm
-(Corporate Training) Tj
+1 0 0 1 42 297.29 Tm
+(  Grouping of the Parkinsonian Speech. In J. I. Godino Llorente \(Ed.\), Automatic Assessment of) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 258.69 Tm
-(- Machine Learning Fundamentals - Fundaci\363n Carlos III de Madrid \(2022\)) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 238.53 Tm
-(Teaching innovation projects) Tj
+1 0 0 1 42 285.13 Tm
+(  Parkinsonian Speech. AAPS 2024. Communications in Computer and Information Science, vol. 2646 \(pp.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 221.09 Tm
-(Co-coordinator with Alejandro Lancho Serrano of Universidad Carlos III de Madrid teaching innovation) Tj
+1 0 0 1 42 272.97 Tm
+(  66-82\). Springer, Cham. https://doi.org/10.1007/978-3-032-07083-8_5) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 208.93 Tm
-(  project No. 25, academic year 2024-2025: Combinaci\363n de conocimiento en redes neuronales e IA) Tj
+1 0 0 1 42 260.81 Tm
+(  https://doi.org/10.1007/978-3-032-07083-8_5) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 236.65 Tm
+(Interacci\363n basada en robots sociales para la evaluaci\363n de expresiones faciales) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 196.77 Tm
-(  generativa para participar en competici\363n real de ingenier\355a de datos \(combining neural networks and) Tj
+1 0 0 1 42 216.29 Tm
+(Published in Interaccion 2019 at San Sebasti\341n, Spain., 2019) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 184.61 Tm
-(  generative AI knowledge to participate in a real data engineering competition\).) Tj
+1 0 0 1 42 199.13 Tm
+(Recommended citation: Ramis, S., Perales, F., Buades Rubio, J. M., & Guerrero-L\363pez, A. \(2019\).) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 167.45 Tm
-(Supported by Universidad Carlos III de Madrid under its 22nd Call for Teaching Innovation Experiences.) Tj
+1 0 0 1 42 186.97 Tm
+(  Interacci\363n basada en robots sociales para la evaluaci\363n de expresiones faciales.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 155.29 Tm
-(  Neural Networks course, Department of Signal Theory and Communications. Degree programmes: BSc in Data) Tj
+1 0 0 1 42 174.81 Tm
+(  https://aipo.es/wp-content/uploads/2022/01/Interaccion2019.pdf#page=303) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 150.65 Tm
+(Misc) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 123.29 Tm
+(Clinical Microbiology with Multi-view deep probabilistic models) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 143.13 Tm
-(  Science and Engineering and the Double Degree in Data Science and Engineering and Telecommunication) Tj
+1 0 0 1 42 102.93 Tm
+(Published in Universidad Carlos III de Madrid, 2023) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 130.97 Tm
-(  Technologies Engineering. Two participating lecturers; one-semester duration.) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 108.81 Tm
-(Teaching evaluations & recognition) Tj
+1 0 0 1 42 85.77 Tm
+(Recommended citation: Guerrero-L\363pez, A. J. \(2023\). Clinical microbiology with multi-view deep) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 92.37 Tm
-(- Average score of 4.83 / 5 with a standard deviation of 0.29 on student surveys.) Tj
+1 0 0 1 42 73.61 Tm
+(  probabilistic models. http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoW) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 78.21 Tm
-(- Recipient of multiple formal letters of recognition from Universidad Carlos III de Madrid for) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 66.05 Tm
-(  outstanding teaching performance.) Tj
+1 0 0 1 42 61.45 Tm
+(  eb.pdf) Tj
 ET
 0 0 1 RG
 0.5 w
-51.88 782.73 m
-125.98 782.73 l
+42 787.89 m
+497.52 787.89 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 768.57 m
-195.14 768.57 l
+54.48 772.53 m
+160.56 772.53 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 742.25 m
-254.42 742.25 l
+51.88 681.37 m
+254.42 681.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 693.49 m
-392.74 693.49 l
+42 657.21 m
+472.56 657.21 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 655.01 m
-442.14 655.01 l
+54.48 641.85 m
+266.64 641.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 616.53 m
-348.28 616.53 l
+96.34 567.85 m
+298.88 567.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 567.77 m
-155.62 567.77 l
+42 543.69 m
+516.24 543.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 541.45 m
-111.16 541.45 l
+54.48 528.33 m
+85.68 528.33 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 527.29 m
-116.1 527.29 l
+259.36 466.49 m
+417.44 466.49 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 490.69 m
-328.52 490.69 l
+42 414.97 m
+534.96 414.97 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 464.37 m
-333.46 464.37 l
+54.48 399.61 m
+198 399.61 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 438.05 m
-392.74 438.05 l
+51.88 259.81 m
+264.3 259.81 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 411.73 m
-328.52 411.73 l
+42 235.65 m
+541.2 235.65 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 385.41 m
-387.8 385.41 l
+51.88 173.81 m
+402.62 173.81 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 359.09 m
-481.66 359.09 l
+42 122.29 m
+435.12 122.29 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 332.77 m
-456.96 332.77 l
+160.56 72.61 m
+560.7 72.61 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 306.45 m
-452.02 306.45 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-51.88 257.69 m
-195.14 257.69 l
+51.88 60.45 m
+81.52 60.45 l
 S
 0 0 0 RG
 endstream
 endobj
+118 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 497.52 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-11-05-Rodriguez-Palomo-et-al) >> >>
+endobj
+119 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 771.53 160.56 785.53] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-11-05-Rodriguez-Palomo-et-al) >> >>
+endobj
+120 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 680.37 254.42 691.87] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1101/2024.11.05.622049) >> >>
+endobj
+121 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 656.21 472.56 670.21] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-10-29-Guerrero-Lopez-et-al) >> >>
+endobj
+122 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 640.85 266.64 654.85] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2024-10-29-Guerrero-Lopez-et-al) >> >>
+endobj
+123 0 obj
+<< /Type /Annot /Subtype /Link /Rect [96.34 566.85 298.88 578.35] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1101/2024.10.29.620907) >> >>
+endobj
+124 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 542.69 516.24 556.69] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-07-20-FAVAE) >> >>
+endobj
+125 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 527.33 85.68 541.33] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2022-07-20-FAVAE) >> >>
+endobj
+126 0 obj
+<< /Type /Annot /Subtype /Link /Rect [259.36 465.49 417.44 476.99] /Border [0 0 0] /A << /S /URI /URI (https://arxiv.org/abs/2207.09185) >> >>
+endobj
+127 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 413.97 534.96 427.97] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-11-20-Guerrero-Lopez-et-al-AAPS) >> >>
+endobj
+128 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54.48 398.61 198 412.61] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2025-11-20-Guerrero-Lopez-et-al-AAPS) >> >>
+endobj
+129 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 258.81 264.3 270.31] /Border [0 0 0] /A << /S /URI /URI (https://doi.org/10.1007/978-3-032-07083-8_5) >> >>
+endobj
+130 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 234.65 541.2 248.65] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-06-01-Ramis-et-al-2) >> >>
+endobj
+131 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 172.81 402.62 184.31] /Border [0 0 0] /A << /S /URI /URI (https://aipo.es/wp-content/uploads/2022/01/Interaccion2019.pdf#page=303) >> >>
+endobj
+132 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 121.29 435.12 135.29] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2023-05-31-PhD-thesis) >> >>
+endobj
+133 0 obj
+<< /Type /Annot /Subtype /Link /Rect [160.56 71.61 560.7 83.11] /Border [0 0 0] /A << /S /URI /URI (http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoWeb.pdf) >> >>
+endobj
+134 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 59.45 81.52 70.95] /Border [0 0 0] /A << /S /URI /URI (http://aguerrerolopez.github.io/files/Tesis_GuerreroLopez_AlejandroJorge_FormatoWeb.pdf) >> >>
+endobj
+135 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 136 0 R /Annots [137 0 R 138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 148 0 R] >>
+endobj
+136 0 obj
+<< /Length 6271 >>
+stream
+
+BT
+/F2 12 Tf
+1 0 0 1 42 788.89 Tm
+(Robot Social para la rehabilitaci\363n motora en ni\361os con movilidad reducida) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 768.53 Tm
+(Published in Universitat de les Illes Balears, 2019 \267 Bachelor's thesis) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 751.37 Tm
+(Bachelor's thesis on a social robot supporting upper-limb motor rehabilitation for children with) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 739.21 Tm
+(  cerebral palsy.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 722.05 Tm
+(Recommended citation: Guerrero L\363pez, A. J. \(2019\). Robot Social para la rehabilitaci\363n motora en ni\361os) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 709.89 Tm
+(  con movilidad reducida [Bachelor's thesis, Universitat de les Illes Balears].) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 697.73 Tm
+(  https://hdl.handle.net/11201/151388 https://hdl.handle.net/11201/151388) Tj
+ET
+
+BT
+/F2 16 Tf
+1 0 0 1 42 670.57 Tm
+(Teaching) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 643.09 Tm
+(I have contributed to 11 taught courses, supervised 4 BSc theses and 8 MSc theses, and I currently) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 630.93 Tm
+(  co-supervise 4 PhD students.) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 606.77 Tm
+(Ongoing PhD co-supervision \(in progress\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 587.41 Tm
+(- Luis Fuertes Pina - AMR prediction based on mass spectrometry and machine learning. Universidad) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 575.25 Tm
+(  Complutense de Madrid. Main supervisor: Prof. Rafael Cant\363n.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 561.09 Tm
+(- Janis Rogenmoser - AMR prediction based on whole-genome sequencing and deep learning. University of) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 548.93 Tm
+(  Zurich. Main supervisor: Prof. Adrian Egli.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 534.77 Tm
+(- Eline Meijer - Machine learning applied to mass spectrometry. University of Zurich. Main supervisor:) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 522.61 Tm
+(  Prof. Adrian Egli.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 508.45 Tm
+(- Yukino G\374tlin - Virulence characterization based on mass spectrometry and machine learning.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 496.29 Tm
+(  University of Zurich. Main supervisor: Prof. Adrian Egli.) Tj
+ET
+
+BT
+/F2 12 Tf
+1 0 0 1 42 474.13 Tm
+(Research project, internship and staff supervision) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 454.77 Tm
+(- Sergio Fabbroni, ETH Zurich Biology - main supervisor for a Projektarbeit on CP, ESBL and AmpC) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 442.61 Tm
+(  detection.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 428.45 Tm
+(- Simge \307atal, data engineering intern - supervisor for the development of a database linking research) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 416.29 Tm
+(  outputs across a clinical microbiology laboratory.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 402.13 Tm
+(- Lars Binder, research assistant - supervisor for the development of a database linking routine) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 389.97 Tm
+(  diagnostic data across a clinical microbiology laboratory.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 375.81 Tm
+(- Venkatesh Narasimhan, bioinformatician at Christian Medical College, Vellore - supervisor for a) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 363.65 Tm
+(  three-month research visit on outbreak detection using MALDI-TOF MS.) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 343.49 Tm
+(Undergraduate Courses) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 327.05 Tm
+(- BIO296 - Microbial bioinformatics: sequencing technologies to pathogen analysis - University of) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 314.89 Tm
+(  Zurich, BSc Biology block course \(6 ECTS\) \(2026\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 300.73 Tm
+(- Machine Learning applications - Universidad Carlos III de Madrid, Bachelor in Data Science and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 288.57 Tm
+(  Engineering \(2025\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 274.41 Tm
+(- Neural Networks - Universidad Carlos III de Madrid, Bachelor in Data Science and Engineering \(2025\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 260.25 Tm
+(- Linear networks analysis and synthesis - Universidad Carlos III de Madrid, Bachelor in Mobile and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 248.09 Tm
+(  Space Communications Engineering \(2025\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 233.93 Tm
+(- Machine Learning Applications - Carlos III International School, Bachelor in Data Science and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 221.77 Tm
+(  Engineering \(2022\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 207.61 Tm
+(- Neural Networks - Carlos III International School, Bachelor in Data Science and Engineering \(2022\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 193.45 Tm
+(- Modern Theory of Detection and Estimation - Universidad Carlos III de Madrid, Signal Theory and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 181.29 Tm
+(  Communications Department \(2021\)) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 161.13 Tm
+(Bachelor Theses) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 144.69 Tm
+(- Automated measurement of disc diffusion images using object detection - Bachelorstudium) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 132.53 Tm
+(  Medizininformatik, Zurich University of Applied Sciences School of Engineering \(2026\) Completed.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 120.37 Tm
+(  Defended 01 July 2026. Grade: 4.5/6.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 106.21 Tm
+(- Connecting MALDI-TOF MS and whole-genome sequencing data in routine diagnostics - Bachelorstudium) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 94.05 Tm
+(  Medizininformatik, Zurich University of Applied Sciences School of Engineering \(2026\) Completed.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 81.89 Tm
+(  Defended 01 July 2026. Grade: 5.5/6.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 67.73 Tm
+(- Characterizing train driveshaft damages using accelerometers - Bachelor in Data Science and) Tj
+ET
+0 0 1 RG
+0.5 w
+42 787.89 m
+503.76 787.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+229.72 696.73 m
+402.62 696.73 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 326.05 m
+442.14 326.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 299.73 m
+195.14 299.73 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 273.41 m
+125.98 273.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 259.25 m
+239.6 259.25 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 232.93 m
+195.14 232.93 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 206.61 m
+125.98 206.61 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 192.45 m
+254.42 192.45 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 143.69 m
+392.74 143.69 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 105.21 m
+442.14 105.21 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 66.73 m
+348.28 66.73 l
+S
+0 0 0 RG
+endstream
+endobj
+137 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 786.89 503.76 800.89] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/publication/2019-Guerrero-Lopez-bachelor-thesis) >> >>
+endobj
+138 0 obj
+<< /Type /Annot /Subtype /Link /Rect [229.72 695.73 402.62 707.23] /Border [0 0 0] /A << /S /URI /URI (https://hdl.handle.net/11201/151388) >> >>
+endobj
+139 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 325.05 442.14 336.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-U-BIO296) >> >>
+endobj
+140 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 298.73 195.14 310.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-MLApps) >> >>
+endobj
+141 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 272.41 125.98 283.91] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-NeuralNets) >> >>
+endobj
+142 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 258.25 239.6 269.75] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-U-ADC) >> >>
+endobj
+143 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 231.93 195.14 243.43] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-U-MLApps) >> >>
+endobj
+144 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 205.61 125.98 217.11] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-U-NeuralNets) >> >>
+endobj
+145 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 191.45 254.42 202.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2021-U-MTDE) >> >>
+endobj
+146 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 142.69 392.74 154.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-disc-diffusion-object-detection) >> >>
+endobj
+147 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 104.21 442.14 115.71] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-MALDI-WGS-relational-database) >> >>
+endobj
 148 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 781.73 125.98 793.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-U-NeuralNets) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 65.73 348.28 77.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFG-ABC) >> >>
 endobj
 149 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 767.57 195.14 779.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-U-MLApps) >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 150 0 R /Annots [151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 164 0 R 165 0 R 166 0 R] >>
 endobj
 150 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 741.25 254.42 752.75] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2021-U-MTDE) >> >>
-endobj
-151 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 692.49 392.74 703.99] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-disc-diffusion-object-detection) >> >>
-endobj
-152 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 654.01 442.14 665.51] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-MALDI-WGS-relational-database) >> >>
-endobj
-153 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 615.53 348.28 627.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFG-ABC) >> >>
-endobj
-154 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 566.77 155.62 578.27] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-M-BIL) >> >>
-endobj
-155 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 540.45 111.16 551.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-M-AIHealth) >> >>
-endobj
-156 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 526.29 116.1 537.79] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-M-DeepLearning) >> >>
-endobj
-157 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 489.69 328.52 501.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-TFM-SHA) >> >>
-endobj
-158 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 463.37 333.46 474.87] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-TFM-ATS) >> >>
-endobj
-159 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 437.05 392.74 448.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-IGVV) >> >>
-endobj
-160 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 410.73 328.52 422.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-PSCS) >> >>
-endobj
-161 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 384.41 387.8 395.91] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-MNB) >> >>
-endobj
-162 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 358.09 481.66 369.59] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-RMM) >> >>
-endobj
-163 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 331.77 456.96 343.27] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-JLL) >> >>
-endobj
-164 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 305.45 452.02 316.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-JFJ) >> >>
-endobj
-165 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 256.69 195.14 268.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-C-BBVA) >> >>
-endobj
-166 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 167 0 R /Annots [168 0 R 169 0 R 170 0 R 171 0 R 172 0 R 173 0 R 174 0 R 175 0 R 176 0 R] >>
-endobj
-167 0 obj
-<< /Length 3842 >>
+<< /Length 6289 >>
 stream
 
 BT
 /F1 9.5 Tf
 1 0 0 1 42 797.89 Tm
+(  Engineering, Universidad Carlos III de Madrid \(2023\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 783.73 Tm
+(- Zeto Zimmermann - Detecting contaminated antimicrobial susceptibility testing plates using machine) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 771.57 Tm
+(  learning - Human Medicine, University of Zurich) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 751.41 Tm
+(Master Programs) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 734.97 Tm
+(- Bio-inspired Learning - Universidad Polit\351cnica de Madrid, Master in Theoretical Signal Processing) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 722.81 Tm
+(  \(2024\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 708.65 Tm
+(- AI in Health - Universidad Carlos III de Madrid, Master in Applied Artificial Intelligence \(2023\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 694.49 Tm
+(- Deep Learning - Universidad Carlos III de Madrid, Master in Applied Artificial Intelligence \(2022\)) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 674.33 Tm
+(Master Theses) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 657.89 Tm
+(- Automatic unsupervised domain adaptation of MALDI-TOF MS - Master in Applied Artificial Intelligence,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 645.73 Tm
+(  Universidad Carlos III de Madrid \(2025\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 631.57 Tm
+(- Fungi automatic classifier using machine learning methods - Master in Applied Artificial) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 619.41 Tm
+(  Intelligence, Universidad Carlos III de Madrid \(2025\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 605.25 Tm
+(- Conditional Difussion models for audio generation: from EEG to Speech - Master in Applied Artificial) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 593.09 Tm
+(  Intelligence, Universidad Carlos III de Madrid \(2024\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 578.93 Tm
+(- Adversarial Training in Microbiology: testing robustness - Master in Applied Artificial Intelligence,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 566.77 Tm
+(  Universidad Carlos III de Madrid \(2024\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 552.61 Tm
+(- Antibiotic recommender system based on MALDI-TOF and Neural Networks - Master in Applied Artificial) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 540.45 Tm
+(  Intelligence, Universidad Carlos III de Madrid \(2024\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 526.29 Tm
+(- Clustering of bacteriological strains using unsupervised learning and mass spectrometry - Master in) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 514.13 Tm
+(  Applied Artificial Intelligence, Universidad Carlos III de Madrid \(2023\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 499.97 Tm
+(- Predicting antibiotic-resistant bacteria using mass spectrometry and deep learning - Master in) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 487.81 Tm
+(  Applied Artificial Intelligence, Universidad Carlos III de Madrid \(2023\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 473.65 Tm
+(- A machine learning approach to League of Legends pre-game winning team prediction - Master in Big) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 461.49 Tm
+(  Data Analytics, Universidad Carlos III de Madrid \(2023\)) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 441.33 Tm
+(Corporate Training) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 424.89 Tm
+(- Machine Learning Fundamentals - Fundaci\363n Carlos III de Madrid \(2022\)) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 404.73 Tm
+(Teaching innovation projects) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 387.29 Tm
+(Co-coordinator with Alejandro Lancho Serrano of Universidad Carlos III de Madrid teaching innovation) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 375.13 Tm
+(  project No. 25, academic year 2024-2025: Combinaci\363n de conocimiento en redes neuronales e IA) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 362.97 Tm
+(  generativa para participar en competici\363n real de ingenier\355a de datos \(combining neural networks and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 350.81 Tm
+(  generative AI knowledge to participate in a real data engineering competition\).) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 333.65 Tm
+(Supported by Universidad Carlos III de Madrid under its 22nd Call for Teaching Innovation Experiences.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 321.49 Tm
+(  Neural Networks course, Department of Signal Theory and Communications. Degree programmes: BSc in Data) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 309.33 Tm
+(  Science and Engineering and the Double Degree in Data Science and Engineering and Telecommunication) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 297.17 Tm
+(  Technologies Engineering. Two participating lecturers; one-semester duration.) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 275.01 Tm
+(Teaching evaluations & recognition) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 258.57 Tm
+(- Average score of 4.83 / 5 with a standard deviation of 0.29 on student surveys.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 244.41 Tm
+(- Recipient of multiple formal letters of recognition from Universidad Carlos III de Madrid for) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 232.25 Tm
+(  outstanding teaching performance.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 218.09 Tm
 (- Full record of evaluations and recognition letters \(PDF\)) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 772.73 Tm
+1 0 0 1 42 192.93 Tm
 (Invited Talks) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 740.25 Tm
+1 0 0 1 42 160.45 Tm
 (2026) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 717.81 Tm
+1 0 0 1 42 138.01 Tm
 (AI in diagnostics, MALDI-TOF MS, and image recognition) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 700.37 Tm
+1 0 0 1 42 120.57 Tm
 (August 05, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 683.21 Tm
+1 0 0 1 42 103.41 Tm
 (Invited talk at BioMET '26 - International Conference on Biomaterials, Bioengineering, and) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 671.05 Tm
+1 0 0 1 42 91.25 Tm
 (  Biotheranostics, Vellore Institute of Technology, Vellore, Tamil Nadu, India) Tj
 ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 648.89 Tm
-(AI applications in clinical microbiology) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 631.45 Tm
-(July 30-August 3, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 614.29 Tm
-(Invited talk at Department of Clinical Microbiology, Christian Medical College Vellore, Vellore, Tamil) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 602.13 Tm
-(  Nadu, India) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 579.97 Tm
-(What does an AI scientist actually do in a microbiology institute?) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 562.53 Tm
-(2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 545.37 Tm
-(Invited talk at Master program Applied Computational Life Science, Zurich University of Applied) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 533.21 Tm
-(  Sciences, Zurich University of Applied Sciences, Switzerland) Tj
-ET
-
-BT
-/F2 16 Tf
-1 0 0 1 42 506.05 Tm
-(Talks) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 473.57 Tm
-(2026) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 451.13 Tm
-(Democratising MALDI-TOF AMR prediction: from Transformers to simple Neural Networks without) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 437.69 Tm
-(  accuracy loss, reducing energy costs via knowledge distillation) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 420.25 Tm
-(April 21, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 403.09 Tm
-(Oral abstract presentation at ESCMID Global 2026 - 36th Congress of the European Society of Clinical) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 390.93 Tm
-(  Microbiology and Infectious Diseases, Munich, Germany) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 368.77 Tm
-(Digital AST Annotator: standardising Kirby-Bauer reading with an open-source app) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 351.33 Tm
-(April 20, 2026) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 334.17 Tm
-(Oral abstract and ePoster presentation at ESCMID Global 2026 - 36th Congress of the European Society of) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 322.01 Tm
-(  Clinical Microbiology and Infectious Diseases, Munich, Germany) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 299.85 Tm
-(2023) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 277.41 Tm
-(Clinical microbiology with multi-view deep probabilistic models) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 259.97 Tm
-(May 31, 2023) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 242.81 Tm
-(PhD defense at PhD Defense, Universidad Carlos III de Madrid, Universidad Carlos III de Madrid, Madrid,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 230.65 Tm
-(  Spain) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 208.49 Tm
-(2022) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 186.05 Tm
-(Multi-view hierarchical Variational AutoEncoders with Factor Analysis latent space) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 168.61 Tm
-(July 16, 2022) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 151.45 Tm
-(Seminar presentation at Cambridge Ellis Machine Learning Summer School, University of Cambridge,) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 139.29 Tm
-(  Cambridge, United Kingdom) Tj
-ET
 0 0 1 RG
 0.5 w
-51.88 796.89 m
-328.52 796.89 l
+51.88 782.73 m
+536 782.73 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 716.81 m
-336.84 716.81 l
+51.88 770.57 m
+91.4 770.57 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 647.89 m
-260.4 647.89 l
+51.88 733.97 m
+155.62 733.97 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 578.97 m
-402.36 578.97 l
+51.88 707.65 m
+111.16 707.65 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 450.13 m
-538.86 450.13 l
+51.88 693.49 m
+116.1 693.49 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-52.92 436.69 m
-396.9 436.69 l
+51.88 656.89 m
+328.52 656.89 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 367.77 m
-478.8 367.77 l
+51.88 630.57 m
+333.46 630.57 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 276.41 m
-385.98 276.41 l
+51.88 604.25 m
+392.74 604.25 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 185.05 m
-489.72 185.05 l
+51.88 577.93 m
+328.52 577.93 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 551.61 m
+387.8 551.61 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 525.29 m
+481.66 525.29 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 498.97 m
+456.96 498.97 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 472.65 m
+452.02 472.65 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 423.89 m
+195.14 423.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+51.88 217.09 m
+328.52 217.09 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 137.01 m
+336.84 137.01 l
 S
 0 0 0 RG
 endstream
 endobj
+151 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 781.73 536 793.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-Zeto-Zimmermann) >> >>
+endobj
+152 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 769.57 91.4 781.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2026-BSc-Zeto-Zimmermann) >> >>
+endobj
+153 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 732.97 155.62 744.47] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-M-BIL) >> >>
+endobj
+154 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 706.65 111.16 718.15] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-M-AIHealth) >> >>
+endobj
+155 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 692.49 116.1 703.99] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-M-DeepLearning) >> >>
+endobj
+156 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 655.89 328.52 667.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-TFM-SHA) >> >>
+endobj
+157 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 629.57 333.46 641.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2025-TFM-ATS) >> >>
+endobj
+158 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 603.25 392.74 614.75] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-IGVV) >> >>
+endobj
+159 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 576.93 328.52 588.43] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-PSCS) >> >>
+endobj
+160 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 550.61 387.8 562.11] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2024-TFM-MNB) >> >>
+endobj
+161 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 524.29 481.66 535.79] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-RMM) >> >>
+endobj
+162 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 497.97 456.96 509.47] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-JLL) >> >>
+endobj
+163 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 471.65 452.02 483.15] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2023-TFM-JFJ) >> >>
+endobj
+164 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 422.89 195.14 434.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/teaching/2022-C-BBVA) >> >>
+endobj
+165 0 obj
+<< /Type /Annot /Subtype /Link /Rect [51.88 216.09 328.52 227.59] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/assets/felicitaciones.pdf) >> >>
+endobj
+166 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 136.01 336.84 148.51] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-05-BioMET-AI-diagnostics) >> >>
+endobj
+167 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 168 0 R /Annots [169 0 R 170 0 R 171 0 R 172 0 R 173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 179 0 R] >>
+endobj
 168 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 795.89 328.52 807.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/assets/felicitaciones.pdf) >> >>
-endobj
-169 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 715.81 336.84 728.31] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-05-BioMET-AI-diagnostics) >> >>
-endobj
-170 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 646.89 260.4 659.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-01-CMC-Vellore-clinical-AI) >> >>
-endobj
-171 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 577.97 402.36 590.47] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-ZHAW-AI-scientist-microbiology) >> >>
-endobj
-172 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 449.13 538.86 461.63] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-21-ESCMID-malditof-knowledge-distillation) >> >>
-endobj
-173 0 obj
-<< /Type /Annot /Subtype /Link /Rect [52.92 435.69 396.9 448.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-21-ESCMID-malditof-knowledge-distillation) >> >>
-endobj
-174 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 366.77 478.8 379.27] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-20-ESCMID-digital-ast-annotator) >> >>
-endobj
-175 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 275.41 385.98 287.91] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2023-05-31-PhD) >> >>
-endobj
-176 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 184.05 489.72 196.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-07-16-Cambridge) >> >>
-endobj
-177 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 178 0 R /Annots [179 0 R 180 0 R 181 0 R 182 0 R 183 0 R 184 0 R 185 0 R 186 0 R 187 0 R 188 0 R 189 0 R 190 0 R 191 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R] >>
-endobj
-178 0 obj
-<< /Length 5637 >>
+<< /Length 4308 >>
 stream
 
 BT
 /F2 10.5 Tf
 1 0 0 1 42 790.89 Tm
+(AI applications in clinical microbiology) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 773.45 Tm
+(July 30-August 3, 2026) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 756.29 Tm
+(Invited talk at Department of Clinical Microbiology, Christian Medical College Vellore, Vellore, Tamil) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 744.13 Tm
+(  Nadu, India) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 721.97 Tm
+(What does an AI scientist actually do in a microbiology institute?) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 704.53 Tm
+(2026) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 687.37 Tm
+(Invited talk at Master program Applied Computational Life Science, Zurich University of Applied) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 675.21 Tm
+(  Sciences, Zurich University of Applied Sciences, Switzerland) Tj
+ET
+
+BT
+/F2 16 Tf
+1 0 0 1 42 648.05 Tm
+(Talks) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 615.57 Tm
+(2026) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 593.13 Tm
+(Democratising MALDI-TOF AMR prediction: from Transformers to simple Neural Networks without) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 579.69 Tm
+(  accuracy loss, reducing energy costs via knowledge distillation) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 562.25 Tm
+(April 21, 2026) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 545.09 Tm
+(Oral abstract presentation at ESCMID Global 2026 - 36th Congress of the European Society of Clinical) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 532.93 Tm
+(  Microbiology and Infectious Diseases, Munich, Germany) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 510.77 Tm
+(Digital AST Annotator: standardising Kirby-Bauer reading with an open-source app) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 493.33 Tm
+(April 20, 2026) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 476.17 Tm
+(Oral abstract and ePoster presentation at ESCMID Global 2026 - 36th Congress of the European Society of) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 464.01 Tm
+(  Clinical Microbiology and Infectious Diseases, Munich, Germany) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 441.85 Tm
+(2023) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 419.41 Tm
+(Clinical microbiology with multi-view deep probabilistic models) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 401.97 Tm
+(May 31, 2023) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 384.81 Tm
+(PhD defense at PhD Defense, Universidad Carlos III de Madrid, Universidad Carlos III de Madrid, Madrid,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 372.65 Tm
+(  Spain) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 350.49 Tm
+(2022) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 328.05 Tm
+(Multi-view hierarchical Variational AutoEncoders with Factor Analysis latent space) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 310.61 Tm
+(July 16, 2022) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 293.45 Tm
+(Seminar presentation at Cambridge Ellis Machine Learning Summer School, University of Cambridge,) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 281.29 Tm
+(  Cambridge, United Kingdom) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 259.13 Tm
 (Identification of subspecies within Enterobacter Cloacae Complex by MALDI-TOF MS and Machine) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 777.45 Tm
+1 0 0 1 42 245.69 Tm
 (  Learning) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 760.01 Tm
+1 0 0 1 42 228.25 Tm
 (June 08, 2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 742.85 Tm
+1 0 0 1 42 211.09 Tm
 (Seminar presentation at 9\252 Jornada de Investigaci\363n e Innovaci\363n IISGM, Hospital General Universitario) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 730.69 Tm
+1 0 0 1 42 198.93 Tm
 (  Gregorio Mara\361\363n, Madrid, Spain) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 708.53 Tm
+1 0 0 1 42 176.77 Tm
 (Application of Machine Learning for the prediction of antimicrobial resistance mechanisms: a) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 695.09 Tm
+1 0 0 1 42 163.33 Tm
 (  semi-supervised heterogeneous approach) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 677.65 Tm
+1 0 0 1 42 145.89 Tm
 (March 07, 2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 660.49 Tm
+1 0 0 1 42 128.73 Tm
 (Seminar presentation at Servicio de Microbiolog\355a, Hospital General Universitario Gregorio Mara\361\363n,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 648.33 Tm
+1 0 0 1 42 116.57 Tm
 (  Madrid, Spain) Tj
 ET
+0 0 1 RG
+0.5 w
+42 789.89 m
+260.4 789.89 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 720.97 m
+402.36 720.97 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 592.13 m
+538.86 592.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+52.92 578.69 m
+396.9 578.69 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 509.77 m
+478.8 509.77 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 418.41 m
+385.98 418.41 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 327.05 m
+489.72 327.05 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 258.13 m
+544.32 258.13 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+52.92 244.69 m
+96.6 244.69 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+42 175.77 m
+544.32 175.77 l
+S
+0 0 0 RG
+0 0 1 RG
+0.5 w
+52.92 162.33 m
+260.4 162.33 l
+S
+0 0 0 RG
+endstream
+endobj
+169 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 788.89 260.4 801.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-01-CMC-Vellore-clinical-AI) >> >>
+endobj
+170 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 719.97 402.36 732.47] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-ZHAW-AI-scientist-microbiology) >> >>
+endobj
+171 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 591.13 538.86 603.63] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-21-ESCMID-malditof-knowledge-distillation) >> >>
+endobj
+172 0 obj
+<< /Type /Annot /Subtype /Link /Rect [52.92 577.69 396.9 590.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-21-ESCMID-malditof-knowledge-distillation) >> >>
+endobj
+173 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 508.77 478.8 521.27] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-04-20-ESCMID-digital-ast-annotator) >> >>
+endobj
+174 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 417.41 385.98 429.91] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2023-05-31-PhD) >> >>
+endobj
+175 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 326.05 489.72 338.55] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-07-16-Cambridge) >> >>
+endobj
+176 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 257.13 544.32 269.63] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-06-08-ECCML-IISGM) >> >>
+endobj
+177 0 obj
+<< /Type /Annot /Subtype /Link /Rect [52.92 243.69 96.6 256.19] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-06-08-ECCML-IISGM) >> >>
+endobj
+178 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 174.77 544.32 187.27] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-03-07-Microbiologia) >> >>
+endobj
+179 0 obj
+<< /Type /Annot /Subtype /Link /Rect [52.92 161.33 260.4 173.83] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-03-07-Microbiologia) >> >>
+endobj
+180 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 181 0 R /Annots [182 0 R 183 0 R 184 0 R 185 0 R 186 0 R 187 0 R 188 0 R 189 0 R 190 0 R 191 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 201 0 R 202 0 R] >>
+endobj
+181 0 obj
+<< /Length 5731 >>
+stream
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 626.17 Tm
+1 0 0 1 42 790.89 Tm
 (Application of Machine Learning for the prediction of antimicrobial resistance mechanisms: a) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 612.73 Tm
+1 0 0 1 42 777.45 Tm
 (  semi-supervised heterogeneous approach) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 595.29 Tm
+1 0 0 1 42 760.01 Tm
 (January 26, 2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 578.13 Tm
+1 0 0 1 42 742.85 Tm
 (Seminar presentation at Seminarios Alberto Tejedor, Hospital General Universitario Gregorio Mara\361\363n,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 565.97 Tm
+1 0 0 1 42 730.69 Tm
 (  Madrid, Spain) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 543.81 Tm
+1 0 0 1 42 708.53 Tm
 (2021) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 521.37 Tm
+1 0 0 1 42 686.09 Tm
 (MSACL 2021 EU 7th European Congress) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 503.93 Tm
+1 0 0 1 42 668.65 Tm
 (September 13, 2021) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 486.77 Tm
+1 0 0 1 42 651.49 Tm
 (Podium presentation at Mass Spectometry & Advances in the Clinical LAB 2021, Salzburg, Austria) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 459.61 Tm
+1 0 0 1 42 624.33 Tm
 (Reviewing) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 433.13 Tm
+1 0 0 1 42 597.85 Tm
 (- IEEE JBHI, certificate, IEEE JBHI, 2024-present) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 418.97 Tm
+1 0 0 1 42 583.69 Tm
 (- mSystems, certificate, mSystems, American Society for Microbiology, 2024) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 404.81 Tm
+1 0 0 1 42 569.53 Tm
 (- Engineering Applications of Artificial Intelligence, certificate, EAAI, 2023-present) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 390.65 Tm
+1 0 0 1 42 555.37 Tm
 (- Artificial Intelligence and Statistics, certificate, AISTATS, 2023-present) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 376.49 Tm
+1 0 0 1 42 541.21 Tm
 (- Clinical Microbiology and Infection, CMI, 2023-present) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 351.33 Tm
+1 0 0 1 42 516.05 Tm
 (Training & Career Development) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 324.85 Tm
+1 0 0 1 42 489.57 Tm
+(- Leadership skills for postdocs, University of Zurich Graduate Campus, 06/11/2026, 26/11/2026 and) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 477.41 Tm
+(  27/11/2026 \(Instructor: Dr. Tobias Heilmann\). Completed.) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 463.25 Tm
 (- Narration and storytelling for persuasive academic presentations, University of Zurich Graduate) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 312.69 Tm
+1 0 0 1 42 451.09 Tm
 (  Campus, 28/09/2026 and 05/10/2026 \(Instructor: Dipl. Betr. Oec FH Michael Berndonner\). Completed;) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 300.53 Tm
+1 0 0 1 42 438.93 Tm
 (  certificate of participation.) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 286.37 Tm
+1 0 0 1 42 424.77 Tm
 (- Grant writing workshop for postdocs, University of Zurich Graduate Campus, 04/02/2026-13/02/2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 274.21 Tm
+1 0 0 1 42 412.61 Tm
 (  \(Instructor: Ingo Hebach, PhD\)) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 260.05 Tm
+1 0 0 1 42 398.45 Tm
 (- Project management for postdocs, University of Zurich Graduate Campus, 18/09/2025-19/09/2025) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 247.89 Tm
+1 0 0 1 42 386.29 Tm
 (  \(Instructor: Dr. Carine Galli Marxer\)) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 233.73 Tm
+1 0 0 1 42 372.13 Tm
 (- Cambridge ELLIS Machine Learning Summer School, University of Cambridge, Cambridge, United Kingdom,) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 221.57 Tm
+1 0 0 1 42 359.97 Tm
 (  2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 207.41 Tm
+1 0 0 1 42 345.81 Tm
 (- Digital Health, the regulatory landscape, Medidee, Lausanne, Switzerland, 2022) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 193.25 Tm
+1 0 0 1 42 331.65 Tm
 (- Teaching trainee at DEMOTEC, Universitat de les Illes Balears, Palma, Spain, 2016) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 179.09 Tm
+1 0 0 1 42 317.49 Tm
 (- Volunteer instructor at the Science Fair at the Universitat de les Illes Balears, 2015 and 2016) Tj
 ET
 
 BT
 /F2 16 Tf
-1 0 0 1 42 153.93 Tm
+1 0 0 1 42 292.33 Tm
 (Workshops) Tj
 ET
 
 BT
 /F2 10.5 Tf
-1 0 0 1 42 121.45 Tm
+1 0 0 1 42 259.85 Tm
 (Predicting negative blood cultures from EHR using Orange Data Mining) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 104.01 Tm
+1 0 0 1 42 242.41 Tm
 (August 04, 2026) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 86.85 Tm
+1 0 0 1 42 225.25 Tm
 (Hands-on workshop at BioMET '26 pre-conference workshop: Clinical AI Transforming Diagnosis, Treatment) Tj
 ET
 
 BT
 /F1 9.5 Tf
-1 0 0 1 42 74.69 Tm
+1 0 0 1 42 213.09 Tm
 (  & Beyond, Vellore Institute of Technology, Vellore, Tamil Nadu, India) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 190.93 Tm
+(ESCMID Workshop on Artificial Intelligence and Machine Learning in Medical Microbiology) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 177.49 Tm
+(  Diagnostics) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 160.05 Tm
+(June 2-5, 2025) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 142.89 Tm
+(Instructor at ESCMID course organised by ESGMD and the Swiss Society for Microbiology, University of) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 130.73 Tm
+(  Zurich, Zurich, Switzerland) Tj
+ET
+
+BT
+/F2 10.5 Tf
+1 0 0 1 42 108.57 Tm
+(2nd Automatic Assessment of Parkinsonian Speech Workshop \(AAPS'24\)) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 91.13 Tm
+(November 21-22, 2024) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 73.97 Tm
+(Local organising committee member at Research Laboratory of Electronics \(RLE\), Massachusetts Institute) Tj
+ET
+
+BT
+/F1 9.5 Tf
+1 0 0 1 42 61.81 Tm
+(  of Technology, Cambridge, Massachusetts, USA) Tj
 ET
 0 0 1 RG
 0.5 w
@@ -4384,496 +4393,395 @@ S
 0 0 1 RG
 0.5 w
 52.92 776.45 m
-96.6 776.45 l
+260.4 776.45 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 707.53 m
-544.32 707.53 l
+42 685.09 m
+233.1 685.09 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-52.92 694.09 m
-260.4 694.09 l
+106.22 596.85 m
+160.56 596.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 625.17 m
-544.32 625.17 l
+170.44 596.85 m
+214.9 596.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-52.92 611.73 m
-260.4 611.73 l
+101.28 582.69 m
+155.62 582.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-42 520.37 m
-233.1 520.37 l
+165.5 582.69 m
+205.02 582.69 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-106.22 432.13 m
-160.56 432.13 l
+313.7 568.53 m
+368.04 568.53 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-170.44 432.13 m
-214.9 432.13 l
+377.92 568.53 m
+397.68 568.53 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-101.28 417.97 m
-155.62 417.97 l
+249.48 554.37 m
+303.82 554.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-165.5 417.97 m
-205.02 417.97 l
+313.7 554.37 m
+348.28 554.37 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-313.7 403.81 m
-368.04 403.81 l
+234.66 540.21 m
+249.48 540.21 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-377.92 403.81 m
-397.68 403.81 l
+51.88 437.93 m
+190.2 437.93 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-249.48 389.65 m
-303.82 389.65 l
+51.88 371.13 m
+279.12 371.13 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-313.7 389.65 m
-348.28 389.65 l
+259.36 344.81 m
+293.94 344.81 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-234.66 375.49 m
-249.48 375.49 l
+150.68 330.65 m
+185.26 330.65 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 299.53 m
-190.2 299.53 l
+289 316.49 m
+447.08 316.49 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-51.88 232.73 m
-279.12 232.73 l
+42 258.85 m
+413.28 258.85 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-259.36 206.41 m
-293.94 206.41 l
+42 189.93 m
+517.02 189.93 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-150.68 192.25 m
-185.26 192.25 l
+52.92 176.49 m
+112.98 176.49 l
 S
 0 0 0 RG
 0 0 1 RG
 0.5 w
-289 178.09 m
-447.08 178.09 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 120.45 m
-413.28 120.45 l
+42 107.57 m
+402.36 107.57 l
 S
 0 0 0 RG
 endstream
-endobj
-179 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 788.89 544.32 801.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-06-08-ECCML-IISGM) >> >>
-endobj
-180 0 obj
-<< /Type /Annot /Subtype /Link /Rect [52.92 775.45 96.6 787.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-06-08-ECCML-IISGM) >> >>
-endobj
-181 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 706.53 544.32 719.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-03-07-Microbiologia) >> >>
 endobj
 182 0 obj
-<< /Type /Annot /Subtype /Link /Rect [52.92 693.09 260.4 705.59] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-03-07-Microbiologia) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 788.89 544.32 801.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-01-26-Alberto_Tejedor) >> >>
 endobj
 183 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 624.17 544.32 636.67] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-01-26-Alberto_Tejedor) >> >>
+<< /Type /Annot /Subtype /Link /Rect [52.92 775.45 260.4 787.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-01-26-Alberto_Tejedor) >> >>
 endobj
 184 0 obj
-<< /Type /Annot /Subtype /Link /Rect [52.92 610.73 260.4 623.23] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2022-01-26-Alberto_Tejedor) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 684.09 233.1 696.59] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2021-09-13-MSACL) >> >>
 endobj
 185 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 519.37 233.1 531.87] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2021-09-13-MSACL) >> >>
+<< /Type /Annot /Subtype /Link /Rect [106.22 595.85 160.56 607.35] /Border [0 0 0] /A << /S /URI /URI (https://publons.com/wos-op/review/author/ELOAqeQL/) >> >>
 endobj
 186 0 obj
-<< /Type /Annot /Subtype /Link /Rect [106.22 431.13 160.56 442.63] /Border [0 0 0] /A << /S /URI /URI (https://publons.com/wos-op/review/author/ELOAqeQL/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [170.44 595.85 214.9 607.35] /Border [0 0 0] /A << /S /URI /URI (https://www.embs.org/jbhi/) >> >>
 endobj
 187 0 obj
-<< /Type /Annot /Subtype /Link /Rect [170.44 431.13 214.9 442.63] /Border [0 0 0] /A << /S /URI /URI (https://www.embs.org/jbhi/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [101.28 581.69 155.62 593.19] /Border [0 0 0] /A << /S /URI /URI (https://publons.com/wos-op/review/author/BlaEXPKv/) >> >>
 endobj
 188 0 obj
-<< /Type /Annot /Subtype /Link /Rect [101.28 416.97 155.62 428.47] /Border [0 0 0] /A << /S /URI /URI (https://publons.com/wos-op/review/author/BlaEXPKv/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [165.5 581.69 205.02 593.19] /Border [0 0 0] /A << /S /URI /URI (https://journals.asm.org/journal/mSystems) >> >>
 endobj
 189 0 obj
-<< /Type /Annot /Subtype /Link /Rect [165.5 416.97 205.02 428.47] /Border [0 0 0] /A << /S /URI /URI (https://journals.asm.org/journal/mSystems) >> >>
+<< /Type /Annot /Subtype /Link /Rect [313.7 567.53 368.04 579.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/images/Certificate_EAAI_Recognised.pdf) >> >>
 endobj
 190 0 obj
-<< /Type /Annot /Subtype /Link /Rect [313.7 402.81 368.04 414.31] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/images/Certificate_EAAI_Recognised.pdf) >> >>
+<< /Type /Annot /Subtype /Link /Rect [377.92 567.53 397.68 579.03] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence) >> >>
 endobj
 191 0 obj
-<< /Type /Annot /Subtype /Link /Rect [377.92 402.81 397.68 414.31] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence) >> >>
+<< /Type /Annot /Subtype /Link /Rect [249.48 553.37 303.82 564.87] /Border [0 0 0] /A << /S /URI /URI (http://aistats.org/aistats2023/reviewers.html) >> >>
 endobj
 192 0 obj
-<< /Type /Annot /Subtype /Link /Rect [249.48 388.65 303.82 400.15] /Border [0 0 0] /A << /S /URI /URI (http://aistats.org/aistats2023/reviewers.html) >> >>
+<< /Type /Annot /Subtype /Link /Rect [313.7 553.37 348.28 564.87] /Border [0 0 0] /A << /S /URI /URI (http://aistats.org/aistats2023/) >> >>
 endobj
 193 0 obj
-<< /Type /Annot /Subtype /Link /Rect [313.7 388.65 348.28 400.15] /Border [0 0 0] /A << /S /URI /URI (http://aistats.org/aistats2023/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [234.66 539.21 249.48 550.71] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/journal/clinical-microbiology-and-infection) >> >>
 endobj
 194 0 obj
-<< /Type /Annot /Subtype /Link /Rect [234.66 374.49 249.48 385.99] /Border [0 0 0] /A << /S /URI /URI (https://www.sciencedirect.com/journal/clinical-microbiology-and-infection) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 436.93 190.2 448.43] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/files/certificates/2026-10-05-uzh-narration-storytelling.pdf) >> >>
 endobj
 195 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 298.53 190.2 310.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/files/certificates/2026-10-05-uzh-narration-storytelling.pdf) >> >>
+<< /Type /Annot /Subtype /Link /Rect [51.88 370.13 279.12 381.63] /Border [0 0 0] /A << /S /URI /URI (https://ellis.eu/events/ellis-cambridge-unit-machine-learning-summer-school) >> >>
 endobj
 196 0 obj
-<< /Type /Annot /Subtype /Link /Rect [51.88 231.73 279.12 243.23] /Border [0 0 0] /A << /S /URI /URI (https://ellis.eu/events/ellis-cambridge-unit-machine-learning-summer-school) >> >>
+<< /Type /Annot /Subtype /Link /Rect [259.36 343.81 293.94 355.31] /Border [0 0 0] /A << /S /URI /URI (https://veranex.com/medidee) >> >>
 endobj
 197 0 obj
-<< /Type /Annot /Subtype /Link /Rect [259.36 205.41 293.94 216.91] /Border [0 0 0] /A << /S /URI /URI (https://veranex.com/medidee) >> >>
+<< /Type /Annot /Subtype /Link /Rect [150.68 329.65 185.26 341.15] /Border [0 0 0] /A << /S /URI /URI (https://eps.uib.cat/seraseps/demotec/) >> >>
 endobj
 198 0 obj
-<< /Type /Annot /Subtype /Link /Rect [150.68 191.25 185.26 202.75] /Border [0 0 0] /A << /S /URI /URI (https://eps.uib.cat/seraseps/demotec/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [289 315.49 447.08 326.99] /Border [0 0 0] /A << /S /URI /URI (https://seras.uib.cat/ciencia/2016/) >> >>
 endobj
 199 0 obj
-<< /Type /Annot /Subtype /Link /Rect [289 177.09 447.08 188.59] /Border [0 0 0] /A << /S /URI /URI (https://seras.uib.cat/ciencia/2016/) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 257.85 413.28 270.35] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-04-BioMET-clinical-AI-workshop) >> >>
 endobj
 200 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 119.45 413.28 131.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2026-08-04-BioMET-clinical-AI-workshop) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 188.93 517.02 201.43] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2025-06-02-ESCMID-AI-workshop) >> >>
 endobj
 201 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 202 0 R /Annots [203 0 R 204 0 R 205 0 R] >>
+<< /Type /Annot /Subtype /Link /Rect [52.92 175.49 112.98 187.99] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2025-06-02-ESCMID-AI-workshop) >> >>
 endobj
 202 0 obj
-<< /Length 1053 >>
-stream
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 790.89 Tm
-(ESCMID Workshop on Artificial Intelligence and Machine Learning in Medical Microbiology) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 777.45 Tm
-(  Diagnostics) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 760.01 Tm
-(June 2-5, 2025) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 742.85 Tm
-(Instructor at ESCMID course organised by ESGMD and the Swiss Society for Microbiology, University of) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 730.69 Tm
-(  Zurich, Zurich, Switzerland) Tj
-ET
-
-BT
-/F2 10.5 Tf
-1 0 0 1 42 708.53 Tm
-(2nd Automatic Assessment of Parkinsonian Speech Workshop \(AAPS'24\)) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 691.09 Tm
-(November 21-22, 2024) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 673.93 Tm
-(Local organising committee member at Research Laboratory of Electronics \(RLE\), Massachusetts Institute) Tj
-ET
-
-BT
-/F1 9.5 Tf
-1 0 0 1 42 661.77 Tm
-(  of Technology, Cambridge, Massachusetts, USA) Tj
-ET
-0 0 1 RG
-0.5 w
-42 789.89 m
-517.02 789.89 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-52.92 776.45 m
-112.98 776.45 l
-S
-0 0 0 RG
-0 0 1 RG
-0.5 w
-42 707.53 m
-402.36 707.53 l
-S
-0 0 0 RG
-endstream
-endobj
-203 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 788.89 517.02 801.39] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2025-06-02-ESCMID-AI-workshop) >> >>
-endobj
-204 0 obj
-<< /Type /Annot /Subtype /Link /Rect [52.92 775.45 112.98 787.95] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2025-06-02-ESCMID-AI-workshop) >> >>
-endobj
-205 0 obj
-<< /Type /Annot /Subtype /Link /Rect [42 706.53 402.36 719.03] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2024-11-21-AAPS24-workshop) >> >>
+<< /Type /Annot /Subtype /Link /Rect [42 106.57 402.36 119.07] /Border [0 0 0] /A << /S /URI /URI (https://aguerrerolopez.github.io/talks/2024-11-21-AAPS24-workshop) >> >>
 endobj
 xref
-0 206
+0 203
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000199 00000 n 
-0000000296 00000 n 
-0000000398 00000 n 
-0000000722 00000 n 
-0000007215 00000 n 
-0000007400 00000 n 
-0000007550 00000 n 
-0000007698 00000 n 
-0000007848 00000 n 
-0000007997 00000 n 
-0000008147 00000 n 
-0000008314 00000 n 
-0000008480 00000 n 
-0000008656 00000 n 
-0000008807 00000 n 
-0000008961 00000 n 
-0000009107 00000 n 
-0000009325 00000 n 
-0000009485 00000 n 
-0000009636 00000 n 
-0000009784 00000 n 
-0000009936 00000 n 
-0000010094 00000 n 
-0000010280 00000 n 
-0000010465 00000 n 
-0000010616 00000 n 
-0000010770 00000 n 
-0000010925 00000 n 
-0000011086 00000 n 
-0000011251 00000 n 
-0000011489 00000 n 
-0000016952 00000 n 
-0000017113 00000 n 
-0000017297 00000 n 
-0000017471 00000 n 
-0000017638 00000 n 
-0000017843 00000 n 
-0000018047 00000 n 
-0000018273 00000 n 
-0000018453 00000 n 
+0000000192 00000 n 
+0000000289 00000 n 
+0000000391 00000 n 
+0000000729 00000 n 
+0000007060 00000 n 
+0000007213 00000 n 
+0000007372 00000 n 
+0000007557 00000 n 
+0000007708 00000 n 
+0000007857 00000 n 
+0000008007 00000 n 
+0000008156 00000 n 
+0000008306 00000 n 
+0000008473 00000 n 
+0000008639 00000 n 
+0000008815 00000 n 
+0000008966 00000 n 
+0000009120 00000 n 
+0000009266 00000 n 
+0000009484 00000 n 
+0000009644 00000 n 
+0000009795 00000 n 
+0000009943 00000 n 
+0000010095 00000 n 
+0000010253 00000 n 
+0000010439 00000 n 
+0000010624 00000 n 
+0000010775 00000 n 
+0000010929 00000 n 
+0000011084 00000 n 
+0000011247 00000 n 
+0000011414 00000 n 
+0000011659 00000 n 
+0000017143 00000 n 
+0000017304 00000 n 
+0000017488 00000 n 
+0000017662 00000 n 
+0000017829 00000 n 
+0000018034 00000 n 
+0000018238 00000 n 
+0000018464 00000 n 
 0000018644 00000 n 
-0000018837 00000 n 
-0000019036 00000 n 
-0000019206 00000 n 
-0000019458 00000 n 
-0000025894 00000 n 
-0000026084 00000 n 
-0000026252 00000 n 
-0000026453 00000 n 
-0000026657 00000 n 
-0000026858 00000 n 
-0000027019 00000 n 
-0000027212 00000 n 
-0000027408 00000 n 
-0000027579 00000 n 
-0000027770 00000 n 
-0000027938 00000 n 
-0000028132 00000 n 
-0000028329 00000 n 
-0000028497 00000 n 
-0000028763 00000 n 
-0000034580 00000 n 
-0000034776 00000 n 
-0000034975 00000 n 
-0000035143 00000 n 
-0000035339 00000 n 
-0000035538 00000 n 
-0000035705 00000 n 
-0000035906 00000 n 
-0000036074 00000 n 
-0000036262 00000 n 
-0000036452 00000 n 
-0000036627 00000 n 
-0000036826 00000 n 
-0000036994 00000 n 
-0000037194 00000 n 
-0000037398 00000 n 
+0000018835 00000 n 
+0000019028 00000 n 
+0000019196 00000 n 
+0000019391 00000 n 
+0000019589 00000 n 
+0000019827 00000 n 
+0000025680 00000 n 
+0000025879 00000 n 
+0000026051 00000 n 
+0000026241 00000 n 
+0000026409 00000 n 
+0000026610 00000 n 
+0000026814 00000 n 
+0000026974 00000 n 
+0000027175 00000 n 
+0000027336 00000 n 
+0000027529 00000 n 
+0000027725 00000 n 
+0000027896 00000 n 
+0000028176 00000 n 
+0000034455 00000 n 
+0000034646 00000 n 
+0000034814 00000 n 
+0000035008 00000 n 
+0000035205 00000 n 
+0000035375 00000 n 
+0000035571 00000 n 
+0000035770 00000 n 
+0000035938 00000 n 
+0000036134 00000 n 
+0000036333 00000 n 
+0000036500 00000 n 
+0000036660 00000 n 
+0000036861 00000 n 
+0000037029 00000 n 
+0000037189 00000 n 
+0000037377 00000 n 
 0000037567 00000 n 
-0000037826 00000 n 
-0000043935 00000 n 
-0000044134 00000 n 
-0000044336 00000 n 
-0000044508 00000 n 
-0000044692 00000 n 
-0000044879 00000 n 
-0000045051 00000 n 
-0000045243 00000 n 
-0000045438 00000 n 
-0000045633 00000 n 
-0000045811 00000 n 
-0000046010 00000 n 
-0000046212 00000 n 
-0000046405 00000 n 
-0000046604 00000 n 
-0000046774 00000 n 
-0000047031 00000 n 
-0000052799 00000 n 
-0000052993 00000 n 
-0000053179 00000 n 
-0000053395 00000 n 
-0000053582 00000 n 
-0000053774 00000 n 
-0000053969 00000 n 
-0000054140 00000 n 
-0000054336 00000 n 
-0000054534 00000 n 
-0000054703 00000 n 
-0000054905 00000 n 
-0000055110 00000 n 
-0000055278 00000 n 
-0000055570 00000 n 
-0000061823 00000 n 
-0000062023 00000 n 
-0000062226 00000 n 
-0000062394 00000 n 
-0000062579 00000 n 
-0000062766 00000 n 
-0000062926 00000 n 
-0000063131 00000 n 
-0000063336 00000 n 
-0000063505 00000 n 
-0000063697 00000 n 
-0000063954 00000 n 
-0000064211 00000 n 
-0000064421 00000 n 
-0000064584 00000 n 
-0000064793 00000 n 
-0000065006 00000 n 
-0000065171 00000 n 
-0000065431 00000 n 
-0000071226 00000 n 
-0000071426 00000 n 
-0000071592 00000 n 
-0000071793 00000 n 
-0000071958 00000 n 
-0000072148 00000 n 
-0000072362 00000 n 
-0000072575 00000 n 
-0000072779 00000 n 
-0000072942 00000 n 
-0000073124 00000 n 
-0000073310 00000 n 
-0000073491 00000 n 
-0000073667 00000 n 
-0000073967 00000 n 
-0000081159 00000 n 
-0000081345 00000 n 
-0000081527 00000 n 
-0000081707 00000 n 
-0000081916 00000 n 
-0000082123 00000 n 
-0000082304 00000 n 
-0000082483 00000 n 
-0000082667 00000 n 
-0000082854 00000 n 
-0000083035 00000 n 
-0000083216 00000 n 
-0000083398 00000 n 
-0000083580 00000 n 
-0000083760 00000 n 
-0000083941 00000 n 
-0000084122 00000 n 
-0000084303 00000 n 
-0000084483 00000 n 
-0000084711 00000 n 
-0000088607 00000 n 
-0000088792 00000 n 
-0000088987 00000 n 
-0000089183 00000 n 
-0000089381 00000 n 
-0000089593 00000 n 
-0000089807 00000 n 
-0000090008 00000 n 
-0000090185 00000 n 
-0000090368 00000 n 
-0000090700 00000 n 
-0000096391 00000 n 
-0000096576 00000 n 
-0000096762 00000 n 
-0000096949 00000 n 
-0000097138 00000 n 
-0000097327 00000 n 
-0000097518 00000 n 
-0000097696 00000 n 
-0000097874 00000 n 
-0000098027 00000 n 
-0000098205 00000 n 
-0000098373 00000 n 
-0000098571 00000 n 
-0000098788 00000 n 
-0000098961 00000 n 
-0000099119 00000 n 
-0000099320 00000 n 
-0000099539 00000 n 
-0000099741 00000 n 
-0000099896 00000 n 
-0000100061 00000 n 
-0000100221 00000 n 
-0000100422 00000 n 
-0000100602 00000 n 
-0000101709 00000 n 
-0000101901 00000 n 
-0000102096 00000 n 
+0000037740 00000 n 
+0000038015 00000 n 
+0000043973 00000 n 
+0000044172 00000 n 
+0000044340 00000 n 
+0000044500 00000 n 
+0000044700 00000 n 
+0000044904 00000 n 
+0000045073 00000 n 
+0000045233 00000 n 
+0000045432 00000 n 
+0000045634 00000 n 
+0000045806 00000 n 
+0000045990 00000 n 
+0000046177 00000 n 
+0000046349 00000 n 
+0000046541 00000 n 
+0000046736 00000 n 
+0000046932 00000 n 
+0000047111 00000 n 
+0000047363 00000 n 
+0000052896 00000 n 
+0000053096 00000 n 
+0000053299 00000 n 
+0000053493 00000 n 
+0000053693 00000 n 
+0000053864 00000 n 
+0000054059 00000 n 
+0000054245 00000 n 
+0000054461 00000 n 
+0000054648 00000 n 
+0000054840 00000 n 
+0000055035 00000 n 
+0000055206 00000 n 
+0000055498 00000 n 
+0000061615 00000 n 
+0000061817 00000 n 
+0000062022 00000 n 
+0000062190 00000 n 
+0000062390 00000 n 
+0000062593 00000 n 
+0000062761 00000 n 
+0000062946 00000 n 
+0000063133 00000 n 
+0000063293 00000 n 
+0000063498 00000 n 
+0000063703 00000 n 
+0000063872 00000 n 
+0000064064 00000 n 
+0000064262 00000 n 
+0000064452 00000 n 
+0000064664 00000 n 
+0000064875 00000 n 
+0000065127 00000 n 
+0000071452 00000 n 
+0000071656 00000 n 
+0000071819 00000 n 
+0000072001 00000 n 
+0000072183 00000 n 
+0000072369 00000 n 
+0000072547 00000 n 
+0000072729 00000 n 
+0000072915 00000 n 
+0000073095 00000 n 
+0000073304 00000 n 
+0000073511 00000 n 
+0000073690 00000 n 
+0000073974 00000 n 
+0000080317 00000 n 
+0000080507 00000 n 
+0000080698 00000 n 
+0000080877 00000 n 
+0000081061 00000 n 
+0000081248 00000 n 
+0000081429 00000 n 
+0000081610 00000 n 
+0000081792 00000 n 
+0000081974 00000 n 
+0000082154 00000 n 
+0000082335 00000 n 
+0000082516 00000 n 
+0000082697 00000 n 
+0000082877 00000 n 
+0000083062 00000 n 
+0000083257 00000 n 
+0000083501 00000 n 
+0000087863 00000 n 
+0000088059 00000 n 
+0000088257 00000 n 
+0000088469 00000 n 
+0000088683 00000 n 
+0000088884 00000 n 
+0000089061 00000 n 
+0000089244 00000 n 
+0000089429 00000 n 
+0000089615 00000 n 
+0000089802 00000 n 
+0000089991 00000 n 
+0000090315 00000 n 
+0000096100 00000 n 
+0000096289 00000 n 
+0000096480 00000 n 
+0000096658 00000 n 
+0000096836 00000 n 
+0000096989 00000 n 
+0000097167 00000 n 
+0000097335 00000 n 
+0000097533 00000 n 
+0000097750 00000 n 
+0000097923 00000 n 
+0000098081 00000 n 
+0000098282 00000 n 
+0000098501 00000 n 
+0000098703 00000 n 
+0000098858 00000 n 
+0000099023 00000 n 
+0000099183 00000 n 
+0000099384 00000 n 
+0000099576 00000 n 
+0000099771 00000 n 
 trailer
-<< /Size 206 /Root 1 0 R >>
+<< /Size 203 /Root 1 0 R >>
 startxref
-102285
+99960
 %%EOF

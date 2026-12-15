@@ -1,5 +1,12 @@
 ---
+topics: [robotics]
 title: "Robot Social para la rehabilitación motora en niños con movilidad reducida"
+figure: "social-robot"
+figure_ext: "svg"
+figure_alt: "Illustration of a social robot and upper-limb movement."
+figure_credit: "Visual summary of Guerrero López’s bachelor’s thesis, Universitat de les Illes Balears (2019)"
+figure_source: "https://hdl.handle.net/11201/151388"
+figure_label: "Visual summary"
 collection: publications
 permalink: /publication/2019-Guerrero-Lopez-bachelor-thesis
 excerpt: 'Bachelor’s thesis on a social robot supporting upper-limb motor rehabilitation for children with cerebral palsy.'

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title | strip_html | escape }} · {% endif %}{{ site.author.name }}</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
+  <meta name="google-site-verification" content="vHN0GLtAyebYvYZ8Zuh4QKXMGKp11uzQAYHEne0VJ-M">
+  <link rel="canonical" href="{{ site.public_url | default: site.url }}{{ page.url }}">
+  <link rel="icon" href="/images/spectrum.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/academic.css">
+  <script>document.documentElement.classList.add('js'); try { if(localStorage.getItem('agl-theme')==='dark')document.documentElement.dataset.theme='dark'; } catch(e){}</script>
+  <script src="/assets/js/academic.js" defer></script>
+  {% if page.layout == 'detailed-cv' %}<script defer src="/assets/js/cv.js"></script>{% endif %}
+  {% if jekyll.environment == "production" %}{% include analytics.html %}{% endif %}
+</head>
+<body id="top">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast">
+    <div class="wrap topbar">
+      <a class="brand" href="/" aria-label="Alejandro Guerrero-López, home"><img src="/images/spectrum.svg" width="40" height="31" alt="">AGL</a>
+      <nav id="navigation" aria-label="Main">
+        {% for item in site.data.navigation.main %}
+          {% assign active = false %}
+          {% if page.url == item.url or item.collection and page.collection == item.collection %}{% assign active = true %}{% endif %}
+          {% if page.url == '/cv/full/' and item.url == '/cv/' %}{% assign active = true %}{% endif %}
+          <a href="{{ item.url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <button class="icon-button theme" aria-label="Switch to dark mode" type="button">{% include icon.html name="moon" %}{% include icon.html name="sun" %}</button>
+      <button class="icon-button menu" type="button" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false">{% include icon.html name="menu" %}{% include icon.html name="close" %}</button>
+    </div>
+  </header>
+  <main class="wrap{% if page.url == '/cv/' %} cv-overview{% endif %}{% unless page.url == '/' %} inner{% endunless %}" id="main">
+    {{ content }}
+  </main>
+  <footer class="wrap"><div>© {{ site.time | date: "%Y" }} {{ site.author.name }}</div>
+    <nav aria-label="More"><a href="/research/">Research</a><a href="/talks/">Talks</a><a href="mailto:{{ site.author.email }}">Contact</a><a class="back" href="#top" aria-label="Back to top">{% include icon.html name="up" %}</a></nav>
+  </footer>
+  <dialog id="figure-view" aria-labelledby="figure-label">
+    <form method="dialog"><button type="submit" class="icon-button" aria-label="Close figure">{% include icon.html name="close" %}</button></form>
+    <img alt=""><p id="figure-label"></p>
+    <div class="figure-links">
+      <a class="text-link" data-full-image href="#" target="_blank" rel="noopener">Full size {% include icon.html name="external" %}</a>
+      <a class="text-link" data-source-link href="#" target="_blank" rel="noopener">Source {% include icon.html name="external" %}</a>
+    </div>
+  </dialog>
+</body>
+</html>

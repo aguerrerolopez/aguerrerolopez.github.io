@@ -1,19 +1,17 @@
-# main links links
 main:
-  - title: "Research"
-    url: /research/
-
-  - title: "Publications"
+  - title: About
+    url: /
+  - title: Publications
     url: /publications/
-    
-  - title: "Software & Data"
+    collection: publications
+  - title: Software & Data
     url: /software-data/
-    
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching & Mentoring"
-    url: /teaching/    
-    
-  - title: "CV"
+    collection: portfolio
+  - title: Teaching
+    url: /teaching/
+    collection: teaching
+  - title: Talks
+    url: /talks/
+    collection: talks
+  - title: CV
     url: /cv/

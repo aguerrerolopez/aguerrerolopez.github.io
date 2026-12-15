@@ -1,0 +1,11 @@
+# Personal site
+
+Run `bash scripts/preview.sh` from the project root. Open [the preview](http://127.0.0.1:4173/). The script uses the repository’s Ruby dependencies and Python 3. It only binds to the local machine. Stop with Ctrl+C and rerun to rebuild. With the server still running, another shell can rebuild with `JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll build --config _config.yml,_config.preview.yml`.
+
+## Editing
+
+- Edit the bio and three dated news items in `_pages/about.md`. Funding totals come from `_data/grants.yml`.
+- Each article lives in `_publications/`. For an illustrated entry, supply a PNG in `images/papers/`, set `figure` to its basename without the extension, and add `figure_alt`, `figure_credit` and a public `figure_source` URL. Use figures cleared for display. Generate the listing thumbnail with `cwebp -q 90 -m 5 -sharp_yuv -resize 540 0 images/papers/NAME.png -o images/papers/thumbs/NAME.webp`. For a separate explanatory graphic, set `figure_ext: svg` and `figure_label: Visual summary`. Give each record a `topics` list using the keys in `_data/topics.yml`. For example, `topics: [microbiology, imaging]` shows one paper under both filters. Link to a topic with `/publications/#imaging`. The optional `featured` number sets the order of the default homepage selection. The optional `byline`, `summary` and `codeurl` are shown with the paper. The existing citation and DOI links stay with the record.
+- To nest a dataset, set `dataset` on the paper to its filename in `_portfolio` without the extension. The portfolio record needs `short_name` and `paperurl`. If there is a separate publication record for the dataset, set its `parent_paper` to the paper permalink and link its own permalink from `citation_page` on the portfolio record. This keeps dataset citations accessible without counting them twice.
+- Edit the short overview in `_pages/cv.md` and the detailed export source in `_pages/cv-full.md` and `_includes/cv-short.html`. When the overview changes, regenerate the one-page A4 PDF from the overview with browser headers and footers off, using its print stylesheet and public link targets. Check that it is still one page.
+- The generated `_site` directory is only a preview and is ignored by Git.

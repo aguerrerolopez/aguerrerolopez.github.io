@@ -1,63 +1,54 @@
 ---
+layout: academic
 permalink: /
-title: "Alejandro Guerrero-López"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
-  - /about/
-  - /about.html
+title: Alejandro Guerrero-López
+redirect_from: [/about/, /about.html]
+description: "Alejandro Guerrero-López, Marie Skłodowska-Curie Postdoctoral Fellow at the University of Zurich. AI for health, with a focus on clinical microbiology."
 ---
-Overview
---------
 
-I am a **postdoctoral researcher** at the [Institute of Medical Microbiology (IMM), University of Zurich](https://www.imm.uzh.ch/de/Highlights.html), working in [Prof. Dr. Adrian Egli](https://appliedmicrobiologyresearch.net/en/)'s group. From **July 2026**, I hold a **Marie Skłodowska-Curie Postdoctoral Fellowship (MSCA PF).**
+<section class="intro" aria-labelledby="name">
+  <div class="bio">
+    <h1 id="name">{{ site.author.name }}</h1>
+    <p class="role">Marie Skłodowska-Curie Postdoctoral Fellow</p>
+    <p class="affiliation"><a href="https://www.imm.uzh.ch/">Institute of Medical Microbiology</a>, <a href="https://www.uzh.ch/en.html">University of Zurich</a></p>
+    <p class="focus">My research focuses on <strong>AI for health</strong>, particularly in clinical microbiology. My goal is to improve diagnostics with machine learning methods that are explainable, trustworthy and efficient.</p>
+    <nav aria-label="Contact and profiles" class="social">
+      <a href="mailto:{{ site.author.email }}">{% include icon.html name="mail" %} Email</a>
+      <a href="{{ site.author.googlescholar | escape }}">{% include icon.html name="scholar" %} Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">{% include icon.html name="github" %} GitHub</a>
+      <a href="{{ site.author.orcid }}">{% include icon.html name="orcid" %} ORCID</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">{% include icon.html name="linkedin" %} LinkedIn</a>
+    </nav>
+  </div>
+  <img class="portrait" src="/images/profile.jpeg" width="1200" height="1600" fetchpriority="high" alt="Alejandro Guerrero-López in the microbiology lab">
+</section>
 
-My long-term goal is to build an independent research group in **applied machine learning for health and medical data science**. I work on clinical problems together with domain experts, with a focus on **multimodal clinical decision support**, **trustworthy biomedical AI**, and **open-source tools and datasets** that make advanced methods usable for clinicians, microbiologists, and biomedical researchers.
+<aside class="news" aria-label="Latest news">
+  <div>
+    <time datetime="2026-12">Dec 2026</time>
+    <p>The LOOP Zurich funded <a href="/cv/#grants-obtained" title="{{ site.data.grants.microloop.title | escape }}">MicroLOOP</a>, a project on foundation models for clinical microbiology. I’m a co-PI.</p>
+  </div>
+  <div>
+    <time datetime="2026-11">Nov 2026</time>
+    <p>Our <a href="/publication/2024-03-19-Guerrero-Lopez-et-al">study of speech in Parkinson’s disease</a> appeared in <em>Engineering Applications of Artificial Intelligence</em>.</p>
+  </div>
+  <div>
+    <time datetime="2026-10">Oct 2026</time>
+    <p>We shared a <a href="/publication/2026-10-19-Guerrero-Lopez-et-al-synthetic-maldi">synthetic atlas of mass spectra</a> to help identify bacteria across hospitals.</p>
+  </div>
+</aside>
 
-Research program
-----------------
-
-- **Multimodal clinical decision support.** I develop ML & AI methods that integrate heterogeneous biomedical data and expert knowledge to support diagnosis, surveillance, and treatment-related decisions.
-- **Trustworthy biomedical AI.** I am interested in interpretable, reliable, and clinically useful AI systems that can be understood and evaluated by the professionals who use them.
-- **Open-source software and data resources.** I build reusable tools, applications, and public datasets that lower the barrier for applying AI in real health workflows.
-
-Recent news
------------
-
-<div class="news-highlight" id="msca-synthetic-maldi-news" markdown="1">
-**October 2026:** Our [synthetic MALDI-TOF atlas preprint](/publication/2026-10-19-Guerrero-Lopez-et-al-synthetic-maldi) is now on bioRxiv. This work forms part of my MSCA Postdoctoral Fellowship.
-</div>
-
-- **October 2026:** Our review [State-of-the-art in automated image-based species identification systems](/publication/2026-09-07-Weber-et-al) is published in *Frontiers in Cellular and Infection Microbiology*, 16, 1818023.
-- **October 2026:** My first-author paper [A model for the automatic phonemic grouping of Parkinsonian speech (MARTA)](/publication/2024-03-19-Guerrero-Lopez-et-al/), from my Universidad Politécnica de Madrid postdoc, is published online in *Engineering Applications of Artificial Intelligence*, 184, 116378, assigned to the November 2026 issue.
-- **October 2026:** I completed “Narration and storytelling for persuasive academic presentations” at University of Zurich Graduate Campus, with sessions on 28 September and 5 October. [Training and career development](/cv/#training--career-development).
-- **September 2026:** Our [MARISMa paper](/publication/2025-06-01-Schmidt-Santiago-et-al), “MALDI-TOF MS spectra database from a Spanish University General Hospital (2018-2024)”, has been accepted in *Scientific Data*. I am the **last author**.
-
-Funding and current activities
-------------------------------
-
-{% assign bachelor_theses = site.teaching | where: "thesis_level", "BSc" | size %}
-{% assign master_theses = site.teaching | where: "thesis_level", "MSc" | size %}
-{% assign phd_cosupervisions = site.teaching | where: "thesis_level", "PhD" | size %}
-
-- **The LOOP Zurich (2026).** I am a co-principal investigator on *{{ site.data.grants.microloop.title }}*. The three-year consortium award totals **{{ site.data.grants.microloop.consortium_total }}**, including **{{ site.data.grants.microloop.imm_share }}** for my group at IMM.
-- **MSCA Postdoctoral Fellow (2026-2028).** I hold a Marie Skłodowska-Curie Postdoctoral Fellowship at the Institute for Medical Microbiology, University of Zurich.
-- **Supervision and mentoring.** I have supervised **{{ bachelor_theses }} BSc theses**, **{{ master_theses }} MSc theses**, and I currently **co-supervise {{ phd_cosupervisions }} PhD students**.
-- **Teaching and training.** I have contributed to undergraduate, master's, and professional training in machine learning and health data science.
-- **Scientific community engagement.** My recent activities include invited talks, participation in international workshops, and contributions to community-facing open science efforts in biomedical AI.
-
-Short Bio
----------
-
-* Postdoctoral researcher in Prof. Adrian Egli's group at the [Institute for Medical Microbiology](https://appliedmicrobiologyresearch.net), [University of Zurich](https://www.imm.uzh.ch), Zurich, Switzerland, July 2025 - June 2026; Marie Skłodowska-Curie Postdoctoral Fellow, July 2026 - present.
-* Visiting professor at [Signal Theory and Communications](https://www.tsc.uc3m.es/index.php), [Universidad Carlos III de Madrid](https://www.uc3m.es/Inicio), Madrid, Spain. 2024 - June 2025
-* Postdoctoral researcher at the [Bioengineering and Optoelectronics Group](https://www.upm.es/recursosidi/en/map/en_bioengineering-and-optoelectronics-research-group/), Universidad Politécnica de Madrid, Madrid, Spain. 2023-2024
-* Ph.D. candidate at [Signal Processing Group](http://gts.tsc.uc3m.es), Universidad Carlos III de Madrid, and predoctoral researcher at [Gregorio Maranon Health Research Institute](https://www.iisgm.com), Madrid, Spain. 2020-2023
-* M.Sc. in [Information Health Engineering](https://www.uc3m.es/master/information-health-engineering) at Universidad Carlos III de Madrid, Madrid, Spain. 2019-2020
-* Research assistant at [UGIVIA](http://ugivia.uib.es), [Universitat de les Illes Balears](https://www.uib.cat), Mallorca, Spain. 2018-2019
-* B.Sc. in [Telematics Engineering](https://www.uib.eu/Learn/estudis-de-grau/grau/telematica/GTT2-P/) at [Universitat de les Illes Balears](https://www.uib.cat), Mallorca, Spain. 2015-2019
-
-Collaborate
------------
-
-I am especially interested in collaborations at the interface of **AI in healthcare**, **medical data science**, **clinical microbiology**, **speech-based biomarkers**, and **medical imaging**. If you are building clinically meaningful AI systems, translational software, or open biomedical data resources, feel free to get in touch.
+<section class="selected" aria-labelledby="featured">
+  <div class="heading-row">
+    <h2 id="featured">Publications</h2>
+    <a href="/publications/" class="text-link">All publications {% include icon.html name="arrow" %}</a>
+  </div>
+  {% include topics.html default="selected" %}
+  <span class="sr-only" role="status"></span>
+  {% assign picks = site.publications | where_exp: "p", "p.featured" | sort: "featured" %}
+  {% assign others = site.publications | where_exp: "p", "p.parent_paper == nil" | where_exp: "p", "p.featured == nil" | sort: "date" | reverse %}
+  {% assign papers = picks | concat: others %}
+  {% for paper in papers %}
+    {% include paper.html item=paper home=true %}
+  {% endfor %}
+</section>

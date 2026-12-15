@@ -23,7 +23,7 @@ The tool features a clean and simple design, making it easy for users to navigat
 
 ### Main Interface
 
-![Main Interface](../images/example_censured.png)
+![Main Interface](/images/example_censured.png)
 
 ## 🔧 Installation & Usage
 
@@ -63,4 +63,4 @@ Thank you for visiting my portfolio. Feel free to explore more of my projects an
 
 ---
 
-[Back to Software & Data](https://aguerrerolopez.github.io/software-data/)
+[Back to Software & Data](/software-data/)

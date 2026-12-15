@@ -1,0 +1,24 @@
+<svg class="icon i-{{ include.name }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{% case include.name %}
+{% when 'mail' %}<rect width="20" height="15" x="2" y="4.5" rx="2"/><path d="m3 6 9 7 9-7"/>
+{% when 'scholar' %}<path d="M1 9 12 3l11 6-11 6L1 9Z" fill="currentColor"/><path d="M5 12v5q7 5 14 0v-5m3-2v7"/>
+{% when 'github' %}<path stroke="none" fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.63 22.4c.57.1.78-.25.78-.55v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.02 1.76 2.7 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.3-.51-1.47.12-3.06 0 0 .96-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.06.73.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.4-5.26 5.68.42.36.79 1.06.79 2.14v3.18c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/>
+{% when 'orcid' %}<circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><path d="M7.1 10v7m0-10.6v.2M11 8.4v8.8h2.4a4.4 4.4 0 0 0 0-8.8Z" stroke="var(--bg)"/>
+{% when 'linkedin' %}<rect x="2" y="2" width="20" height="20" rx="2" fill="currentColor" stroke="none"/><path d="M7 10v7m0-10.4v.1M11.5 10v7m0-4a3 3 0 0 1 6 0v4" stroke-width="2.3" stroke="var(--bg)"/>
+{% when 'moon' %}<path d="M20.8 13a8.9 8.9 0 0 1-10-10 9.1 9.1 0 1 0 10 10Z"/>
+{% when 'sun' %}<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+{% when 'menu' %}<path d="M3 6h18M3 12h18M3 18h18"/>
+{% when 'close' %}<path d="m5 5 14 14M19 5 5 19"/>
+{% when 'arrow' %}<path d="M3 12h17m-6-6 6 6-6 6"/>
+{% when 'up' %}<path d="M12 21V3m-7 7 7-7 7 7"/>
+{% when 'back' %}<path d="M21 12H4m6-6-6 6 6 6"/>
+{% when 'external' %}<path d="M6 18 18 6M7 6h11v11"/>
+{% when 'expand' %}<path d="M14 4h6v6m-6 0 6-6M10 20H4v-6m0 6 6-6"/>
+{% when 'download' %}<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+{% when 'paper' %}<path d="M5 2h9l5 5v15H5Zm9 0v6h5M9 12h6m-6 4h5"/>
+{% when 'quote' %}<path fill="currentColor" stroke="none" d="M2 18v-6C2 7.5 4.5 5 9 4v3c-2.2.7-3.3 2-3.4 4H10v7Zm12 0v-6c0-4.5 2.5-7 7-8v3c-2.2.7-3.3 2-3.4 4H22v7Z"/>
+{% when 'code' %}<path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 4l-4 16"/>
+{% when 'search' %}<circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+{% when 'down' %}<path d="m5 9 7 7 7-7"/>
+{% endcase %}
+</svg>

@@ -1,6 +1,10 @@
 ---
 title: "CUCO Database: A voice and speech corpus of patients who underwent upper airway surgery in pre- and post-operative states"
 excerpt: "Our dataset includes 3,800 audio files, averaging 35.51 ± 5.91 recordings per patient, covering surgeries like Tonsillectomy, Functional Endoscopic Sinus Surgery, and Septoplasty."
+short_name: "CUCO"
+citation_page: /publication/2024-07-09-Hernandez-Garcia-et-al-dataset
+paperurl: 'https://zenodo.org/records/11654546'
+resource_label: 'Dataset on Zenodo'
 collection: portfolio
 category: "Datasets"
 ---

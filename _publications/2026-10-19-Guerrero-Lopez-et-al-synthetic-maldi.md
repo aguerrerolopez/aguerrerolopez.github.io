@@ -1,5 +1,13 @@
 ---
+topics: [microbiology, bioinformatics, proteomics, methods]
 title: "A synthetic MALDI-TOF MS atlas for microbial classification across hospitals"
+featured: 1
+figure: synthetic-atlas
+figure_alt: "Measured and synthetic spectra cluster by bacterial species in a t-SNE projection."
+figure_credit: "Guerrero-López et al., synthetic atlas manuscript, Fig. 3a"
+byline: "<strong>A. Guerrero-López</strong>, E. Meijer, Y. Gütlin, K. Koch, et al."
+summary: "We generated 4.3 million synthetic mass spectra covering 43 bacterial species and tested whether models trained on them could identify bacteria in data from other hospitals."
+figure_source: "https://www.biorxiv.org/content/10.64898/2026.10.19.759651v1"
 collection: publications
 permalink: /publication/2026-10-19-Guerrero-Lopez-et-al-synthetic-maldi
 excerpt: 'Preprint introducing an open atlas of 4.3 million synthetic MALDI-TOF spectra across 43 bacterial species, evaluated on independent hospital datasets. First and corresponding author; MSCA Postdoctoral Fellowship.'
