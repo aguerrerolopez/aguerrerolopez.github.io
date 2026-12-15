@@ -136,6 +136,10 @@ Research visits & collaborations
 Grants obtained
 ===============
 
+* **{{ site.data.grants.microloop.title }}**
+  * Co-principal investigator (co-PI), Institute of Medical Microbiology (IMM), University of Zurich
+  * The LOOP Zurich, Platform Projects (2026), 36 months
+  * **{{ site.data.grants.microloop.consortium_total }}** total consortium award, including **{{ site.data.grants.microloop.imm_share }}** for my group at IMM
 * Marie Skłodowska-Curie Postdoctoral Fellowship (European Commission) 01/07/2026 – 30/06/2028
   * Project: OUTBRAID — OUTBreak AI-driven Detection: Enhancing MALDI-TOF outbreak detection with multimodal AI
   * Supervisor: Prof. Adrian Egli (University of Zurich)

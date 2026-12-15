@@ -40,6 +40,7 @@ Funding and current activities
 {% assign master_theses = site.teaching | where: "thesis_level", "MSc" | size %}
 {% assign phd_cosupervisions = site.teaching | where: "thesis_level", "PhD" | size %}
 
+- **The LOOP Zurich (2026).** I am a co-principal investigator on *{{ site.data.grants.microloop.title }}*. The three-year consortium award totals **{{ site.data.grants.microloop.consortium_total }}**, including **{{ site.data.grants.microloop.imm_share }}** for my group at IMM.
 - **MSCA Postdoctoral Fellow (2026-2028).** I hold a Marie Skłodowska-Curie Postdoctoral Fellowship at the Institute for Medical Microbiology, University of Zurich.
 - **Supervision and mentoring.** I have supervised **{{ bachelor_theses }} BSc theses**, **{{ master_theses }} MSc theses**, and I currently **co-supervise {{ phd_cosupervisions }} PhD students**.
 - **Teaching and training.** I have contributed to undergraduate, master's, and professional training in machine learning and health data science.
